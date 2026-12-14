@@ -1,0 +1,16 @@
+item,configuration,value,unit,note
+organiser_baseline,common baseline,1832,good tok/s,主辦方共同 baseline
+our_basic,unmodified official SGLang + DFlash2 drafter,7311.4,good tok/s,我們的 Basic
+final,13P:3D modified SGLang,11678,good tok/s,最終版；baseline 的 6.37 倍、Basic 的 1.60 倍
+final_good_request_fraction,13P:3D modified SGLang,97.45,%,達到 SLO 的請求比例
+layout_12P4D_to_13P3D,PD ratio change,13.1,%,12P:4D 換成 13P:3D
+pipelined_prefill,prefill pipeline + scheduling fixes,15.1,%,最多
+kernel_tweaks,per item,1.0-1.3,%,每項
+eagle3_step_time,12P:4D,30.2,ms,
+dflash2_step_time,12P:4D,34.7,ms,
+eagle3_accepted_tokens_per_step,12P:4D,1.50,tokens,
+dflash2_accepted_tokens_per_step,12P:4D,2.56,tokens,
+eagle3_time_per_token,12P:4D,19.9,ms,
+dflash2_time_per_token,12P:4D,13.6,ms,
+math500_accuracy,relative to unmodified SGLang,100.42,%,
+mmlu_pro_accuracy,relative to unmodified SGLang,100.11,%,
