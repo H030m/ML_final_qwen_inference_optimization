@@ -1,0 +1,37 @@
+# Qwen3-235B 推論最佳化（HPC-AI 2026）
+
+這個 repo 整理一個學生團隊在 HPC-AI 2026 競賽 Qwen3-235B 推論題的做法、執行方式與驗證方式，
+作為機器學習課期末專案的補充材料。內容是說明、片段與量測資料，不保證可以完整重現。
+
+題目是在 2 x 8 張 H200（共 16 張 GPU）上用 SGLang 服務 Qwen3-235B（FP8 checkpoint，不重新量化），
+輸入 4000 token、輸出 200 token。要求 TTFT <= 3000 ms、ITL <= 20 ms，至少 90% 的請求達標，
+成績是 good-token throughput（只計達標請求的輸出 token）。
+
+## 結果
+
+| 項目 | good tok/s |
+| --- | --- |
+| 主辦方共同 baseline | 1,832 |
+| 我們的 Basic（未修改的官方 SGLang） | 7,311.4 |
+| 最終版 | 11,678 |
+
+最終版約為 baseline 的 6.37 倍、Basic 的 1.60 倍。準確度相對未修改的 SGLang：MATH-500 100.42%、MMLU-Pro 100.11%。
+
+本組由競賽第一名和第三名兩支隊伍的成員組成，競賽中獲得 1st Place、3rd Place、Best HPC Performance Award 與 Best AI Performance Award。
+
+四項優化：PD disaggregation（最終 13P:3D）、pipelined prefill（最多 +15.1%）、kernel 微調（每項 +1.0 到 1.3%）、
+speculative decoding（自訓 DFlash2 drafter 取代 EAGLE3，每個 token 19.9 ms 降到 13.6 ms）。
+
+## 目錄
+
+- `benchmark/`：官方 benchmark 的 aiperf 指令，以及 PD 啟動流程的骨架腳本（含佔位符）。
+- `verification/`：accuracy gate、bit-exact 比對流程、paired bootstrap 腳本、SLO 判定方式。
+- `kernels/`：kernel 微調的簡單例子（說明加短片段）。
+- `drafter/`：DFlash2 訓練流程示意。
+- `data/key_results.csv`：報告裡用到的幾個主要數字（和書面報告一致）。
+- `figures/`：簡報的圖，對應 PD disaggregation（p.8 到 p.10）與 speculative decoding（p.14、p.15）。
+
+## 與書面報告的對應
+
+書面報告的驗證方法一節對應 `verification/`；各項優化的數字與說明對應 `kernels/`、`drafter/` 與 `figures/`；
+實驗設定對應 `benchmark/`。報告與 repo 的數字以報告為準。
