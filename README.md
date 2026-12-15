@@ -1,7 +1,7 @@
 # Qwen3-235B 推論最佳化（HPC-AI 2026）
 
 這個 repo 整理一個學生團隊在 HPC-AI 2026 競賽 Qwen3-235B 推論題的做法、執行方式與驗證方式，
-作為機器學習課期末專案的補充材料。內容是說明、片段與量測資料，不保證可以完整重現。
+作為機器學習課期末專案的補充材料。`run-example/` 是能完整跑起來的腳本和執行 log，其他資料夾是說明、片段與量測資料。
 
 題目是在 2 x 8 張 H200（共 16 張 GPU）上用 SGLang 服務 Qwen3-235B（FP8 checkpoint，不重新量化），
 輸入 4000 token、輸出 200 token。要求 TTFT <= 3000 ms、ITL <= 20 ms，至少 90% 的請求達標，
@@ -24,6 +24,7 @@ speculative decoding（自訓 DFlash2 drafter 取代 EAGLE3，每個 token 19.9 
 
 ## 目錄
 
+- `run-example/`：能完整跑起來的 PD 部署腳本（2 個 prefill worker、2 個 decode worker、router 加 aiperf），附一次完整執行的 log。
 - `benchmark/`：官方 benchmark 的 aiperf 指令，以及 PD 啟動流程的骨架腳本（含佔位符）。
 - `verification/`：accuracy gate、bit-exact 比對流程、paired bootstrap 腳本、SLO 判定方式。
 - `kernels/`：kernel 微調的簡單例子（說明加短片段）。
