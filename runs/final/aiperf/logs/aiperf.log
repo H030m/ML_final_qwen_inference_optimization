@@ -1,0 +1,851 @@
+2026-10-24 16:28:06.272 - system_controller - INFO - Registered Worker Manager (id: 'worker_manager')
+2026-10-24 16:28:06.371 - server_metrics_manager - INFO - Server Metrics: Discovered 1 endpoints: ['http://<node>:30560/metrics']
+2026-10-24 16:28:06.498 - GPUTelemetryJSONLWriter_2f538dd8 - INFO - GPU telemetry export enabled: <path>
+2026-10-24 16:28:06.560 - OTelMetricsResultsProcessor_2d7366d1 - INFO - Telemetry streaming is disabled (set --otel-url and/or --mlflow-tracking-uri to enable)
+2026-10-24 16:28:06.562 - RecordExportJSONLWriter_0d76eb68 - INFO - Record metrics export enabled: <path>
+2026-10-24 16:28:06.869 - worker_11486906 - INFO - Connection probe for worker_11486906 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:06.869 - worker_370ecf09 - INFO - Connection probe for worker_370ecf09 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:06.869 - worker_277135b2 - INFO - Connection probe for worker_277135b2 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:06.869 - worker_1138f1d2 - INFO - Connection probe for worker_1138f1d2 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:06.869 - worker_5f31bef3 - INFO - Connection probe for worker_5f31bef3 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:06.870 - worker_bc7c0a4e - INFO - Connection probe for worker_bc7c0a4e succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:06.870 - worker_cac1402e - INFO - Connection probe for worker_cac1402e succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:06.870 - worker_fb63c12c - INFO - Connection probe for worker_fb63c12c succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:06.877 - worker_722290e3 - INFO - Connection probe for worker_722290e3 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:06.877 - worker_ecb79d40 - INFO - Connection probe for worker_ecb79d40 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:06.912 - worker_29034cd5 - INFO - Connection probe for worker_29034cd5 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:06.912 - worker_bef84b4f - INFO - Connection probe for worker_bef84b4f succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:06.912 - worker_b3334028 - INFO - Connection probe for worker_b3334028 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:06.926 - worker_da54d96a - INFO - Connection probe for worker_da54d96a succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:06.926 - worker_8e032ee6 - INFO - Connection probe for worker_8e032ee6 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:06.926 - worker_dd7389fc - INFO - Connection probe for worker_dd7389fc succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:06.929 - worker_d4c8c277 - INFO - Connection probe for worker_d4c8c277 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:06.929 - worker_1f7436ea - INFO - Connection probe for worker_1f7436ea succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:06.945 - worker_0fd03e6d - INFO - Connection probe for worker_0fd03e6d succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:06.945 - worker_1dee2e4a - INFO - Connection probe for worker_1dee2e4a succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:06.946 - worker_9711c6e8 - INFO - Connection probe for worker_9711c6e8 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:06.946 - worker_948ba43a - INFO - Connection probe for worker_948ba43a succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:06.962 - worker_d8e78e6c - INFO - Connection probe for worker_d8e78e6c succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:06.962 - worker_fe3f9a64 - INFO - Connection probe for worker_fe3f9a64 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:06.962 - worker_88c74110 - INFO - Connection probe for worker_88c74110 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:06.962 - worker_9a9d5d97 - INFO - Connection probe for worker_9a9d5d97 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:06.974 - worker_bd495757 - INFO - Connection probe for worker_bd495757 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:06.985 - worker_0990ffe6 - INFO - Connection probe for worker_0990ffe6 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:06.985 - worker_a02369dd - INFO - Connection probe for worker_a02369dd succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:07.078 - worker_1898d87a - INFO - Connection probe for worker_1898d87a succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.078 - worker_f5862f75 - INFO - Connection probe for worker_f5862f75 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.078 - worker_dc28a58a - INFO - Connection probe for worker_dc28a58a succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.078 - worker_023d2593 - INFO - Connection probe for worker_023d2593 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.078 - worker_8568d12a - INFO - Connection probe for worker_8568d12a succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.078 - worker_2bda453a - INFO - Connection probe for worker_2bda453a succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.094 - worker_975ce14e - INFO - Connection probe for worker_975ce14e succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.094 - worker_ac1b7a6d - INFO - Connection probe for worker_ac1b7a6d succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.094 - worker_0a330d31 - INFO - Connection probe for worker_0a330d31 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.094 - worker_38850c1c - INFO - Connection probe for worker_38850c1c succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.121 - worker_f2798428 - INFO - Connection probe for worker_f2798428 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.121 - worker_544122a3 - INFO - Connection probe for worker_544122a3 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.136 - worker_41e1a2ec - INFO - Connection probe for worker_41e1a2ec succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.136 - worker_2d2f1ebe - INFO - Connection probe for worker_2d2f1ebe succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.136 - worker_6e8a1b68 - INFO - Connection probe for worker_6e8a1b68 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.136 - worker_6ecb7098 - INFO - Connection probe for worker_6ecb7098 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.136 - worker_752ad4b0 - INFO - Connection probe for worker_752ad4b0 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.136 - worker_31fab9d0 - INFO - Connection probe for worker_31fab9d0 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.136 - worker_1d046136 - INFO - Connection probe for worker_1d046136 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.253 - worker_c506efa5 - INFO - Connection probe for worker_c506efa5 succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.253 - worker_c1cb71c7 - INFO - Connection probe for worker_c1cb71c7 succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.257 - worker_eb7d70be - INFO - Connection probe for worker_eb7d70be succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.257 - worker_f13ce681 - INFO - Connection probe for worker_f13ce681 succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.278 - worker_69c43dcf - INFO - Connection probe for worker_69c43dcf succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.278 - worker_e55b2cef - INFO - Connection probe for worker_e55b2cef succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.278 - worker_69694644 - INFO - Connection probe for worker_69694644 succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.299 - worker_1440bbbe - INFO - Connection probe for worker_1440bbbe succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.299 - worker_c3a96a1d - INFO - Connection probe for worker_c3a96a1d succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.299 - worker_da826f68 - INFO - Connection probe for worker_da826f68 succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.299 - worker_3cf19ffe - INFO - Connection probe for worker_3cf19ffe succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.299 - worker_4b98dc18 - INFO - Connection probe for worker_4b98dc18 succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.299 - worker_4e4b7ce5 - INFO - Connection probe for worker_4e4b7ce5 succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.299 - worker_f1b70273 - INFO - Connection probe for worker_f1b70273 succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.307 - worker_ab1f6e9f - INFO - Connection probe for worker_ab1f6e9f succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.321 - worker_ae8cfbd7 - INFO - Connection probe for worker_ae8cfbd7 succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.321 - worker_a39c45fd - INFO - Connection probe for worker_a39c45fd succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.328 - worker_642b5284 - INFO - Connection probe for worker_642b5284 succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.441 - worker_13985c1f - INFO - Connection probe for worker_13985c1f succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.441 - worker_4cc5b9dc - INFO - Connection probe for worker_4cc5b9dc succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.441 - worker_611679c6 - INFO - Connection probe for worker_611679c6 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.463 - worker_ef9e0b70 - INFO - Connection probe for worker_ef9e0b70 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.463 - worker_b3ed3c6d - INFO - Connection probe for worker_b3ed3c6d succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.463 - worker_b8e550db - INFO - Connection probe for worker_b8e550db succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.463 - worker_23d48283 - INFO - Connection probe for worker_23d48283 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.463 - worker_a0a22e63 - INFO - Connection probe for worker_a0a22e63 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.463 - worker_7026ce00 - INFO - Connection probe for worker_7026ce00 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.503 - worker_c9ad4218 - INFO - Connection probe for worker_c9ad4218 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.517 - worker_c02b92a0 - INFO - Connection probe for worker_c02b92a0 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.517 - worker_bb5e9bd9 - INFO - Connection probe for worker_bb5e9bd9 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.517 - worker_76a258df - INFO - Connection probe for worker_76a258df succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.517 - worker_0c81428d - INFO - Connection probe for worker_0c81428d succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.596 - worker_ed6a79d5 - INFO - Connection probe for worker_ed6a79d5 succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.615 - worker_2519f9d7 - INFO - Connection probe for worker_2519f9d7 succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.615 - worker_cb2a061e - INFO - Connection probe for worker_cb2a061e succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.615 - worker_ae15b4eb - INFO - Connection probe for worker_ae15b4eb succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.615 - worker_e6b9037e - INFO - Connection probe for worker_e6b9037e succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.615 - worker_5a354344 - INFO - Connection probe for worker_5a354344 succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.626 - worker_a18702e9 - INFO - Connection probe for worker_a18702e9 succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.735 - worker_499dec79 - INFO - Connection probe for worker_499dec79 succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.735 - worker_fb9e0460 - INFO - Connection probe for worker_fb9e0460 succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.735 - worker_907fac4f - INFO - Connection probe for worker_907fac4f succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.735 - worker_cc1f1f90 - INFO - Connection probe for worker_cc1f1f90 succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.735 - worker_0468911c - INFO - Connection probe for worker_0468911c succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.735 - worker_ea7a6e8b - INFO - Connection probe for worker_ea7a6e8b succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.745 - worker_c80b1236 - INFO - Connection probe for worker_c80b1236 succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.745 - worker_1476665b - INFO - Connection probe for worker_1476665b succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.757 - worker_6a343397 - INFO - Connection probe for worker_6a343397 succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.758 - system_controller - INFO - Registered Gpu Telemetry Manager (id: 'gpu_telemetry_manager')
+2026-10-24 16:28:07.759 - system_controller - INFO - Registered Server Metrics Manager (id: 'server_metrics_manager')
+2026-10-24 16:28:07.759 - worker_90dd81f7 - INFO - Connection probe for worker_90dd81f7 succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.759 - system_controller - INFO - Registered Dataset Manager (id: 'dataset_manager')
+2026-10-24 16:28:07.759 - worker_559542df - INFO - Connection probe for worker_559542df succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.760 - system_controller - INFO - Registered Records Manager (id: 'records_manager')
+2026-10-24 16:28:07.760 - system_controller - INFO - Registered Timing Manager (id: 'timing_manager')
+2026-10-24 16:28:07.760 - system_controller - INFO - Registered Worker (id: 'worker_481e34ad')
+2026-10-24 16:28:07.762 - system_controller - INFO - Registered Worker (id: 'worker_aa99fed0')
+2026-10-24 16:28:07.762 - worker_7f0a00ee - INFO - Connection probe for worker_7f0a00ee succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.762 - system_controller - INFO - Registered Worker (id: 'worker_ad8ed8c7')
+2026-10-24 16:28:07.763 - system_controller - INFO - AIPerf System is CONFIGURING
+2026-10-24 16:28:07.764 - system_controller - INFO - Configuring all services to start profiling
+2026-10-24 16:28:07.765 - worker_2f32ea3f - INFO - Connection probe for worker_2f32ea3f succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.765 - system_controller - INFO - Registered Worker (id: 'worker_86b13888')
+2026-10-24 16:28:07.766 - system_controller - INFO - Registered Worker (id: 'worker_0bbe9fed')
+2026-10-24 16:28:07.766 - system_controller - INFO - Registered Worker (id: 'worker_d92b874c')
+2026-10-24 16:28:07.767 - system_controller - INFO - Registered Worker (id: 'worker_fcc2fd41')
+2026-10-24 16:28:07.767 - system_controller - INFO - Registered Worker (id: 'worker_2ac2bb5d')
+2026-10-24 16:28:07.767 - system_controller - INFO - Registered Worker (id: 'worker_e9cd8398')
+2026-10-24 16:28:07.768 - system_controller - INFO - Registered Worker (id: 'worker_c8083935')
+2026-10-24 16:28:07.768 - system_controller - INFO - Registered Worker (id: 'worker_69b25377')
+2026-10-24 16:28:07.768 - timing_manager - INFO - Waiting for dataset to be configured before configuring timing
+2026-10-24 16:28:07.768 - system_controller - INFO - Registered Worker (id: 'worker_57cc2b13')
+2026-10-24 16:28:07.770 - system_controller - INFO - Registered Worker (id: 'worker_4ea09853')
+2026-10-24 16:28:07.770 - dataset_manager - INFO - Configuring tokenizer(s) for dataset manager
+2026-10-24 16:28:07.770 - worker_dabd859f - INFO - Connection probe for worker_dabd859f succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.770 - worker_79074f95 - INFO - Connection probe for worker_79074f95 succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.770 - system_controller - INFO - Registered Worker (id: 'worker_10af128a')
+2026-10-24 16:28:07.771 - system_controller - INFO - Registered Worker (id: 'worker_7b984b7d')
+2026-10-24 16:28:07.771 - system_controller - INFO - Registered Worker (id: 'worker_6e0f21cb')
+2026-10-24 16:28:07.772 - system_controller - INFO - Registered Worker (id: 'worker_b8154acd')
+2026-10-24 16:28:07.772 - system_controller - INFO - Registered Worker (id: 'worker_fa396bd1')
+2026-10-24 16:28:07.773 - system_controller - INFO - Registered Worker (id: 'worker_cb5b92db')
+2026-10-24 16:28:07.773 - system_controller - INFO - Registered Worker (id: 'worker_4b57f505')
+2026-10-24 16:28:07.774 - system_controller - INFO - Registered Worker (id: 'worker_1138f1d2')
+2026-10-24 16:28:07.775 - system_controller - INFO - Registered Worker (id: 'worker_5f31bef3')
+2026-10-24 16:28:07.775 - system_controller - INFO - Registered Worker (id: 'worker_370ecf09')
+2026-10-24 16:28:07.776 - system_controller - INFO - Registered Worker (id: 'worker_277135b2')
+2026-10-24 16:28:07.776 - system_controller - INFO - Registered Worker (id: 'worker_bc7c0a4e')
+2026-10-24 16:28:07.777 - system_controller - INFO - Registered Worker (id: 'worker_cac1402e')
+2026-10-24 16:28:07.777 - system_controller - INFO - Registered Worker (id: 'worker_fb63c12c')
+2026-10-24 16:28:07.777 - worker_2a33764d - INFO - Connection probe for worker_2a33764d succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.777 - worker_b54f9c33 - INFO - Connection probe for worker_b54f9c33 succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.777 - worker_beb6dcd8 - INFO - Connection probe for worker_beb6dcd8 succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.778 - system_controller - INFO - Registered Worker (id: 'worker_11486906')
+2026-10-24 16:28:07.779 - system_controller - INFO - Registered Worker (id: 'worker_1a20b889')
+2026-10-24 16:28:07.779 - system_controller - INFO - Registered Worker (id: 'worker_722290e3')
+2026-10-24 16:28:07.779 - system_controller - INFO - Registered Worker (id: 'worker_ecb79d40')
+2026-10-24 16:28:07.780 - system_controller - INFO - Registered Worker (id: 'worker_29034cd5')
+2026-10-24 16:28:07.780 - system_controller - INFO - Registered Worker (id: 'worker_bef84b4f')
+2026-10-24 16:28:07.780 - system_controller - INFO - Registered Worker (id: 'worker_b3334028')
+2026-10-24 16:28:07.781 - system_controller - INFO - Registered Worker (id: 'worker_8e032ee6')
+2026-10-24 16:28:07.781 - system_controller - INFO - Registered Worker (id: 'worker_dd7389fc')
+2026-10-24 16:28:07.781 - system_controller - INFO - Registered Worker (id: 'worker_da54d96a')
+2026-10-24 16:28:07.782 - system_controller - INFO - Registered Worker (id: 'worker_1f7436ea')
+2026-10-24 16:28:07.782 - system_controller - INFO - Registered Worker (id: 'worker_d4c8c277')
+2026-10-24 16:28:07.782 - system_controller - INFO - Registered Worker (id: 'worker_948ba43a')
+2026-10-24 16:28:07.783 - system_controller - INFO - Registered Worker (id: 'worker_1dee2e4a')
+2026-10-24 16:28:07.783 - system_controller - INFO - Registered Worker (id: 'worker_9711c6e8')
+2026-10-24 16:28:07.783 - system_controller - INFO - Registered Worker (id: 'worker_0fd03e6d')
+2026-10-24 16:28:07.784 - system_controller - INFO - Registered Worker (id: 'worker_88c74110')
+2026-10-24 16:28:07.784 - system_controller - INFO - Registered Worker (id: 'worker_9a9d5d97')
+2026-10-24 16:28:07.784 - system_controller - INFO - Registered Worker (id: 'worker_fe3f9a64')
+2026-10-24 16:28:07.785 - system_controller - INFO - Registered Worker (id: 'worker_d8e78e6c')
+2026-10-24 16:28:07.785 - system_controller - INFO - Registered Worker (id: 'worker_bd495757')
+2026-10-24 16:28:07.785 - worker_65f8a73b - INFO - Connection probe for worker_65f8a73b succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.785 - system_controller - INFO - Registered Worker (id: 'worker_a02369dd')
+2026-10-24 16:28:07.786 - system_controller - INFO - Registered Worker (id: 'worker_0990ffe6')
+2026-10-24 16:28:07.786 - system_controller - INFO - Registered Worker (id: 'worker_2bda453a')
+2026-10-24 16:28:07.786 - system_controller - INFO - Registered Worker (id: 'worker_8568d12a')
+2026-10-24 16:28:07.787 - worker_0e0aa8e0 - INFO - Connection probe for worker_0e0aa8e0 succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.787 - system_controller - INFO - Registered Worker (id: 'worker_dc28a58a')
+2026-10-24 16:28:07.787 - system_controller - INFO - Registered Worker (id: 'worker_f5862f75')
+2026-10-24 16:28:07.788 - system_controller - INFO - Registered Worker (id: 'worker_023d2593')
+2026-10-24 16:28:07.788 - system_controller - INFO - Registered Worker (id: 'worker_1898d87a')
+2026-10-24 16:28:07.788 - worker_6615c8b7 - INFO - Connection probe for worker_6615c8b7 succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.788 - system_controller - INFO - Registered Worker (id: 'worker_0a330d31')
+2026-10-24 16:28:07.789 - system_controller - INFO - Registered Worker (id: 'worker_38850c1c')
+2026-10-24 16:28:07.789 - system_controller - INFO - Registered Worker (id: 'worker_ac1b7a6d')
+2026-10-24 16:28:07.789 - worker_34d70d00 - INFO - Connection probe for worker_34d70d00 succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.789 - system_controller - INFO - Registered Worker (id: 'worker_975ce14e')
+2026-10-24 16:28:07.790 - system_controller - INFO - Registered Worker (id: 'worker_544122a3')
+2026-10-24 16:28:07.790 - system_controller - INFO - Registered Worker (id: 'worker_f2798428')
+2026-10-24 16:28:07.791 - system_controller - INFO - Registered Worker (id: 'worker_31fab9d0')
+2026-10-24 16:28:07.791 - worker_8bc376fc - INFO - Connection probe for worker_8bc376fc succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.791 - system_controller - INFO - Registered Worker (id: 'worker_1d046136')
+2026-10-24 16:28:07.791 - worker_a5f95172 - INFO - Connection probe for worker_a5f95172 succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.792 - system_controller - INFO - Registered Worker (id: 'worker_752ad4b0')
+2026-10-24 16:28:07.792 - system_controller - INFO - Registered Worker (id: 'worker_41e1a2ec')
+2026-10-24 16:28:07.792 - system_controller - INFO - Registered Worker (id: 'worker_2d2f1ebe')
+2026-10-24 16:28:07.792 - system_controller - INFO - Registered Worker (id: 'worker_6e8a1b68')
+2026-10-24 16:28:07.793 - system_controller - INFO - Registered Worker (id: 'worker_6ecb7098')
+2026-10-24 16:28:07.793 - system_controller - INFO - Registered Worker (id: 'worker_c1cb71c7')
+2026-10-24 16:28:07.793 - system_controller - INFO - Registered Worker (id: 'worker_c506efa5')
+2026-10-24 16:28:07.794 - worker_bc9180b1 - INFO - Connection probe for worker_bc9180b1 succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.794 - system_controller - INFO - Registered Worker (id: 'worker_eb7d70be')
+2026-10-24 16:28:07.794 - worker_220963bd - INFO - Connection probe for worker_220963bd succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.794 - system_controller - INFO - Registered Worker (id: 'worker_f13ce681')
+2026-10-24 16:28:07.795 - system_controller - INFO - Registered Worker (id: 'worker_e55b2cef')
+2026-10-24 16:28:07.795 - system_controller - INFO - Registered Worker (id: 'worker_69694644')
+2026-10-24 16:28:07.795 - system_controller - INFO - Registered Worker (id: 'worker_69c43dcf')
+2026-10-24 16:28:07.796 - system_controller - INFO - Registered Worker (id: 'worker_f1b70273')
+2026-10-24 16:28:07.796 - system_controller - INFO - Registered Worker (id: 'worker_c3a96a1d')
+2026-10-24 16:28:07.796 - system_controller - INFO - Registered Worker (id: 'worker_4e4b7ce5')
+2026-10-24 16:28:07.796 - worker_cb928e29 - INFO - Connection probe for worker_cb928e29 succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.796 - system_controller - INFO - Registered Worker (id: 'worker_4b98dc18')
+2026-10-24 16:28:07.797 - system_controller - INFO - Registered Worker (id: 'worker_da826f68')
+2026-10-24 16:28:07.797 - system_controller - INFO - Registered Worker (id: 'worker_1440bbbe')
+2026-10-24 16:28:07.797 - system_controller - INFO - Registered Worker (id: 'worker_3cf19ffe')
+2026-10-24 16:28:07.798 - system_controller - INFO - Registered Worker (id: 'worker_ab1f6e9f')
+2026-10-24 16:28:07.798 - system_controller - INFO - Registered Worker (id: 'worker_a39c45fd')
+2026-10-24 16:28:07.798 - system_controller - INFO - Registered Worker (id: 'worker_ae8cfbd7')
+2026-10-24 16:28:07.799 - system_controller - INFO - Registered Worker (id: 'worker_642b5284')
+2026-10-24 16:28:07.799 - system_controller - INFO - Registered Worker (id: 'worker_611679c6')
+2026-10-24 16:28:07.799 - system_controller - INFO - Registered Worker (id: 'worker_13985c1f')
+2026-10-24 16:28:07.800 - system_controller - INFO - Registered Worker (id: 'worker_4cc5b9dc')
+2026-10-24 16:28:07.800 - worker_3370da82 - INFO - Connection probe for worker_3370da82 succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.800 - system_controller - INFO - Registered Worker (id: 'worker_7026ce00')
+2026-10-24 16:28:07.800 - system_controller - INFO - Registered Worker (id: 'worker_23d48283')
+2026-10-24 16:28:07.801 - system_controller - INFO - Registered Worker (id: 'worker_ef9e0b70')
+2026-10-24 16:28:07.801 - system_controller - INFO - Registered Worker (id: 'worker_b3ed3c6d')
+2026-10-24 16:28:07.801 - worker_f15cd72f - INFO - Connection probe for worker_f15cd72f succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.801 - system_controller - INFO - Registered Worker (id: 'worker_b8e550db')
+2026-10-24 16:28:07.802 - system_controller - INFO - Registered Worker (id: 'worker_a0a22e63')
+2026-10-24 16:28:07.802 - system_controller - INFO - Registered Worker (id: 'worker_c9ad4218')
+2026-10-24 16:28:07.802 - system_controller - INFO - Registered Worker (id: 'worker_76a258df')
+2026-10-24 16:28:07.803 - system_controller - INFO - Registered Worker (id: 'worker_bb5e9bd9')
+2026-10-24 16:28:07.803 - worker_f036f9d7 - INFO - Connection probe for worker_f036f9d7 succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.803 - system_controller - INFO - Registered Worker (id: 'worker_c02b92a0')
+2026-10-24 16:28:07.803 - system_controller - INFO - Registered Worker (id: 'worker_0c81428d')
+2026-10-24 16:28:07.804 - system_controller - INFO - Registered Worker (id: 'worker_ed6a79d5')
+2026-10-24 16:28:07.804 - system_controller - INFO - Registered Worker (id: 'worker_e6b9037e')
+2026-10-24 16:28:07.804 - system_controller - INFO - Registered Worker (id: 'worker_5a354344')
+2026-10-24 16:28:07.804 - system_controller - INFO - Registered Worker (id: 'worker_2519f9d7')
+2026-10-24 16:28:07.805 - system_controller - INFO - Registered Worker (id: 'worker_cb2a061e')
+2026-10-24 16:28:07.805 - worker_4321e75d - INFO - Connection probe for worker_4321e75d succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.805 - system_controller - INFO - Registered Worker (id: 'worker_ae15b4eb')
+2026-10-24 16:28:07.805 - system_controller - INFO - Registered Worker (id: 'worker_a18702e9')
+2026-10-24 16:28:07.806 - system_controller - INFO - Registered Worker (id: 'worker_0468911c')
+2026-10-24 16:28:07.806 - system_controller - INFO - Registered Worker (id: 'worker_ea7a6e8b')
+2026-10-24 16:28:07.806 - system_controller - INFO - Registered Worker (id: 'worker_fb9e0460')
+2026-10-24 16:28:07.807 - system_controller - INFO - Registered Worker (id: 'worker_499dec79')
+2026-10-24 16:28:07.807 - system_controller - INFO - Registered Worker (id: 'worker_cc1f1f90')
+2026-10-24 16:28:07.808 - system_controller - INFO - Registered Worker (id: 'worker_907fac4f')
+2026-10-24 16:28:07.808 - system_controller - INFO - Registered Worker (id: 'worker_c80b1236')
+2026-10-24 16:28:07.809 - system_controller - INFO - Registered Worker (id: 'worker_1476665b')
+2026-10-24 16:28:07.809 - system_controller - INFO - Registered Worker (id: 'worker_6a343397')
+2026-10-24 16:28:07.809 - system_controller - INFO - Registered Worker (id: 'worker_90dd81f7')
+2026-10-24 16:28:07.809 - worker_04cff9c3 - INFO - Connection probe for worker_04cff9c3 succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.810 - system_controller - INFO - Registered Worker (id: 'worker_559542df')
+2026-10-24 16:28:07.810 - system_controller - INFO - Registered Worker (id: 'worker_7f0a00ee')
+2026-10-24 16:28:07.811 - system_controller - INFO - Registered Worker (id: 'worker_2f32ea3f')
+2026-10-24 16:28:07.811 - worker_7e606dca - INFO - Connection probe for worker_7e606dca succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.811 - system_controller - INFO - Registered Worker (id: 'worker_dabd859f')
+2026-10-24 16:28:07.812 - system_controller - INFO - Registered Worker (id: 'worker_79074f95')
+2026-10-24 16:28:07.812 - system_controller - INFO - Registered Worker (id: 'worker_2a33764d')
+2026-10-24 16:28:07.813 - system_controller - INFO - Registered Worker (id: 'worker_b54f9c33')
+2026-10-24 16:28:07.813 - system_controller - INFO - Registered Worker (id: 'worker_beb6dcd8')
+2026-10-24 16:28:07.814 - system_controller - INFO - Server metrics disabled - no Prometheus endpoints reachable
+2026-10-24 16:28:07.814 - system_controller - INFO - Waiting for result domains: profile, telemetry
+2026-10-24 16:28:07.815 - system_controller - INFO - Registered Worker (id: 'worker_65f8a73b')
+2026-10-24 16:28:07.815 - worker_5411966c - INFO - Connection probe for worker_5411966c succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.815 - system_controller - INFO - Registered Worker (id: 'worker_0e0aa8e0')
+2026-10-24 16:28:07.816 - system_controller - INFO - Registered Worker (id: 'worker_6615c8b7')
+2026-10-24 16:28:07.816 - system_controller - INFO - Registered Worker (id: 'worker_34d70d00')
+2026-10-24 16:28:07.816 - system_controller - INFO - Registered Worker (id: 'worker_8bc376fc')
+2026-10-24 16:28:07.817 - system_controller - INFO - Registered Worker (id: 'worker_a5f95172')
+2026-10-24 16:28:07.817 - system_controller - INFO - Registered Worker (id: 'worker_bc9180b1')
+2026-10-24 16:28:07.818 - system_controller - INFO - Registered Worker (id: 'worker_220963bd')
+2026-10-24 16:28:07.818 - system_controller - INFO - Registered Worker (id: 'worker_cb928e29')
+2026-10-24 16:28:07.818 - system_controller - INFO - Registered Worker (id: 'worker_3370da82')
+2026-10-24 16:28:07.819 - system_controller - INFO - Registered Worker (id: 'worker_f15cd72f')
+2026-10-24 16:28:07.819 - system_controller - INFO - Registered Worker (id: 'worker_f036f9d7')
+2026-10-24 16:28:07.820 - system_controller - INFO - Registered Worker (id: 'worker_4321e75d')
+2026-10-24 16:28:07.821 - system_controller - INFO - Registered Worker (id: 'worker_04cff9c3')
+2026-10-24 16:28:07.821 - system_controller - INFO - Registered Worker (id: 'worker_7e606dca')
+2026-10-24 16:28:07.821 - system_controller - INFO - Registered Worker (id: 'worker_5411966c')
+2026-10-24 16:28:07.822 - worker_7338436a - INFO - Connection probe for worker_7338436a succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.825 - worker_6d2ec555 - INFO - Connection probe for worker_6d2ec555 succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.827 - gpu_telemetry_manager - WARNING - GPU Telemetry: http://localhost:9400/metrics is not reachable
+2026-10-24 16:28:07.828 - worker_c5dc806f - INFO - Connection probe for worker_c5dc806f succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.828 - gpu_telemetry_manager - WARNING - GPU Telemetry: http://localhost:9401/metrics is not reachable
+2026-10-24 16:28:07.828 - system_controller - INFO - Registered Worker (id: 'worker_7338436a')
+2026-10-24 16:28:07.831 - system_controller - INFO - Registered Worker (id: 'worker_6d2ec555')
+2026-10-24 16:28:07.833 - worker_e8696c62 - INFO - Connection probe for worker_e8696c62 succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.834 - system_controller - INFO - DCGM telemetry skipped: no telemetry sources reachable
+2026-10-24 16:28:07.834 - system_controller - INFO - Waiting for result domains: profile
+2026-10-24 16:28:07.834 - worker_54031fd6 - INFO - Connection probe for worker_54031fd6 succeeded after 9 attempts (0.8s)
+2026-10-24 16:28:07.834 - system_controller - INFO - Registered Worker (id: 'worker_c5dc806f')
+2026-10-24 16:28:07.836 - worker_737fe80d - INFO - Connection probe for worker_737fe80d succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.837 - worker_771cba3e - INFO - Connection probe for worker_771cba3e succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.839 - worker_8ad6c732 - INFO - Connection probe for worker_8ad6c732 succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.839 - worker_ec6ce6fd - INFO - Connection probe for worker_ec6ce6fd succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.839 - system_controller - INFO - Registered Worker (id: 'worker_54031fd6')
+2026-10-24 16:28:07.840 - system_controller - INFO - Registered Worker (id: 'worker_e8696c62')
+2026-10-24 16:28:07.842 - system_controller - INFO - Registered Worker (id: 'worker_771cba3e')
+2026-10-24 16:28:07.842 - system_controller - INFO - Registered Worker (id: 'worker_737fe80d')
+2026-10-24 16:28:07.842 - worker_20dc4a0f - INFO - Connection probe for worker_20dc4a0f succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.845 - system_controller - INFO - Registered Worker (id: 'worker_ec6ce6fd')
+2026-10-24 16:28:07.845 - system_controller - INFO - Registered Worker (id: 'worker_8ad6c732')
+2026-10-24 16:28:07.845 - worker_d70443a5 - INFO - Connection probe for worker_d70443a5 succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.847 - worker_55af1218 - INFO - Connection probe for worker_55af1218 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.847 - worker_398592a7 - INFO - Connection probe for worker_398592a7 succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.848 - system_controller - INFO - Registered Worker (id: 'worker_20dc4a0f')
+2026-10-24 16:28:07.848 - worker_37ea6ad7 - INFO - Connection probe for worker_37ea6ad7 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.851 - system_controller - INFO - Registered Worker (id: 'worker_d70443a5')
+2026-10-24 16:28:07.851 - system_controller - INFO - Registered Worker (id: 'worker_55af1218')
+2026-10-24 16:28:07.851 - system_controller - INFO - Registered Worker (id: 'worker_398592a7')
+2026-10-24 16:28:07.853 - worker_0faa2b7f - INFO - Connection probe for worker_0faa2b7f succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.853 - system_controller - INFO - Registered Worker (id: 'worker_37ea6ad7')
+2026-10-24 16:28:07.854 - worker_13257d54 - INFO - Connection probe for worker_13257d54 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.855 - worker_30b8b9c5 - INFO - Connection probe for worker_30b8b9c5 succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.856 - worker_e3ef8a8e - INFO - Connection probe for worker_e3ef8a8e succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.857 - worker_793988fe - INFO - Connection probe for worker_793988fe succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.859 - system_controller - INFO - Registered Worker (id: 'worker_0faa2b7f')
+2026-10-24 16:28:07.859 - worker_7b7ed122 - INFO - Connection probe for worker_7b7ed122 succeeded after 9 attempts (0.8s)
+2026-10-24 16:28:07.859 - system_controller - INFO - Registered Worker (id: 'worker_13257d54')
+2026-10-24 16:28:07.860 - system_controller - INFO - Registered Worker (id: 'worker_30b8b9c5')
+2026-10-24 16:28:07.862 - system_controller - INFO - Registered Worker (id: 'worker_e3ef8a8e')
+2026-10-24 16:28:07.862 - system_controller - INFO - Registered Worker (id: 'worker_793988fe')
+2026-10-24 16:28:07.862 - worker_af620897 - INFO - Connection probe for worker_af620897 succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.864 - system_controller - INFO - Registered Worker (id: 'worker_7b7ed122')
+2026-10-24 16:28:07.866 - worker_a260dd09 - INFO - Connection probe for worker_a260dd09 succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.866 - worker_b0a6c394 - INFO - Connection probe for worker_b0a6c394 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.866 - worker_28a81dd2 - INFO - Connection probe for worker_28a81dd2 succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.866 - worker_345aee2d - INFO - Connection probe for worker_345aee2d succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.866 - worker_eea252d1 - INFO - Connection probe for worker_eea252d1 succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.867 - system_controller - INFO - Registered Worker (id: 'worker_af620897')
+2026-10-24 16:28:07.868 - worker_1815061d - INFO - Connection probe for worker_1815061d succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.870 - worker_6768707a - INFO - Connection probe for worker_6768707a succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.871 - system_controller - INFO - Registered Worker (id: 'worker_a260dd09')
+2026-10-24 16:28:07.871 - worker_4eeb8f1e - INFO - Connection probe for worker_4eeb8f1e succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.871 - system_controller - INFO - Registered Worker (id: 'worker_b0a6c394')
+2026-10-24 16:28:07.871 - system_controller - INFO - Registered Worker (id: 'worker_28a81dd2')
+2026-10-24 16:28:07.872 - system_controller - INFO - Registered Worker (id: 'worker_345aee2d')
+2026-10-24 16:28:07.872 - system_controller - INFO - Registered Worker (id: 'worker_eea252d1')
+2026-10-24 16:28:07.873 - system_controller - INFO - Registered Worker (id: 'worker_1815061d')
+2026-10-24 16:28:07.873 - worker_32747e58 - INFO - Connection probe for worker_32747e58 succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.876 - worker_c0181580 - INFO - Connection probe for worker_c0181580 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.876 - worker_eecf0b11 - INFO - Connection probe for worker_eecf0b11 succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.876 - worker_6cd2efee - INFO - Connection probe for worker_6cd2efee succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.876 - system_controller - INFO - Registered Worker (id: 'worker_6768707a')
+2026-10-24 16:28:07.877 - system_controller - INFO - Registered Worker (id: 'worker_4eeb8f1e')
+2026-10-24 16:28:07.877 - system_controller - INFO - Registered Worker (id: 'worker_32747e58')
+2026-10-24 16:28:07.878 - worker_93c27546 - INFO - Connection probe for worker_93c27546 succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.881 - worker_c9dabb41 - INFO - Connection probe for worker_c9dabb41 succeeded after 8 attempts (0.7s)
+2026-10-24 16:28:07.881 - worker_ba6fc1e8 - INFO - Connection probe for worker_ba6fc1e8 succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.882 - worker_a15e3881 - INFO - Connection probe for worker_a15e3881 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.882 - system_controller - INFO - Registered Worker (id: 'worker_c0181580')
+2026-10-24 16:28:07.882 - system_controller - INFO - Registered Worker (id: 'worker_eecf0b11')
+2026-10-24 16:28:07.883 - system_controller - INFO - Registered Worker (id: 'worker_6cd2efee')
+2026-10-24 16:28:07.883 - system_controller - INFO - Registered Worker (id: 'worker_93c27546')
+2026-10-24 16:28:07.883 - worker_a7a95dc9 - INFO - Connection probe for worker_a7a95dc9 succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.885 - system_controller - INFO - Registered Worker (id: 'worker_c9dabb41')
+2026-10-24 16:28:07.886 - system_controller - INFO - Registered Worker (id: 'worker_ba6fc1e8')
+2026-10-24 16:28:07.889 - system_controller - INFO - Registered Worker (id: 'worker_a15e3881')
+2026-10-24 16:28:07.889 - system_controller - INFO - Registered Worker (id: 'worker_a7a95dc9')
+2026-10-24 16:28:07.890 - worker_80cc136b - INFO - Connection probe for worker_80cc136b succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.893 - worker_f7f88497 - INFO - Connection probe for worker_f7f88497 succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.894 - worker_beca8607 - INFO - Connection probe for worker_beca8607 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.895 - system_controller - INFO - Registered Worker (id: 'worker_80cc136b')
+2026-10-24 16:28:07.897 - worker_0c53a25e - INFO - Connection probe for worker_0c53a25e succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.897 - worker_f75ac90a - INFO - Connection probe for worker_f75ac90a succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.899 - system_controller - INFO - Registered Worker (id: 'worker_f7f88497')
+2026-10-24 16:28:07.899 - system_controller - INFO - Registered Worker (id: 'worker_beca8607')
+2026-10-24 16:28:07.900 - worker_41d64d1d - INFO - Connection probe for worker_41d64d1d succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.900 - worker_c7ff6c58 - INFO - Connection probe for worker_c7ff6c58 succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.900 - worker_8a05b332 - INFO - Connection probe for worker_8a05b332 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.901 - worker_baff5fa2 - INFO - Connection probe for worker_baff5fa2 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:07.901 - worker_3555adee - INFO - Connection probe for worker_3555adee succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.901 - worker_e4edc608 - INFO - Connection probe for worker_e4edc608 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:07.904 - worker_e29b369f - INFO - Connection probe for worker_e29b369f succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.904 - worker_1dc054f8 - INFO - Connection probe for worker_1dc054f8 succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.904 - system_controller - INFO - Registered Worker (id: 'worker_f75ac90a')
+2026-10-24 16:28:07.904 - worker_2a5e5e9b - INFO - Connection probe for worker_2a5e5e9b succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.904 - worker_468d6eb1 - INFO - Connection probe for worker_468d6eb1 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.904 - system_controller - INFO - Registered Worker (id: 'worker_0c53a25e')
+2026-10-24 16:28:07.905 - system_controller - INFO - Registered Worker (id: 'worker_8a05b332')
+2026-10-24 16:28:07.905 - system_controller - INFO - Registered Worker (id: 'worker_3555adee')
+2026-10-24 16:28:07.905 - system_controller - INFO - Registered Worker (id: 'worker_e4edc608')
+2026-10-24 16:28:07.907 - system_controller - INFO - Registered Worker (id: 'worker_c7ff6c58')
+2026-10-24 16:28:07.907 - system_controller - INFO - Registered Worker (id: 'worker_41d64d1d')
+2026-10-24 16:28:07.908 - system_controller - INFO - Registered Worker (id: 'worker_baff5fa2')
+2026-10-24 16:28:07.908 - system_controller - INFO - Registered Worker (id: 'worker_e29b369f')
+2026-10-24 16:28:07.908 - system_controller - INFO - Registered Worker (id: 'worker_1dc054f8')
+2026-10-24 16:28:07.908 - worker_3d0cb750 - INFO - Connection probe for worker_3d0cb750 succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.911 - system_controller - INFO - Registered Worker (id: 'worker_2a5e5e9b')
+2026-10-24 16:28:07.911 - system_controller - INFO - Registered Worker (id: 'worker_468d6eb1')
+2026-10-24 16:28:07.914 - system_controller - INFO - Registered Worker (id: 'worker_3d0cb750')
+2026-10-24 16:28:07.915 - worker_ed1be504 - INFO - Connection probe for worker_ed1be504 succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.915 - worker_5a2f9246 - INFO - Connection probe for worker_5a2f9246 succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.917 - worker_2eb805db - INFO - Connection probe for worker_2eb805db succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.917 - worker_23a05ef9 - INFO - Connection probe for worker_23a05ef9 succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.920 - worker_83e482b3 - INFO - Connection probe for worker_83e482b3 succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.921 - worker_882e9e23 - INFO - Connection probe for worker_882e9e23 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.922 - worker_5b5b15fd - INFO - Connection probe for worker_5b5b15fd succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.923 - system_controller - INFO - Registered Worker (id: 'worker_5a2f9246')
+2026-10-24 16:28:07.923 - system_controller - INFO - Registered Worker (id: 'worker_ed1be504')
+2026-10-24 16:28:07.923 - system_controller - INFO - Registered Worker (id: 'worker_23a05ef9')
+2026-10-24 16:28:07.923 - system_controller - INFO - Registered Worker (id: 'worker_2eb805db')
+2026-10-24 16:28:07.924 - worker_5e2de456 - INFO - Connection probe for worker_5e2de456 succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.924 - system_controller - INFO - Registered Worker (id: 'worker_83e482b3')
+2026-10-24 16:28:07.925 - system_controller - INFO - Registered Worker (id: 'worker_882e9e23')
+2026-10-24 16:28:07.927 - worker_edf4b41c - INFO - Connection probe for worker_edf4b41c succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.927 - worker_5efafce8 - INFO - Connection probe for worker_5efafce8 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.929 - worker_e0c04520 - INFO - Connection probe for worker_e0c04520 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.929 - worker_b9c08152 - INFO - Connection probe for worker_b9c08152 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.930 - system_controller - INFO - Registered Worker (id: 'worker_5b5b15fd')
+2026-10-24 16:28:07.930 - system_controller - INFO - Registered Worker (id: 'worker_5e2de456')
+2026-10-24 16:28:07.933 - worker_8326a2c3 - INFO - Connection probe for worker_8326a2c3 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.933 - worker_f813e255 - INFO - Connection probe for worker_f813e255 succeeded after 7 attempts (0.6s)
+2026-10-24 16:28:07.933 - worker_4aa6e856 - INFO - Connection probe for worker_4aa6e856 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.935 - system_controller - INFO - Registered Worker (id: 'worker_5efafce8')
+2026-10-24 16:28:07.936 - system_controller - INFO - Registered Worker (id: 'worker_edf4b41c')
+2026-10-24 16:28:07.936 - system_controller - INFO - Registered Worker (id: 'worker_b9c08152')
+2026-10-24 16:28:07.936 - system_controller - INFO - Registered Worker (id: 'worker_e0c04520')
+2026-10-24 16:28:07.937 - worker_c3f95066 - INFO - Connection probe for worker_c3f95066 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.939 - worker_f33e09f2 - INFO - Connection probe for worker_f33e09f2 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.939 - worker_874ac7f5 - INFO - Connection probe for worker_874ac7f5 succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.939 - worker_3c24c5a2 - INFO - Connection probe for worker_3c24c5a2 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.939 - system_controller - INFO - Registered Worker (id: 'worker_f813e255')
+2026-10-24 16:28:07.940 - system_controller - INFO - Registered Worker (id: 'worker_8326a2c3')
+2026-10-24 16:28:07.940 - system_controller - INFO - Registered Worker (id: 'worker_4aa6e856')
+2026-10-24 16:28:07.942 - worker_ff794bab - INFO - Connection probe for worker_ff794bab succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.942 - worker_5f20909b - INFO - Connection probe for worker_5f20909b succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.942 - worker_87c95590 - INFO - Connection probe for worker_87c95590 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.943 - system_controller - INFO - Registered Worker (id: 'worker_c3f95066')
+2026-10-24 16:28:07.944 - system_controller - INFO - Registered Worker (id: 'worker_3c24c5a2')
+2026-10-24 16:28:07.944 - system_controller - INFO - Registered Worker (id: 'worker_f33e09f2')
+2026-10-24 16:28:07.944 - system_controller - INFO - Registered Worker (id: 'worker_874ac7f5')
+2026-10-24 16:28:07.944 - worker_ce86c6e1 - INFO - Connection probe for worker_ce86c6e1 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.947 - system_controller - INFO - Registered Worker (id: 'worker_ff794bab')
+2026-10-24 16:28:07.947 - system_controller - INFO - Registered Worker (id: 'worker_87c95590')
+2026-10-24 16:28:07.948 - worker_6ff1a824 - INFO - Connection probe for worker_6ff1a824 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.948 - worker_abeb2dd8 - INFO - Connection probe for worker_abeb2dd8 succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.949 - worker_59521319 - INFO - Connection probe for worker_59521319 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.949 - worker_f169dbc2 - INFO - Connection probe for worker_f169dbc2 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.949 - system_controller - INFO - Registered Worker (id: 'worker_5f20909b')
+2026-10-24 16:28:07.950 - system_controller - INFO - Registered Worker (id: 'worker_ce86c6e1')
+2026-10-24 16:28:07.950 - worker_17b377ee - INFO - Connection probe for worker_17b377ee succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.953 - system_controller - INFO - Registered Worker (id: 'worker_6ff1a824')
+2026-10-24 16:28:07.954 - system_controller - INFO - Registered Worker (id: 'worker_abeb2dd8')
+2026-10-24 16:28:07.954 - system_controller - INFO - Registered Worker (id: 'worker_f169dbc2')
+2026-10-24 16:28:07.954 - system_controller - INFO - Registered Worker (id: 'worker_59521319')
+2026-10-24 16:28:07.954 - worker_35655d14 - INFO - Connection probe for worker_35655d14 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.955 - system_controller - INFO - Registered Worker (id: 'worker_17b377ee')
+2026-10-24 16:28:07.957 - worker_74cdcb72 - INFO - Connection probe for worker_74cdcb72 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.958 - worker_4481b232 - INFO - Connection probe for worker_4481b232 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.958 - worker_5307e0a2 - INFO - Connection probe for worker_5307e0a2 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.960 - system_controller - INFO - Registered Worker (id: 'worker_35655d14')
+2026-10-24 16:28:07.960 - system_controller - INFO - Registered Worker (id: 'worker_74cdcb72')
+2026-10-24 16:28:07.962 - worker_8aa46136 - INFO - Connection probe for worker_8aa46136 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.962 - system_controller - INFO - Registered Worker (id: 'worker_5307e0a2')
+2026-10-24 16:28:07.962 - worker_ced93292 - INFO - Connection probe for worker_ced93292 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.963 - system_controller - INFO - Registered Worker (id: 'worker_4481b232')
+2026-10-24 16:28:07.963 - worker_deb81f26 - INFO - Connection probe for worker_deb81f26 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:07.963 - worker_b5144886 - INFO - Connection probe for worker_b5144886 succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.965 - worker_322407a8 - INFO - Connection probe for worker_322407a8 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:07.965 - worker_b6b664dc - INFO - Connection probe for worker_b6b664dc succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.966 - system_controller - INFO - Registered Worker (id: 'worker_8aa46136')
+2026-10-24 16:28:07.967 - system_controller - INFO - Registered Worker (id: 'worker_ced93292')
+2026-10-24 16:28:07.967 - system_controller - INFO - Registered Worker (id: 'worker_deb81f26')
+2026-10-24 16:28:07.967 - system_controller - INFO - Registered Worker (id: 'worker_b5144886')
+2026-10-24 16:28:07.968 - system_controller - INFO - Registered Worker (id: 'worker_322407a8')
+2026-10-24 16:28:07.968 - system_controller - INFO - Registered Worker (id: 'worker_b6b664dc')
+2026-10-24 16:28:07.970 - worker_a9a7615f - INFO - Connection probe for worker_a9a7615f succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.971 - worker_72f5855d - INFO - Connection probe for worker_72f5855d succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:07.973 - worker_48ba74f4 - INFO - Connection probe for worker_48ba74f4 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.973 - worker_7c0de780 - INFO - Connection probe for worker_7c0de780 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.973 - worker_7c000621 - INFO - Connection probe for worker_7c000621 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:07.974 - system_controller - INFO - Registered Worker (id: 'worker_a9a7615f')
+2026-10-24 16:28:07.976 - system_controller - INFO - Registered Worker (id: 'worker_72f5855d')
+2026-10-24 16:28:07.976 - record_processor_c30e5759 - INFO - Connection probe for record_processor_c30e5759 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:07.976 - system_controller - INFO - Registered Worker (id: 'worker_7c000621')
+2026-10-24 16:28:07.977 - system_controller - INFO - Registered Worker (id: 'worker_7c0de780')
+2026-10-24 16:28:07.977 - system_controller - INFO - Registered Worker (id: 'worker_48ba74f4')
+2026-10-24 16:28:07.978 - record_processor_ba112cc1 - INFO - Connection probe for record_processor_ba112cc1 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:07.978 - system_controller - INFO - Registered Record Processor (id: 'record_processor_c30e5759')
+2026-10-24 16:28:07.979 - worker_c2c0459a - INFO - Connection probe for worker_c2c0459a succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:07.980 - record_processor_396b1917 - INFO - Connection probe for record_processor_396b1917 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:07.981 - record_processor_6ef2f42a - INFO - Connection probe for record_processor_6ef2f42a succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:07.981 - record_processor_12a4f6c9 - INFO - Connection probe for record_processor_12a4f6c9 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:07.981 - system_controller - INFO - Registered Record Processor (id: 'record_processor_ba112cc1')
+2026-10-24 16:28:07.982 - record_processor_dd667443 - INFO - Connection probe for record_processor_dd667443 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:07.983 - system_controller - INFO - Registered Record Processor (id: 'record_processor_396b1917')
+2026-10-24 16:28:07.983 - system_controller - INFO - Registered Worker (id: 'worker_c2c0459a')
+2026-10-24 16:28:07.984 - worker_014fe1f2 - INFO - Connection probe for worker_014fe1f2 succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.984 - system_controller - INFO - Registered Record Processor (id: 'record_processor_12a4f6c9')
+2026-10-24 16:28:07.984 - system_controller - INFO - Registered Record Processor (id: 'record_processor_6ef2f42a')
+2026-10-24 16:28:07.985 - record_processor_d95b51f0 - INFO - Connection probe for record_processor_d95b51f0 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:07.985 - worker_0aacb57c - INFO - Connection probe for worker_0aacb57c succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.985 - record_processor_8316248b - INFO - Connection probe for record_processor_8316248b succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:07.986 - system_controller - INFO - Registered Record Processor (id: 'record_processor_dd667443')
+2026-10-24 16:28:07.987 - system_controller - INFO - Registered Worker (id: 'worker_014fe1f2')
+2026-10-24 16:28:07.988 - worker_1e9187df - INFO - Connection probe for worker_1e9187df succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:07.988 - system_controller - INFO - Registered Worker (id: 'worker_0aacb57c')
+2026-10-24 16:28:07.989 - system_controller - INFO - Registered Record Processor (id: 'record_processor_8316248b')
+2026-10-24 16:28:07.989 - system_controller - INFO - Registered Record Processor (id: 'record_processor_d95b51f0')
+2026-10-24 16:28:07.989 - worker_f16a38ad - INFO - Connection probe for worker_f16a38ad succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.989 - worker_3da690e2 - INFO - Connection probe for worker_3da690e2 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:07.991 - worker_f35098c9 - INFO - Connection probe for worker_f35098c9 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:07.991 - system_controller - INFO - Registered Worker (id: 'worker_1e9187df')
+2026-10-24 16:28:07.992 - worker_b279f427 - INFO - Connection probe for worker_b279f427 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:07.992 - worker_026f3ae0 - INFO - Connection probe for worker_026f3ae0 succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.992 - record_processor_c77b38fa - INFO - Connection probe for record_processor_c77b38fa succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:07.993 - system_controller - INFO - Registered Worker (id: 'worker_f16a38ad')
+2026-10-24 16:28:07.993 - system_controller - INFO - Registered Worker (id: 'worker_3da690e2')
+2026-10-24 16:28:07.994 - worker_2b8eacb8 - INFO - Connection probe for worker_2b8eacb8 succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:07.994 - system_controller - INFO - Registered Worker (id: 'worker_f35098c9')
+2026-10-24 16:28:07.996 - system_controller - INFO - Registered Worker (id: 'worker_026f3ae0')
+2026-10-24 16:28:07.996 - system_controller - INFO - Registered Worker (id: 'worker_b279f427')
+2026-10-24 16:28:07.996 - system_controller - INFO - Registered Record Processor (id: 'record_processor_c77b38fa')
+2026-10-24 16:28:07.998 - worker_b3e81415 - INFO - Connection probe for worker_b3e81415 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:07.998 - system_controller - INFO - Registered Worker (id: 'worker_2b8eacb8')
+2026-10-24 16:28:08.001 - system_controller - INFO - Registered Worker (id: 'worker_b3e81415')
+2026-10-24 16:28:08.004 - worker_35a1d2a8 - INFO - Connection probe for worker_35a1d2a8 succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:08.007 - worker_f671ec59 - INFO - Connection probe for worker_f671ec59 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:08.007 - worker_f3b92716 - INFO - Connection probe for worker_f3b92716 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:08.007 - worker_d53c59ad - INFO - Connection probe for worker_d53c59ad succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:08.007 - system_controller - INFO - Registered Worker (id: 'worker_35a1d2a8')
+2026-10-24 16:28:08.008 - worker_df98fc83 - INFO - Connection probe for worker_df98fc83 succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:08.009 - worker_38050f59 - INFO - Connection probe for worker_38050f59 succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:08.010 - worker_a490bb48 - INFO - Connection probe for worker_a490bb48 succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:08.011 - system_controller - INFO - Registered Worker (id: 'worker_f671ec59')
+2026-10-24 16:28:08.011 - system_controller - INFO - Registered Worker (id: 'worker_f3b92716')
+2026-10-24 16:28:08.012 - system_controller - INFO - Registered Worker (id: 'worker_d53c59ad')
+2026-10-24 16:28:08.012 - system_controller - INFO - Registered Worker (id: 'worker_df98fc83')
+2026-10-24 16:28:08.012 - worker_2d37b7e9 - INFO - Connection probe for worker_2d37b7e9 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:08.012 - system_controller - INFO - Registered Worker (id: 'worker_a490bb48')
+2026-10-24 16:28:08.014 - worker_7b55843a - INFO - Connection probe for worker_7b55843a succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:08.014 - worker_e9fe80c8 - INFO - Connection probe for worker_e9fe80c8 succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:08.014 - worker_72e467f3 - INFO - Connection probe for worker_72e467f3 succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:08.014 - system_controller - INFO - Registered Worker (id: 'worker_38050f59')
+2026-10-24 16:28:08.015 - worker_961db3bc - INFO - Connection probe for worker_961db3bc succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:08.015 - worker_25f5481d - INFO - Connection probe for worker_25f5481d succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:08.017 - system_controller - INFO - Registered Worker (id: 'worker_2d37b7e9')
+2026-10-24 16:28:08.018 - worker_353054db - INFO - Connection probe for worker_353054db succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:08.018 - system_controller - INFO - Registered Worker (id: 'worker_7b55843a')
+2026-10-24 16:28:08.019 - system_controller - INFO - Registered Worker (id: 'worker_e9fe80c8')
+2026-10-24 16:28:08.019 - system_controller - INFO - Registered Worker (id: 'worker_72e467f3')
+2026-10-24 16:28:08.019 - system_controller - INFO - Registered Worker (id: 'worker_961db3bc')
+2026-10-24 16:28:08.019 - system_controller - INFO - Registered Worker (id: 'worker_25f5481d')
+2026-10-24 16:28:08.022 - system_controller - INFO - Registered Worker (id: 'worker_353054db')
+2026-10-24 16:28:08.022 - worker_44b14d02 - INFO - Connection probe for worker_44b14d02 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:08.023 - system_controller - INFO - Registered Worker (id: 'worker_61a826fd')
+2026-10-24 16:28:08.023 - system_controller - INFO - Registered Worker (id: 'worker_44b14d02')
+2026-10-24 16:28:08.023 - system_controller - INFO - Registered Worker (id: 'worker_30261f2b')
+2026-10-24 16:28:08.026 - worker_78e14c2b - INFO - Connection probe for worker_78e14c2b succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:08.027 - system_controller - INFO - Registered Worker (id: 'worker_78e14c2b')
+2026-10-24 16:28:08.027 - worker_d99838f3 - INFO - Connection probe for worker_d99838f3 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:08.028 - system_controller - INFO - Registered Worker (id: 'worker_d99838f3')
+2026-10-24 16:28:08.029 - worker_9a5fd8bb - INFO - Connection probe for worker_9a5fd8bb succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:08.030 - system_controller - INFO - Registered Worker (id: 'worker_9a5fd8bb')
+2026-10-24 16:28:08.030 - worker_e8d9a96a - INFO - Connection probe for worker_e8d9a96a succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:08.030 - system_controller - INFO - Registered Worker (id: 'worker_cdd3542f')
+2026-10-24 16:28:08.031 - system_controller - INFO - Registered Worker (id: 'worker_e8d9a96a')
+2026-10-24 16:28:08.033 - worker_89343a03 - INFO - Connection probe for worker_89343a03 succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:08.034 - system_controller - INFO - Registered Worker (id: 'worker_89343a03')
+2026-10-24 16:28:08.034 - worker_d4b24752 - INFO - Connection probe for worker_d4b24752 succeeded after 5 attempts (0.4s)
+2026-10-24 16:28:08.035 - system_controller - INFO - Registered Worker (id: 'worker_d4b24752')
+2026-10-24 16:28:08.035 - system_controller - INFO - Registered Worker (id: 'worker_884ab293')
+2026-10-24 16:28:08.035 - worker_e1bd7166 - INFO - Connection probe for worker_e1bd7166 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:08.036 - system_controller - INFO - Registered Worker (id: 'worker_e1bd7166')
+2026-10-24 16:28:08.041 - worker_b317b32d - INFO - Connection probe for worker_b317b32d succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:08.042 - system_controller - INFO - Registered Worker (id: 'worker_b317b32d')
+2026-10-24 16:28:08.044 - system_controller - INFO - Registered Worker (id: 'worker_9434a3cb')
+2026-10-24 16:28:08.044 - worker_ff55cbb8 - INFO - Connection probe for worker_ff55cbb8 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:08.045 - system_controller - INFO - Registered Worker (id: 'worker_ff55cbb8')
+2026-10-24 16:28:08.046 - worker_57a42f39 - INFO - Connection probe for worker_57a42f39 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:08.047 - system_controller - INFO - Registered Worker (id: 'worker_57a42f39')
+2026-10-24 16:28:08.047 - worker_4491c212 - INFO - Connection probe for worker_4491c212 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:08.048 - system_controller - INFO - Registered Worker (id: 'worker_4491c212')
+2026-10-24 16:28:08.052 - system_controller - INFO - Registered Worker (id: 'worker_1a694945')
+2026-10-24 16:28:08.059 - worker_44c08dd2 - INFO - Connection probe for worker_44c08dd2 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:08.059 - system_controller - INFO - Registered Worker (id: 'worker_44c08dd2')
+2026-10-24 16:28:08.059 - worker_aeb60e7f - INFO - Connection probe for worker_aeb60e7f succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:08.060 - system_controller - INFO - Registered Worker (id: 'worker_aeb60e7f')
+2026-10-24 16:28:08.061 - system_controller - INFO - Registered Worker (id: 'worker_eead5d5b')
+2026-10-24 16:28:08.061 - worker_25d1099a - INFO - Connection probe for worker_25d1099a succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:08.061 - worker_b4feaee9 - INFO - Connection probe for worker_b4feaee9 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:08.061 - system_controller - INFO - Registered Worker (id: 'worker_25d1099a')
+2026-10-24 16:28:08.061 - worker_e1428e3a - INFO - Connection probe for worker_e1428e3a succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:08.062 - system_controller - INFO - Registered Worker (id: 'worker_b4feaee9')
+2026-10-24 16:28:08.062 - system_controller - INFO - Registered Worker (id: 'worker_e1428e3a')
+2026-10-24 16:28:08.064 - worker_fab15ce9 - INFO - Connection probe for worker_fab15ce9 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:08.064 - system_controller - INFO - Registered Worker (id: 'worker_fab15ce9')
+2026-10-24 16:28:08.065 - worker_5f8042b4 - INFO - Connection probe for worker_5f8042b4 succeeded after 4 attempts (0.3s)
+2026-10-24 16:28:08.065 - system_controller - INFO - Registered Worker (id: 'worker_5f8042b4')
+2026-10-24 16:28:08.069 - worker_759b2402 - INFO - Connection probe for worker_759b2402 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:08.070 - system_controller - INFO - Registered Worker (id: 'worker_e3b141f7')
+2026-10-24 16:28:08.070 - system_controller - INFO - Registered Worker (id: 'worker_759b2402')
+2026-10-24 16:28:08.071 - system_controller - INFO - Registered Worker (id: 'worker_de2cfb85')
+2026-10-24 16:28:08.077 - worker_5cf93aa9 - INFO - Connection probe for worker_5cf93aa9 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:08.078 - system_controller - INFO - Registered Worker (id: 'worker_5cf93aa9')
+2026-10-24 16:28:08.079 - worker_ab86ef75 - INFO - Connection probe for worker_ab86ef75 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:08.080 - system_controller - INFO - Registered Worker (id: 'worker_ab86ef75')
+2026-10-24 16:28:08.080 - worker_3a151a68 - INFO - Connection probe for worker_3a151a68 succeeded after 6 attempts (0.5s)
+2026-10-24 16:28:08.081 - system_controller - INFO - Registered Worker (id: 'worker_3a151a68')
+2026-10-24 16:28:08.081 - worker_5a6a2f01 - INFO - Connection probe for worker_5a6a2f01 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:08.082 - system_controller - INFO - Registered Worker (id: 'worker_5a6a2f01')
+2026-10-24 16:28:08.089 - worker_054a4fff - INFO - Connection probe for worker_054a4fff succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:08.090 - system_controller - INFO - Registered Worker (id: 'worker_054a4fff')
+2026-10-24 16:28:08.093 - worker_dd2e5145 - INFO - Connection probe for worker_dd2e5145 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:08.094 - system_controller - INFO - Registered Worker (id: 'worker_dd2e5145')
+2026-10-24 16:28:08.096 - worker_55d5e639 - INFO - Connection probe for worker_55d5e639 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:08.097 - system_controller - INFO - Registered Worker (id: 'worker_55d5e639')
+2026-10-24 16:28:08.105 - worker_4ae8762c - INFO - Connection probe for worker_4ae8762c succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:08.105 - system_controller - INFO - Registered Worker (id: 'worker_4ae8762c')
+2026-10-24 16:28:08.114 - worker_e5ca9626 - INFO - Connection probe for worker_e5ca9626 succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:08.114 - system_controller - INFO - Registered Worker (id: 'worker_e5ca9626')
+2026-10-24 16:28:08.115 - worker_5cbfcbbc - INFO - Connection probe for worker_5cbfcbbc succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:08.115 - system_controller - INFO - Registered Worker (id: 'worker_5cbfcbbc')
+2026-10-24 16:28:08.115 - worker_d60f92cc - INFO - Connection probe for worker_d60f92cc succeeded after 3 attempts (0.2s)
+2026-10-24 16:28:08.116 - system_controller - INFO - Registered Worker (id: 'worker_d60f92cc')
+2026-10-24 16:28:09.989 - dataset_manager - INFO - Tokenizer(s) configured in 2.22 seconds
+2026-10-24 16:28:09.989 - dataset_manager - INFO - Configuring dataset for dataset_manager
+2026-10-24 16:28:22.089 - MemoryMapDatasetBackingStore_f14e1320 - INFO - Memory-mapped backing store initialized (streaming to /tmp/<user>/aiperf.GUWkUi19/aiperf_mmap_944a4a5be9fd/dataset.dat)
+2026-10-24 16:28:23.074 - MemoryMapDatasetBackingStore_f14e1320 - INFO - Data file finalized: 12800 conversations, 221.86 MB
+2026-10-24 16:28:23.075 - MemoryMapDatasetBackingStore_f14e1320 - INFO - Index file created: /tmp/<user>/aiperf.GUWkUi19/aiperf_mmap_944a4a5be9fd/index.dat
+2026-10-24 16:28:23.076 - dataset_manager - INFO - Backing store finalized: client_type=DatasetClientStoreType.MEMORY_MAP format=MemoryMapFormat.CONVERSATION data_file_path=PosixPath('/tmp/<user>/aiperf.GUWkUi19/aiperf_mmap_944a4a5be9fd/dataset.dat') index_file_path=PosixPath('/tmp/<user>/aiperf.GUWkUi19/aiperf_mmap_944a4a5be9fd/index.dat') conversation_count=12800 total_size_bytes=232641447 compressed=False compressed_data_file_path=None compressed_index_file_path=None compressed_size_bytes=0
+2026-10-24 16:28:23.330 - dataset_manager - INFO - sampling strategy: sequential, unique conversations: 12800, unique turn count: 12800
+2026-10-24 16:28:23.365 - dataset_manager - INFO - Generating inputs.json file at <path>
+2026-10-24 16:28:23.774 - system_controller - WARNING - Received command response for service we were not expecting: worker_4321e75d. Ignoring.
+2026-10-24 16:28:23.778 - system_controller - WARNING - Received command response for service we were not expecting: worker_722290e3. Ignoring.
+2026-10-24 16:28:23.791 - system_controller - WARNING - Received command response for service we were not expecting: worker_7b7ed122. Ignoring.
+2026-10-24 16:28:23.791 - system_controller - WARNING - Received command response for service we were not expecting: worker_88c74110. Ignoring.
+2026-10-24 16:28:23.791 - system_controller - WARNING - Received command response for service we were not expecting: worker_da54d96a. Ignoring.
+2026-10-24 16:28:23.792 - system_controller - WARNING - Received command response for service we were not expecting: worker_544122a3. Ignoring.
+2026-10-24 16:28:23.792 - system_controller - WARNING - Received command response for service we were not expecting: worker_1898d87a. Ignoring.
+2026-10-24 16:28:23.853 - system_controller - WARNING - Received command response for service we were not expecting: worker_54031fd6. Ignoring.
+2026-10-24 16:28:23.853 - system_controller - WARNING - Received command response for service we were not expecting: worker_752ad4b0. Ignoring.
+2026-10-24 16:28:23.854 - system_controller - WARNING - Received command response for service we were not expecting: worker_38850c1c. Ignoring.
+2026-10-24 16:28:23.854 - system_controller - WARNING - Received command response for service we were not expecting: worker_6e8a1b68. Ignoring.
+2026-10-24 16:28:23.855 - system_controller - WARNING - Received command response for service we were not expecting: worker_d8e78e6c. Ignoring.
+2026-10-24 16:28:23.855 - system_controller - WARNING - Received command response for service we were not expecting: worker_1d046136. Ignoring.
+2026-10-24 16:28:23.856 - system_controller - WARNING - Received command response for service we were not expecting: worker_10af128a. Ignoring.
+2026-10-24 16:28:23.856 - system_controller - WARNING - Received command response for service we were not expecting: worker_cb5b92db. Ignoring.
+2026-10-24 16:28:23.856 - system_controller - WARNING - Received command response for service we were not expecting: worker_fe3f9a64. Ignoring.
+2026-10-24 16:28:23.856 - system_controller - WARNING - Received command response for service we were not expecting: worker_4e4b7ce5. Ignoring.
+2026-10-24 16:28:23.858 - system_controller - WARNING - Received command response for service we were not expecting: worker_69b25377. Ignoring.
+2026-10-24 16:28:23.858 - system_controller - WARNING - Received command response for service we were not expecting: worker_f5862f75. Ignoring.
+2026-10-24 16:28:23.859 - system_controller - WARNING - Received command response for service we were not expecting: worker_e9cd8398. Ignoring.
+2026-10-24 16:28:23.859 - system_controller - WARNING - Received command response for service we were not expecting: worker_4ea09853. Ignoring.
+2026-10-24 16:28:23.861 - system_controller - WARNING - Received command response for service we were not expecting: worker_fcc2fd41. Ignoring.
+2026-10-24 16:28:23.865 - system_controller - WARNING - Received command response for service we were not expecting: worker_1dee2e4a. Ignoring.
+2026-10-24 16:28:23.865 - system_controller - WARNING - Received command response for service we were not expecting: worker_3cf19ffe. Ignoring.
+2026-10-24 16:28:23.865 - system_controller - WARNING - Received command response for service we were not expecting: worker_dc28a58a. Ignoring.
+2026-10-24 16:28:23.866 - system_controller - WARNING - Received command response for service we were not expecting: worker_cac1402e. Ignoring.
+2026-10-24 16:28:23.866 - system_controller - WARNING - Received command response for service we were not expecting: worker_8e032ee6. Ignoring.
+2026-10-24 16:28:23.866 - system_controller - WARNING - Received command response for service we were not expecting: worker_dabd859f. Ignoring.
+2026-10-24 16:28:23.867 - system_controller - WARNING - Received command response for service we were not expecting: worker_ef9e0b70. Ignoring.
+2026-10-24 16:28:23.867 - system_controller - WARNING - Received command response for service we were not expecting: worker_beb6dcd8. Ignoring.
+2026-10-24 16:28:23.867 - system_controller - WARNING - Received command response for service we were not expecting: worker_dd7389fc. Ignoring.
+2026-10-24 16:28:23.867 - system_controller - WARNING - Received command response for service we were not expecting: worker_8568d12a. Ignoring.
+2026-10-24 16:28:23.868 - system_controller - WARNING - Received command response for service we were not expecting: worker_d4c8c277. Ignoring.
+2026-10-24 16:28:23.868 - system_controller - WARNING - Received command response for service we were not expecting: worker_6e0f21cb. Ignoring.
+2026-10-24 16:28:23.868 - system_controller - WARNING - Received command response for service we were not expecting: worker_b54f9c33. Ignoring.
+2026-10-24 16:28:23.868 - system_controller - WARNING - Received command response for service we were not expecting: worker_0a330d31. Ignoring.
+2026-10-24 16:28:23.869 - system_controller - WARNING - Received command response for service we were not expecting: worker_bef84b4f. Ignoring.
+2026-10-24 16:28:23.869 - system_controller - WARNING - Received command response for service we were not expecting: worker_a02369dd. Ignoring.
+2026-10-24 16:28:23.869 - system_controller - WARNING - Received command response for service we were not expecting: worker_907fac4f. Ignoring.
+2026-10-24 16:28:23.870 - system_controller - WARNING - Received command response for service we were not expecting: worker_1440bbbe. Ignoring.
+2026-10-24 16:28:23.870 - system_controller - WARNING - Received command response for service we were not expecting: worker_41e1a2ec. Ignoring.
+2026-10-24 16:28:23.870 - system_controller - WARNING - Received command response for service we were not expecting: worker_65f8a73b. Ignoring.
+2026-10-24 16:28:23.870 - system_controller - WARNING - Received command response for service we were not expecting: worker_0fd03e6d. Ignoring.
+2026-10-24 16:28:23.870 - system_controller - WARNING - Received command response for service we were not expecting: worker_2ac2bb5d. Ignoring.
+2026-10-24 16:28:23.871 - system_controller - WARNING - Received command response for service we were not expecting: worker_ed6a79d5. Ignoring.
+2026-10-24 16:28:23.871 - system_controller - WARNING - Received command response for service we were not expecting: worker_f13ce681. Ignoring.
+2026-10-24 16:28:23.880 - system_controller - WARNING - Received command response for service we were not expecting: worker_ae15b4eb. Ignoring.
+2026-10-24 16:28:23.880 - system_controller - WARNING - Received command response for service we were not expecting: worker_ecb79d40. Ignoring.
+2026-10-24 16:28:23.881 - system_controller - WARNING - Received command response for service we were not expecting: worker_975ce14e. Ignoring.
+2026-10-24 16:28:23.881 - system_controller - WARNING - Received command response for service we were not expecting: worker_f2798428. Ignoring.
+2026-10-24 16:28:23.881 - system_controller - WARNING - Received command response for service we were not expecting: worker_fb9e0460. Ignoring.
+2026-10-24 16:28:23.881 - system_controller - WARNING - Received command response for service we were not expecting: worker_bb5e9bd9. Ignoring.
+2026-10-24 16:28:23.882 - system_controller - WARNING - Received command response for service we were not expecting: worker_948ba43a. Ignoring.
+2026-10-24 16:28:23.882 - system_controller - WARNING - Received command response for service we were not expecting: worker_cb2a061e. Ignoring.
+2026-10-24 16:28:23.882 - system_controller - WARNING - Received command response for service we were not expecting: worker_b8e550db. Ignoring.
+2026-10-24 16:28:23.882 - system_controller - WARNING - Received command response for service we were not expecting: worker_13985c1f. Ignoring.
+2026-10-24 16:28:23.883 - system_controller - WARNING - Received command response for service we were not expecting: worker_9711c6e8. Ignoring.
+2026-10-24 16:28:23.883 - system_controller - WARNING - Received command response for service we were not expecting: worker_1476665b. Ignoring.
+2026-10-24 16:28:23.883 - system_controller - WARNING - Received command response for service we were not expecting: worker_023d2593. Ignoring.
+2026-10-24 16:28:23.884 - system_controller - WARNING - Received command response for service we were not expecting: worker_31fab9d0. Ignoring.
+2026-10-24 16:28:23.884 - system_controller - WARNING - Received command response for service we were not expecting: worker_86b13888. Ignoring.
+2026-10-24 16:28:23.884 - system_controller - WARNING - Received command response for service we were not expecting: worker_e55b2cef. Ignoring.
+2026-10-24 16:28:23.884 - system_controller - WARNING - Received command response for service we were not expecting: worker_7f0a00ee. Ignoring.
+2026-10-24 16:28:23.885 - system_controller - WARNING - Received command response for service we were not expecting: worker_5f31bef3. Ignoring.
+2026-10-24 16:28:23.886 - system_controller - WARNING - Received command response for service we were not expecting: worker_a0a22e63. Ignoring.
+2026-10-24 16:28:23.886 - system_controller - WARNING - Received command response for service we were not expecting: worker_277135b2. Ignoring.
+2026-10-24 16:28:23.886 - system_controller - WARNING - Received command response for service we were not expecting: worker_0bbe9fed. Ignoring.
+2026-10-24 16:28:23.887 - system_controller - WARNING - Received command response for service we were not expecting: worker_0990ffe6. Ignoring.
+2026-10-24 16:28:23.887 - system_controller - WARNING - Received command response for service we were not expecting: worker_57cc2b13. Ignoring.
+2026-10-24 16:28:23.887 - system_controller - WARNING - Received command response for service we were not expecting: worker_d92b874c. Ignoring.
+2026-10-24 16:28:23.887 - system_controller - WARNING - Received command response for service we were not expecting: worker_ac1b7a6d. Ignoring.
+2026-10-24 16:28:23.887 - system_controller - WARNING - Received command response for service we were not expecting: worker_1a20b889. Ignoring.
+2026-10-24 16:28:23.888 - system_controller - WARNING - Received command response for service we were not expecting: worker_bc7c0a4e. Ignoring.
+2026-10-24 16:28:23.888 - system_controller - WARNING - Received command response for service we were not expecting: worker_b8154acd. Ignoring.
+2026-10-24 16:28:23.888 - system_controller - WARNING - Received command response for service we were not expecting: worker_4b57f505. Ignoring.
+2026-10-24 16:28:23.888 - system_controller - WARNING - Received command response for service we were not expecting: worker_1f7436ea. Ignoring.
+2026-10-24 16:28:23.889 - system_controller - WARNING - Received command response for service we were not expecting: worker_c8083935. Ignoring.
+2026-10-24 16:28:23.889 - system_controller - WARNING - Received command response for service we were not expecting: worker_1138f1d2. Ignoring.
+2026-10-24 16:28:23.889 - system_controller - WARNING - Received command response for service we were not expecting: worker_29034cd5. Ignoring.
+2026-10-24 16:28:23.889 - system_controller - WARNING - Received command response for service we were not expecting: worker_c1cb71c7. Ignoring.
+2026-10-24 16:28:23.890 - system_controller - WARNING - Received command response for service we were not expecting: worker_9a9d5d97. Ignoring.
+2026-10-24 16:28:23.890 - system_controller - WARNING - Received command response for service we were not expecting: worker_b3334028. Ignoring.
+2026-10-24 16:28:23.890 - system_controller - WARNING - Received command response for service we were not expecting: worker_c80b1236. Ignoring.
+2026-10-24 16:28:23.890 - system_controller - WARNING - Received command response for service we were not expecting: worker_11486906. Ignoring.
+2026-10-24 16:28:23.891 - system_controller - WARNING - Received command response for service we were not expecting: worker_fa396bd1. Ignoring.
+2026-10-24 16:28:23.891 - system_controller - WARNING - Received command response for service we were not expecting: worker_bc9180b1. Ignoring.
+2026-10-24 16:28:23.891 - system_controller - WARNING - Received command response for service we were not expecting: worker_c3a96a1d. Ignoring.
+2026-10-24 16:28:23.891 - system_controller - WARNING - Received command response for service we were not expecting: worker_6ecb7098. Ignoring.
+2026-10-24 16:28:23.892 - system_controller - WARNING - Received command response for service we were not expecting: worker_c02b92a0. Ignoring.
+2026-10-24 16:28:23.892 - system_controller - WARNING - Received command response for service we were not expecting: worker_fb63c12c. Ignoring.
+2026-10-24 16:28:23.892 - system_controller - WARNING - Received command response for service we were not expecting: worker_4cc5b9dc. Ignoring.
+2026-10-24 16:28:23.897 - system_controller - WARNING - Received command response for service we were not expecting: worker_7b984b7d. Ignoring.
+2026-10-24 16:28:23.898 - system_controller - WARNING - Received command response for service we were not expecting: worker_499dec79. Ignoring.
+2026-10-24 16:28:23.898 - system_controller - WARNING - Received command response for service we were not expecting: worker_69694644. Ignoring.
+2026-10-24 16:28:23.913 - system_controller - WARNING - Received command response for service we were not expecting: worker_7026ce00. Ignoring.
+2026-10-24 16:28:23.913 - system_controller - WARNING - Received command response for service we were not expecting: worker_8bc376fc. Ignoring.
+2026-10-24 16:28:23.914 - system_controller - WARNING - Received command response for service we were not expecting: worker_0c81428d. Ignoring.
+2026-10-24 16:28:23.915 - system_controller - WARNING - Received command response for service we were not expecting: worker_69c43dcf. Ignoring.
+2026-10-24 16:28:23.916 - system_controller - WARNING - Received command response for service we were not expecting: worker_5a354344. Ignoring.
+2026-10-24 16:28:23.918 - system_controller - WARNING - Received command response for service we were not expecting: worker_2bda453a. Ignoring.
+2026-10-24 16:28:23.919 - system_controller - WARNING - Received command response for service we were not expecting: worker_b3ed3c6d. Ignoring.
+2026-10-24 16:28:23.921 - system_controller - WARNING - Received command response for service we were not expecting: worker_bd495757. Ignoring.
+2026-10-24 16:28:23.922 - system_controller - WARNING - Received command response for service we were not expecting: worker_6a343397. Ignoring.
+2026-10-24 16:28:23.925 - system_controller - WARNING - Received command response for service we were not expecting: worker_eb7d70be. Ignoring.
+2026-10-24 16:28:23.928 - system_controller - WARNING - Received command response for service we were not expecting: worker_cc1f1f90. Ignoring.
+2026-10-24 16:28:23.932 - system_controller - WARNING - Received command response for service we were not expecting: worker_370ecf09. Ignoring.
+2026-10-24 16:28:23.936 - system_controller - WARNING - Received command response for service we were not expecting: worker_4b98dc18. Ignoring.
+2026-10-24 16:28:23.939 - system_controller - WARNING - Received command response for service we were not expecting: worker_559542df. Ignoring.
+2026-10-24 16:28:23.944 - system_controller - WARNING - Received command response for service we were not expecting: worker_90dd81f7. Ignoring.
+2026-10-24 16:28:23.946 - system_controller - WARNING - Received command response for service we were not expecting: worker_2d2f1ebe. Ignoring.
+2026-10-24 16:28:23.955 - system_controller - WARNING - Received command response for service we were not expecting: worker_ea7a6e8b. Ignoring.
+2026-10-24 16:28:23.960 - system_controller - WARNING - Received command response for service we were not expecting: worker_c506efa5. Ignoring.
+2026-10-24 16:28:23.964 - system_controller - WARNING - Received command response for service we were not expecting: worker_0468911c. Ignoring.
+2026-10-24 16:28:23.964 - system_controller - WARNING - Received command response for service we were not expecting: worker_a39c45fd. Ignoring.
+2026-10-24 16:28:23.965 - system_controller - WARNING - Received command response for service we were not expecting: worker_2f32ea3f. Ignoring.
+2026-10-24 16:28:23.970 - system_controller - WARNING - Received command response for service we were not expecting: worker_611679c6. Ignoring.
+2026-10-24 16:28:23.977 - system_controller - WARNING - Received command response for service we were not expecting: worker_da826f68. Ignoring.
+2026-10-24 16:28:23.980 - system_controller - WARNING - Received command response for service we were not expecting: worker_76a258df. Ignoring.
+2026-10-24 16:28:23.983 - system_controller - WARNING - Received command response for service we were not expecting: worker_a5f95172. Ignoring.
+2026-10-24 16:28:23.992 - system_controller - WARNING - Received command response for service we were not expecting: worker_c9ad4218. Ignoring.
+2026-10-24 16:28:23.992 - PhaseOrchestrator_dcac4865 - INFO - Initialized 2 phase(s): ['Warmup', 'Profiling']
+2026-10-24 16:28:23.992 - system_controller - WARNING - Received command response for service we were not expecting: worker_f1b70273. Ignoring.
+2026-10-24 16:28:23.993 - system_controller - WARNING - Received command response for service we were not expecting: worker_79074f95. Ignoring.
+2026-10-24 16:28:23.993 - system_controller - WARNING - Received command response for service we were not expecting: worker_ae8cfbd7. Ignoring.
+2026-10-24 16:28:23.993 - system_controller - WARNING - Received command response for service we were not expecting: worker_a18702e9. Ignoring.
+2026-10-24 16:28:23.994 - system_controller - WARNING - Received command response for service we were not expecting: worker_2519f9d7. Ignoring.
+2026-10-24 16:28:23.996 - system_controller - WARNING - Received command response for service we were not expecting: worker_ab1f6e9f. Ignoring.
+2026-10-24 16:28:23.999 - system_controller - WARNING - Received command response for service we were not expecting: worker_642b5284. Ignoring.
+2026-10-24 16:28:24.000 - system_controller - WARNING - Received command response for service we were not expecting: worker_2a33764d. Ignoring.
+2026-10-24 16:28:24.001 - system_controller - WARNING - Received command response for service we were not expecting: worker_e6b9037e. Ignoring.
+2026-10-24 16:28:24.011 - system_controller - WARNING - Received command response for service we were not expecting: worker_23d48283. Ignoring.
+2026-10-24 16:28:24.166 - dataset_manager - INFO - inputs.json file generated in 0.80 seconds
+2026-10-24 16:28:24.414 - dataset_manager - INFO - Dataset client initialized and freed 12800 conversations from memory
+2026-10-24 16:28:24.415 - dataset_manager - INFO - Dataset configured in 14.42 seconds
+2026-10-24 16:28:24.419 - system_controller - INFO - All services configured in 16.65 seconds
+2026-10-24 16:28:24.420 - system_controller - INFO - AIPerf System is CONFIGURED
+2026-10-24 16:28:24.435 - RateTiming - INFO - Creating interval generator: pattern=concurrency_burst, rate=None, smoothness=None
+2026-10-24 16:28:24.435 - PhaseRunner - NOTICE - Phase warmup (warmup) started | phase_index=0 | target: 60.0s duration
+2026-10-24 16:28:24.436 - PhaseRunner - INFO - Waiting for event 'warmup phase sending' with timeout of 59.9995474s
+2026-10-24 16:28:24.436 - records_manager - INFO - Credit phase start: warmup
+2026-10-24 16:28:24.452 - system_controller - INFO - All services started profiling successfully
+2026-10-24 16:28:24.457 - system_controller - INFO - AIPerf System is PROFILING
+2026-10-24 16:28:24.472 - EventLoopMonitor - WARNING - Event loop for worker_31fab9d0 is taking too long to run. Overhead: 25.36ms
+2026-10-24 16:28:24.474 - EventLoopMonitor - WARNING - Event loop for worker_023d2593 is taking too long to run. Overhead: 28.88ms
+2026-10-24 16:28:24.529 - EventLoopMonitor - WARNING - Event loop for worker_2f32ea3f is taking too long to run. Overhead: 64.09ms
+2026-10-24 16:28:24.531 - EventLoopMonitor - WARNING - Event loop for worker_e6b9037e is taking too long to run. Overhead: 30.71ms
+2026-10-24 16:28:24.538 - EventLoopMonitor - WARNING - Event loop for worker_da826f68 is taking too long to run. Overhead: 61.14ms
+2026-10-24 16:28:24.544 - EventLoopMonitor - WARNING - Event loop for worker_ab1f6e9f is taking too long to run. Overhead: 47.63ms
+2026-10-24 16:28:24.546 - EventLoopMonitor - WARNING - Event loop for worker_ea7a6e8b is taking too long to run. Overhead: 90.31ms
+2026-10-24 16:28:24.546 - EventLoopMonitor - WARNING - Event loop for worker_2a33764d is taking too long to run. Overhead: 45.51ms
+2026-10-24 16:28:24.547 - EventLoopMonitor - WARNING - Event loop for worker_1476665b is taking too long to run. Overhead: 102.76ms
+2026-10-24 16:28:24.548 - EventLoopMonitor - WARNING - Event loop for worker_76a258df is taking too long to run. Overhead: 67.33ms
+2026-10-24 16:28:24.548 - EventLoopMonitor - WARNING - Event loop for worker_c9ad4218 is taking too long to run. Overhead: 55.87ms
+2026-10-24 16:28:24.548 - EventLoopMonitor - WARNING - Event loop for worker_a39c45fd is taking too long to run. Overhead: 83.75ms
+2026-10-24 16:28:24.548 - EventLoopMonitor - WARNING - Event loop for worker_f1b70273 is taking too long to run. Overhead: 56.18ms
+2026-10-24 16:28:24.548 - EventLoopMonitor - WARNING - Event loop for worker_ae8cfbd7 is taking too long to run. Overhead: 55.33ms
+2026-10-24 16:28:24.549 - EventLoopMonitor - WARNING - Event loop for worker_611679c6 is taking too long to run. Overhead: 78.00ms
+2026-10-24 16:28:24.550 - EventLoopMonitor - WARNING - Event loop for worker_642b5284 is taking too long to run. Overhead: 50.50ms
+2026-10-24 16:28:35.165 - aiperf.metrics.types.osl_mismatch_metrics - WARNING - OSL mismatch: got 184 tokens (requested 200, diff -8.0%)
+2026-10-24 16:28:47.049 - aiperf.metrics.types.osl_mismatch_metrics - WARNING - OSL mismatch: got 184 tokens (requested 200, diff -8.0%)
+2026-10-24 16:28:56.436 - PhaseRunner - INFO - Phase warmup progress | returned=1,707 | sent=2,011 | in_flight=304 | errors=0 | elapsed=32.0s
+2026-10-24 16:29:24.436 - PhaseRunner - INFO - Timeout of 59.9995474s elapsed for event 'warmup phase sending'
+2026-10-24 16:29:24.437 - PhaseRunner - NOTICE - Phase warmup (warmup) sending complete | sent=3,709, completed=3,405, in_flight=304 | sessions: sent=3,709, completed=3,405 | timeout_triggered=True
+2026-10-24 16:29:24.437 - PhaseRunner - INFO - Waiting for event 'warmup phase credits returned' with timeout of infs
+2026-10-24 16:29:26.438 - PhaseRunner - INFO - Phase warmup progress | returned=3,533/3,709 | sent=3,709 | in_flight=176 | errors=0 | elapsed=62.0s
+2026-10-24 16:29:28.708 - PhaseRunner - NOTICE - Phase warmup (warmup) complete | completed=3,709, cancelled=0, errors=0 | sessions: completed=3,709, cancelled=0 | elapsed=64.27s
+2026-10-24 16:29:28.721 - RateTiming - INFO - Creating interval generator: pattern=concurrency_burst, rate=None, smoothness=None
+2026-10-24 16:29:28.721 - PhaseRunner - NOTICE - Phase profiling (profiling) started | phase_index=1 | profiling_index=0 | target: 120.0s duration
+2026-10-24 16:29:28.722 - PhaseRunner - INFO - Waiting for event 'profiling phase sending' with timeout of 119.9995834s
+2026-10-24 16:29:28.722 - records_manager - INFO - Credit phase start: profiling
+2026-10-24 16:30:18.012 - aiperf.metrics.types.osl_mismatch_metrics - WARNING - OSL mismatch: got 182 tokens (requested 200, diff -9.0%)
+2026-10-24 16:31:28.722 - PhaseRunner - INFO - Timeout of 119.9995834s elapsed for event 'profiling phase sending'
+2026-10-24 16:31:28.723 - PhaseRunner - NOTICE - Phase profiling (profiling) sending complete | sent=7,449, completed=7,145, in_flight=304 | sessions: sent=7,449, completed=7,145 | timeout_triggered=True
+2026-10-24 16:31:28.723 - PhaseRunner - INFO - Waiting for event 'profiling phase credits returned' with timeout of 29.997879557000005s
+2026-10-24 16:31:28.724 - records_manager - INFO - Sent 7,449 requests. Waiting for all to complete...
+2026-10-24 16:31:33.039 - PhaseRunner - NOTICE - Phase profiling (profiling) complete | completed=7,449, cancelled=0, errors=0 | sessions: completed=7,449, cancelled=0 | elapsed=124.32s
+2026-10-24 16:31:33.039 - PhaseOrchestrator_dcac4865 - NOTICE - All credits completed
+2026-10-24 16:31:33.039 - records_manager - INFO - Received CREDIT_PHASE_COMPLETE message, Phase complete: PhaseRecordsStats(phase=CreditPhase.PROFILING, phase_index=1, profiling_index=0, phase_name='profiling', phase_kind='profiling', start_ns=1792830568721824496, sent_end_ns=1792830688723462601, requests_end_ns=1792830693038884303, baseline_start_ns=1792830568721812045, baseline_end_ns=1792830693038898266, total_expected_requests=None, expected_duration_sec=None, expected_num_sessions=None, expected_grace_period_sec=None, final_requests_sent=None, final_requests_completed=7449, final_requests_cancelled=0, final_request_errors=0, final_sent_sessions=None, final_completed_sessions=None, final_cancelled_sessions=None, timeout_triggered=True, grace_period_timeout_triggered=False, was_cancelled=False, records_end_ns=None, success_records=7448, error_records=0)
+2026-10-24 16:31:33.040 - records_manager - NOTICE - All requests have completed, please wait for the results to be processed (currently 7,448 of 7,449 records processed)...
+2026-10-24 16:31:33.040 - records_manager - INFO - All credits complete, please wait for the results to be processed...
+2026-10-24 16:31:33.041 - system_controller - INFO - Received credits complete from 'timing_manager'
+2026-10-24 16:31:33.049 - records_manager - INFO - Processed 7449 valid requests and 0 errors (7449 total).
+2026-10-24 16:31:33.049 - records_manager - INFO - Received all records, processing now...
+2026-10-24 16:31:33.056 - records_manager - INFO - Waiting 2.0s for server metrics flush period...
+2026-10-24 16:31:35.039 - records_manager - INFO - Processing records results...
+2026-10-24 16:31:39.168 - records_manager - INFO - _finalize_and_process_results completed
+2026-10-24 16:31:39.170 - system_controller - INFO - All results received, initiating shutdown
+2026-10-24 16:31:39.677 - MultiProcessServiceManager_dee34571 - WARNING - Service dataset_manager process (pid: 1842987) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.678 - MultiProcessServiceManager_dee34571 - WARNING - Service timing_manager process (pid: 1842988) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.680 - MultiProcessServiceManager_dee34571 - WARNING - Service records_manager process (pid: 1842990) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.683 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843001) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.685 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843011) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.687 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843020) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.703 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843032) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.705 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843059) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.707 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843069) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.708 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843070) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.711 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843079) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.713 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843080) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.715 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843100) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.716 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843166) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.718 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843173) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.719 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843183) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.721 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843218) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.722 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843244) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.724 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843252) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.725 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843284) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.726 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843293) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.727 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843304) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.729 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843306) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.730 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843334) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.730 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843364) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.731 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843374) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.732 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843386) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.733 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843415) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.734 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843430) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.735 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843470) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.735 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843486) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.736 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843500) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.736 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843528) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.737 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843613) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.737 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843622) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.738 - MultiProcessServiceManager_dee34571 - WARNING - Service worker process (pid: 1843712) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.739 - MultiProcessServiceManager_dee34571 - WARNING - Service record_processor process (pid: 1843839) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.739 - MultiProcessServiceManager_dee34571 - WARNING - Service record_processor process (pid: 1843840) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM)
+2026-10-24 16:31:39.906 - ExporterManager - INFO - Exporting all records
+2026-10-24 16:31:39.983 - ExporterManager - INFO - Exporting console data
