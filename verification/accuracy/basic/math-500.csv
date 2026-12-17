@@ -1,0 +1,9 @@
+task,correct,total,unparsed,accuracy
+OVERALL,478,500,0,0.9560
+Algebra,122,124,0,0.9839
+Counting & Probability,36,38,0,0.9474
+Geometry,39,41,0,0.9512
+Intermediate Algebra,90,97,0,0.9278
+Number Theory,61,62,0,0.9839
+Prealgebra,77,82,0,0.9390
+Precalculus,53,56,0,0.9464

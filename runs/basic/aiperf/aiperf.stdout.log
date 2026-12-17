@@ -1,0 +1,539 @@
+16:40:04.546 INFO     Starting AIPerf System (_single_run.py:64)
+16:40:04.554 INFO     [OK] Tokenizer Qwen/Qwen3-235B-A22B-Instruct-2507 detected (tokenizer_display.py:297)
+16:40:04.555 INFO     1 tokenizer validated | 0.0s (tokenizer_display.py:306)
+16:40:04.555 INFO     HF offline mode already set, skipping cache warming (tokenizer_validator.py:306)
+16:40:04.945 INFO     Registered Worker Manager (id: 'worker_manager') (system_controller.py:411)
+16:40:04.978 INFO     Server Metrics: Discovered 1 endpoints: ['http://node0:30200/metrics'] (manager.py:97)
+16:40:05.134 INFO     GPU telemetry export enabled: <path> (jsonl_writer.py:56)
+16:40:05.166 INFO     Telemetry streaming is disabled (set --otel-url and/or --mlflow-tracking-uri to enable) (otel_metrics_results_processor.py:127)
+16:40:05.169 INFO     Record metrics export enabled: <path> (record_export_jsonl_writer.py:62)
+16:40:05.420 INFO     Registered Gpu Telemetry Manager (id: 'gpu_telemetry_manager') (system_controller.py:411)
+16:40:05.431 INFO     Registered Server Metrics Manager (id: 'server_metrics_manager') (system_controller.py:411)
+16:40:05.433 INFO     Registered Dataset Manager (id: 'dataset_manager') (system_controller.py:411)
+16:40:05.438 INFO     Registered Worker (id: 'worker_4cc1a7f3') (system_controller.py:411)
+16:40:05.439 INFO     Registered Records Manager (id: 'records_manager') (system_controller.py:411)
+16:40:05.440 INFO     Registered Worker (id: 'worker_613dcdf5') (system_controller.py:411)
+16:40:05.440 INFO     Registered Timing Manager (id: 'timing_manager') (system_controller.py:411)
+16:40:05.448 INFO     Registered Worker (id: 'worker_f9c431e2') (system_controller.py:411)
+16:40:05.453 INFO     Registered Worker (id: 'worker_869641c0') (system_controller.py:411)
+16:40:05.454 INFO     Registered Worker (id: 'worker_d18706ed') (system_controller.py:411)
+16:40:05.456 INFO     Registered Worker (id: 'worker_319d9cac') (system_controller.py:411)
+16:40:05.456 INFO     Registered Worker (id: 'worker_9e86639c') (system_controller.py:411)
+16:40:05.458 INFO     Registered Worker (id: 'worker_312b7b7b') (system_controller.py:411)
+16:40:05.459 INFO     Registered Worker (id: 'worker_a743c455') (system_controller.py:411)
+16:40:05.460 INFO     Registered Worker (id: 'worker_08bd901d') (system_controller.py:411)
+16:40:05.463 INFO     Registered Worker (id: 'worker_0ca5750c') (system_controller.py:411)
+16:40:05.463 INFO     Registered Worker (id: 'worker_3551fe57') (system_controller.py:411)
+16:40:05.464 INFO     Registered Worker (id: 'worker_51f9680e') (system_controller.py:411)
+16:40:05.466 INFO     Registered Worker (id: 'worker_4756e92c') (system_controller.py:411)
+16:40:05.468 INFO     Registered Worker (id: 'worker_95671a4c') (system_controller.py:411)
+16:40:05.470 INFO     Registered Worker (id: 'worker_cc885c20') (system_controller.py:411)
+16:40:05.473 INFO     Registered Worker (id: 'worker_4560079a') (system_controller.py:411)
+16:40:05.474 INFO     Registered Worker (id: 'worker_bc6ddf16') (system_controller.py:411)
+16:40:05.476 INFO     Registered Worker (id: 'worker_b6ac0a57') (system_controller.py:411)
+16:40:05.477 INFO     Registered Worker (id: 'worker_d27ea892') (system_controller.py:411)
+16:40:05.477 INFO     Registered Worker (id: 'worker_2b747db7') (system_controller.py:411)
+16:40:05.478 INFO     Registered Worker (id: 'worker_d5aeb2c1') (system_controller.py:411)
+16:40:05.479 INFO     Registered Worker (id: 'worker_0dcb8101') (system_controller.py:411)
+16:40:05.480 INFO     Registered Worker (id: 'worker_35506741') (system_controller.py:411)
+16:40:05.481 INFO     Registered Worker (id: 'worker_aab72464') (system_controller.py:411)
+16:40:05.481 INFO     Registered Worker (id: 'worker_8ef01e8a') (system_controller.py:411)
+16:40:05.482 INFO     Registered Worker (id: 'worker_e87af40c') (system_controller.py:411)
+16:40:05.482 INFO     Registered Worker (id: 'worker_57c8b0fa') (system_controller.py:411)
+16:40:05.483 INFO     AIPerf System is CONFIGURING (system_controller.py:292)
+16:40:05.484 INFO     Configuring all services to start profiling (system_controller.py:305)
+16:40:05.485 INFO     Registered Worker (id: 'worker_ba879bcc') (system_controller.py:411)
+16:40:05.486 INFO     Registered Worker (id: 'worker_137db538') (system_controller.py:411)
+16:40:05.486 INFO     Waiting for dataset to be configured before configuring timing (manager.py:124)
+16:40:05.487 INFO     Registered Worker (id: 'worker_0df95614') (system_controller.py:411)
+16:40:05.492 INFO     Configuring tokenizer(s) for dataset manager (dataset_manager.py:240)
+16:40:05.495 INFO     Registered Worker (id: 'worker_c94d3d7e') (system_controller.py:411)
+16:40:05.496 INFO     Registered Worker (id: 'worker_7735ff9d') (system_controller.py:411)
+16:40:05.496 INFO     Registered Worker (id: 'worker_86f22fb5') (system_controller.py:411)
+16:40:05.497 INFO     Registered Worker (id: 'worker_dac7ca6e') (system_controller.py:411)
+16:40:05.498 INFO     Registered Worker (id: 'worker_3484061b') (system_controller.py:411)
+16:40:05.498 INFO     Registered Worker (id: 'worker_348a8bef') (system_controller.py:411)
+16:40:05.499 INFO     Registered Worker (id: 'worker_96d82adf') (system_controller.py:411)
+16:40:05.499 INFO     Registered Worker (id: 'worker_3688e587') (system_controller.py:411)
+16:40:05.499 INFO     Registered Worker (id: 'worker_7c5d38a0') (system_controller.py:411)
+16:40:05.503 INFO     Server metrics disabled - no Prometheus endpoints reachable (system_controller.py:557)
+16:40:05.504 INFO     Waiting for result domains: profile, telemetry (system_controller.py:824)
+16:40:05.509 INFO     Registered Worker (id: 'worker_460572c5') (system_controller.py:411)
+16:40:05.517 INFO     Registered Worker (id: 'worker_3b8bd360') (system_controller.py:411)
+16:40:05.518 INFO     Registered Record Processor (id: 'record_processor_d246219c') (system_controller.py:411)
+16:40:05.520 INFO     Registered Worker (id: 'worker_5a766e93') (system_controller.py:411)
+16:40:05.521 INFO     Registered Worker (id: 'worker_8c358bfd') (system_controller.py:411)
+16:40:05.531 INFO     Registered Worker (id: 'worker_0184f044') (system_controller.py:411)
+16:40:05.533 INFO     Registered Worker (id: 'worker_ca069f9e') (system_controller.py:411)
+16:40:05.535 INFO     Registered Worker (id: 'worker_b147b4f1') (system_controller.py:411)
+16:40:05.537 INFO     Registered Worker (id: 'worker_39273c51') (system_controller.py:411)
+16:40:05.539 INFO     Registered Worker (id: 'worker_e625465b') (system_controller.py:411)
+16:40:05.539 INFO     Registered Worker (id: 'worker_adf23ce3') (system_controller.py:411)
+16:40:05.540 INFO     Registered Worker (id: 'worker_db7760a9') (system_controller.py:411)
+16:40:05.541 INFO     Registered Worker (id: 'worker_bafb0858') (system_controller.py:411)
+16:40:05.543 INFO     Registered Worker (id: 'worker_8aab2d3d') (system_controller.py:411)
+16:40:05.544 INFO     Registered Worker (id: 'worker_24eb309e') (system_controller.py:411)
+16:40:05.545 INFO     Registered Worker (id: 'worker_e9284674') (system_controller.py:411)
+16:40:05.549 INFO     Registered Worker (id: 'worker_7420f3a8') (system_controller.py:411)
+16:40:05.549 WARNING  GPU Telemetry: http://localhost:9400/metrics is not reachable (manager.py:253)
+16:40:05.550 WARNING  GPU Telemetry: http://localhost:9401/metrics is not reachable (manager.py:253)
+16:40:05.552 INFO     Registered Worker (id: 'worker_bcc5ee28') (system_controller.py:411)
+16:40:05.552 INFO     DCGM telemetry skipped: no telemetry sources reachable (system_controller.py:531)
+16:40:05.553 INFO     Waiting for result domains: profile (system_controller.py:824)
+16:40:05.553 INFO     Registered Worker (id: 'worker_198bfd8d') (system_controller.py:411)
+16:40:05.554 INFO     Registered Worker (id: 'worker_1f89f098') (system_controller.py:411)
+16:40:05.554 INFO     Registered Worker (id: 'worker_dbfce1c4') (system_controller.py:411)
+16:40:05.554 INFO     Registered Worker (id: 'worker_d181c927') (system_controller.py:411)
+16:40:05.555 INFO     Registered Worker (id: 'worker_ddbdce33') (system_controller.py:411)
+16:40:05.555 INFO     Registered Worker (id: 'worker_6499062c') (system_controller.py:411)
+16:40:05.556 INFO     Registered Worker (id: 'worker_39eb76e1') (system_controller.py:411)
+16:40:05.556 INFO     Registered Worker (id: 'worker_48f8af3b') (system_controller.py:411)
+16:40:05.558 INFO     Registered Worker (id: 'worker_1e784431') (system_controller.py:411)
+16:40:05.561 INFO     Registered Worker (id: 'worker_3aad96ab') (system_controller.py:411)
+16:40:05.562 INFO     Registered Worker (id: 'worker_75240ca6') (system_controller.py:411)
+16:40:05.563 INFO     Registered Worker (id: 'worker_ba310ab8') (system_controller.py:411)
+16:40:05.566 INFO     Registered Worker (id: 'worker_637d2052') (system_controller.py:411)
+16:40:05.569 INFO     Registered Worker (id: 'worker_c7638f26') (system_controller.py:411)
+16:40:05.570 INFO     Registered Worker (id: 'worker_5a103595') (system_controller.py:411)
+16:40:05.573 INFO     Registered Worker (id: 'worker_a37e1947') (system_controller.py:411)
+16:40:05.573 INFO     Registered Worker (id: 'worker_b9d20fc4') (system_controller.py:411)
+16:40:05.578 INFO     Registered Worker (id: 'worker_12531e1e') (system_controller.py:411)
+16:40:05.579 INFO     Registered Worker (id: 'worker_a61fe24e') (system_controller.py:411)
+16:40:05.579 INFO     Registered Worker (id: 'worker_9d9bcfd1') (system_controller.py:411)
+16:40:05.580 INFO     Registered Worker (id: 'worker_a2e2a608') (system_controller.py:411)
+16:40:05.581 INFO     Registered Worker (id: 'worker_ff14dd55') (system_controller.py:411)
+16:40:05.582 INFO     Registered Worker (id: 'worker_e90b83f7') (system_controller.py:411)
+16:40:05.583 INFO     Registered Worker (id: 'worker_adc9d07c') (system_controller.py:411)
+16:40:05.585 INFO     Registered Record Processor (id: 'record_processor_c44d2351') (system_controller.py:411)
+16:40:05.591 INFO     Registered Worker (id: 'worker_942b8f43') (system_controller.py:411)
+16:40:05.596 INFO     Registered Worker (id: 'worker_dc2c4b29') (system_controller.py:411)
+16:40:05.599 INFO     Registered Worker (id: 'worker_b3a43cd5') (system_controller.py:411)
+16:40:05.600 INFO     Registered Worker (id: 'worker_37185532') (system_controller.py:411)
+16:40:05.600 INFO     Registered Worker (id: 'worker_899643fe') (system_controller.py:411)
+16:40:05.601 INFO     Registered Worker (id: 'worker_3081d2af') (system_controller.py:411)
+16:40:05.601 INFO     Registered Worker (id: 'worker_1a7536f7') (system_controller.py:411)
+16:40:05.601 INFO     Registered Worker (id: 'worker_b07514fa') (system_controller.py:411)
+16:40:05.603 INFO     Registered Worker (id: 'worker_89419084') (system_controller.py:411)
+16:40:05.604 INFO     Registered Worker (id: 'worker_c859ffbb') (system_controller.py:411)
+16:40:05.605 INFO     Registered Worker (id: 'worker_f8ad75cd') (system_controller.py:411)
+16:40:05.606 INFO     Registered Record Processor (id: 'record_processor_85969507') (system_controller.py:411)
+16:40:05.610 INFO     Registered Record Processor (id: 'record_processor_c8c2afd9') (system_controller.py:411)
+16:40:05.618 INFO     Registered Worker (id: 'worker_96c776d1') (system_controller.py:411)
+16:40:05.619 INFO     Registered Worker (id: 'worker_dfae2b66') (system_controller.py:411)
+16:40:05.626 INFO     Registered Worker (id: 'worker_ab4e39d0') (system_controller.py:411)
+16:40:05.626 INFO     Registered Worker (id: 'worker_2e3bbc8b') (system_controller.py:411)
+16:40:05.627 INFO     Registered Worker (id: 'worker_6aea7147') (system_controller.py:411)
+16:40:05.627 INFO     Registered Worker (id: 'worker_a2fd129a') (system_controller.py:411)
+16:40:05.627 INFO     Registered Worker (id: 'worker_779ce4b8') (system_controller.py:411)
+16:40:05.628 INFO     Registered Worker (id: 'worker_a0d5b4a8') (system_controller.py:411)
+16:40:05.629 INFO     Registered Worker (id: 'worker_00a1aa0e') (system_controller.py:411)
+16:40:05.634 INFO     Registered Worker (id: 'worker_a7a7daac') (system_controller.py:411)
+16:40:05.639 INFO     Registered Worker (id: 'worker_3fd17de7') (system_controller.py:411)
+16:40:05.649 INFO     Registered Worker (id: 'worker_409c7289') (system_controller.py:411)
+16:40:05.649 INFO     Registered Worker (id: 'worker_3182e0bc') (system_controller.py:411)
+16:40:05.652 INFO     Registered Worker (id: 'worker_899a023b') (system_controller.py:411)
+16:40:05.653 INFO     Registered Worker (id: 'worker_e34814b3') (system_controller.py:411)
+16:40:05.660 INFO     Registered Worker (id: 'worker_f9a2d190') (system_controller.py:411)
+16:40:05.661 INFO     Registered Worker (id: 'worker_ec142d3e') (system_controller.py:411)
+16:40:05.671 INFO     Registered Worker (id: 'worker_39893c39') (system_controller.py:411)
+16:40:05.671 INFO     Registered Worker (id: 'worker_1d797cab') (system_controller.py:411)
+16:40:05.678 INFO     Registered Worker (id: 'worker_c37e0593') (system_controller.py:411)
+16:40:05.678 INFO     Registered Worker (id: 'worker_6ae68159') (system_controller.py:411)
+16:40:05.678 INFO     Registered Worker (id: 'worker_8e208a14') (system_controller.py:411)
+16:40:05.686 INFO     Registered Worker (id: 'worker_51d9e349') (system_controller.py:411)
+16:40:05.690 INFO     Registered Worker (id: 'worker_0ee6ee0d') (system_controller.py:411)
+16:40:05.692 INFO     Registered Worker (id: 'worker_ad0d9b02') (system_controller.py:411)
+16:40:05.699 INFO     Registered Worker (id: 'worker_1e77a07b') (system_controller.py:411)
+16:40:05.703 INFO     Registered Worker (id: 'worker_652950ff') (system_controller.py:411)
+16:40:05.706 INFO     Registered Worker (id: 'worker_e7843b14') (system_controller.py:411)
+16:40:05.708 INFO     Registered Worker (id: 'worker_1f237ea5') (system_controller.py:411)
+16:40:05.715 INFO     Registered Worker (id: 'worker_12b2bc9f') (system_controller.py:411)
+16:40:05.716 INFO     Registered Worker (id: 'worker_c6d9ef36') (system_controller.py:411)
+16:40:05.717 INFO     Registered Worker (id: 'worker_2d5563e9') (system_controller.py:411)
+16:40:05.718 INFO     Registered Worker (id: 'worker_f0812ffc') (system_controller.py:411)
+16:40:05.718 INFO     Registered Worker (id: 'worker_f87b5818') (system_controller.py:411)
+16:40:05.719 INFO     Registered Worker (id: 'worker_1315a6e1') (system_controller.py:411)
+16:40:05.722 INFO     Registered Worker (id: 'worker_c219d951') (system_controller.py:411)
+16:40:05.732 INFO     Registered Worker (id: 'worker_02679bc5') (system_controller.py:411)
+16:40:05.732 INFO     Registered Worker (id: 'worker_e074cc29') (system_controller.py:411)
+16:40:05.742 INFO     Registered Worker (id: 'worker_d16a8c3a') (system_controller.py:411)
+16:40:05.743 INFO     Registered Worker (id: 'worker_d987d55c') (system_controller.py:411)
+16:40:05.748 INFO     Registered Worker (id: 'worker_a0b9361d') (system_controller.py:411)
+16:40:05.749 INFO     Registered Worker (id: 'worker_c446193a') (system_controller.py:411)
+16:40:05.761 INFO     Registered Worker (id: 'worker_1c09aa61') (system_controller.py:411)
+16:40:05.767 INFO     Registered Worker (id: 'worker_12bceece') (system_controller.py:411)
+16:40:05.768 INFO     Registered Worker (id: 'worker_944a6ca2') (system_controller.py:411)
+16:40:05.768 INFO     Registered Worker (id: 'worker_c531b827') (system_controller.py:411)
+16:40:05.771 INFO     Registered Worker (id: 'worker_4c46741a') (system_controller.py:411)
+16:40:05.776 INFO     Registered Worker (id: 'worker_bb588fcf') (system_controller.py:411)
+16:40:05.777 INFO     Registered Worker (id: 'worker_909526ed') (system_controller.py:411)
+16:40:05.778 INFO     Registered Worker (id: 'worker_1d562862') (system_controller.py:411)
+16:40:05.781 INFO     Registered Worker (id: 'worker_995d335b') (system_controller.py:411)
+16:40:05.781 INFO     Registered Worker (id: 'worker_bd1232e3') (system_controller.py:411)
+16:40:08.898 INFO     Tokenizer(s) configured in 3.40 seconds (dataset_manager.py:244)
+16:40:08.898 INFO     Configuring dataset for dataset_manager (dataset_manager.py:250)
+16:40:19.952 INFO     Memory-mapped backing store initialized (streaming to /tmp/<user>/<job>.batch.fOQ3zz/aiperf_mmap_1b27bad1ab12/dataset.dat) (memory_map_utils.py:160)
+16:40:20.901 INFO     Data file finalized: 12800 conversations, 221.86 MB (memory_map_utils.py:288)
+16:40:20.902 INFO     Index file created: /tmp/<user>/<job>.batch.fOQ3zz/aiperf_mmap_1b27bad1ab12/index.dat (memory_map_utils.py:295)
+16:40:20.902 INFO     Backing store finalized: client_type=DatasetClientStoreType.MEMORY_MAP format=MemoryMapFormat.CONVERSATION data_file_path=PosixPath('/tmp/<user>/<job>.batch.fOQ3zz/aiperf_mmap_1b27bad1ab12/dataset.dat') index_file_path=PosixPath('/tmp/<user>/<job>.batch.fOQ3zz/aiperf_mmap_1b27bad1ab12/index.dat') conversation_count=12800 total_size_bytes=232641447 compressed=False compressed_data_file_path=None compressed_index_file_path=None compressed_size_bytes=0 (dataset_manager.py:969)
+16:40:21.275 INFO     sampling strategy: sequential, unique conversations: 12800, unique turn count: 12800 (dataset_manager.py:987)
+16:40:21.308 INFO     Generating inputs.json file at <path> (dataset_manager.py:489)
+16:40:21.411 INFO     Initialized 2 phase(s): ['Warmup', 'Profiling'] (phase_orchestrator.py:228)
+16:40:21.465 WARNING  Received command response for service we were not expecting: worker_3484061b. Ignoring. (command_handler_mixin.py:350)
+16:40:21.484 WARNING  Received command response for service we were not expecting: worker_460572c5. Ignoring. (command_handler_mixin.py:350)
+16:40:21.487 WARNING  Received command response for service we were not expecting: worker_8c358bfd. Ignoring. (command_handler_mixin.py:350)
+16:40:21.488 WARNING  Received command response for service we were not expecting: worker_96d82adf. Ignoring. (command_handler_mixin.py:350)
+16:40:21.488 WARNING  Received command response for service we were not expecting: worker_0df95614. Ignoring. (command_handler_mixin.py:350)
+16:40:21.489 WARNING  Received command response for service we were not expecting: worker_ca069f9e. Ignoring. (command_handler_mixin.py:350)
+16:40:21.493 WARNING  Received command response for service we were not expecting: worker_348a8bef. Ignoring. (command_handler_mixin.py:350)
+16:40:21.498 WARNING  Received command response for service we were not expecting: worker_24eb309e. Ignoring. (command_handler_mixin.py:350)
+16:40:21.498 WARNING  Received command response for service we were not expecting: worker_39273c51. Ignoring. (command_handler_mixin.py:350)
+16:40:21.499 WARNING  Received command response for service we were not expecting: worker_d181c927. Ignoring. (command_handler_mixin.py:350)
+16:40:21.523 WARNING  Received command response for service we were not expecting: worker_1f89f098. Ignoring. (command_handler_mixin.py:350)
+16:40:21.524 WARNING  Received command response for service we were not expecting: worker_a61fe24e. Ignoring. (command_handler_mixin.py:350)
+16:40:21.527 WARNING  Received command response for service we were not expecting: worker_e625465b. Ignoring. (command_handler_mixin.py:350)
+16:40:21.528 WARNING  Received command response for service we were not expecting: worker_ba310ab8. Ignoring. (command_handler_mixin.py:350)
+16:40:21.528 WARNING  Received command response for service we were not expecting: worker_75240ca6. Ignoring. (command_handler_mixin.py:350)
+16:40:21.531 WARNING  Received command response for service we were not expecting: worker_137db538. Ignoring. (command_handler_mixin.py:350)
+16:40:21.532 WARNING  Received command response for service we were not expecting: worker_39eb76e1. Ignoring. (command_handler_mixin.py:350)
+16:40:21.536 WARNING  Received command response for service we were not expecting: worker_db7760a9. Ignoring. (command_handler_mixin.py:350)
+16:40:21.540 WARNING  Received command response for service we were not expecting: worker_3b8bd360. Ignoring. (command_handler_mixin.py:350)
+16:40:21.541 WARNING  Received command response for service we were not expecting: worker_b9d20fc4. Ignoring. (command_handler_mixin.py:350)
+16:40:21.542 WARNING  Received command response for service we were not expecting: worker_198bfd8d. Ignoring. (command_handler_mixin.py:350)
+16:40:21.542 WARNING  Received command response for service we were not expecting: worker_a37e1947. Ignoring. (command_handler_mixin.py:350)
+16:40:21.547 WARNING  Received command response for service we were not expecting: worker_3aad96ab. Ignoring. (command_handler_mixin.py:350)
+16:40:21.548 WARNING  Received command response for service we were not expecting: worker_637d2052. Ignoring. (command_handler_mixin.py:350)
+16:40:21.549 WARNING  Received command response for service we were not expecting: worker_8aab2d3d. Ignoring. (command_handler_mixin.py:350)
+16:40:21.552 WARNING  Received command response for service we were not expecting: worker_7735ff9d. Ignoring. (command_handler_mixin.py:350)
+16:40:21.552 WARNING  Received command response for service we were not expecting: worker_c94d3d7e. Ignoring. (command_handler_mixin.py:350)
+16:40:21.555 WARNING  Received command response for service we were not expecting: worker_6499062c. Ignoring. (command_handler_mixin.py:350)
+16:40:21.560 WARNING  Received command response for service we were not expecting: worker_5a766e93. Ignoring. (command_handler_mixin.py:350)
+16:40:21.564 WARNING  Received command response for service we were not expecting: worker_dbfce1c4. Ignoring. (command_handler_mixin.py:350)
+16:40:21.583 WARNING  Received command response for service we were not expecting: worker_b147b4f1. Ignoring. (command_handler_mixin.py:350)
+16:40:21.585 WARNING  Received command response for service we were not expecting: worker_7c5d38a0. Ignoring. (command_handler_mixin.py:350)
+16:40:21.586 WARNING  Received command response for service we were not expecting: worker_5a103595. Ignoring. (command_handler_mixin.py:350)
+16:40:21.589 WARNING  Received command response for service we were not expecting: worker_ddbdce33. Ignoring. (command_handler_mixin.py:350)
+16:40:21.590 WARNING  Received command response for service we were not expecting: worker_86f22fb5. Ignoring. (command_handler_mixin.py:350)
+16:40:21.598 WARNING  Received command response for service we were not expecting: worker_3688e587. Ignoring. (command_handler_mixin.py:350)
+16:40:21.600 WARNING  Received command response for service we were not expecting: worker_1e784431. Ignoring. (command_handler_mixin.py:350)
+16:40:21.601 WARNING  Received command response for service we were not expecting: worker_adf23ce3. Ignoring. (command_handler_mixin.py:350)
+16:40:21.602 WARNING  Received command response for service we were not expecting: worker_0184f044. Ignoring. (command_handler_mixin.py:350)
+16:40:21.606 WARNING  Received command response for service we were not expecting: worker_dac7ca6e. Ignoring. (command_handler_mixin.py:350)
+16:40:21.606 WARNING  Received command response for service we were not expecting: worker_bafb0858. Ignoring. (command_handler_mixin.py:350)
+16:40:21.612 WARNING  Received command response for service we were not expecting: worker_ba879bcc. Ignoring. (command_handler_mixin.py:350)
+16:40:22.011 INFO     inputs.json file generated in 0.70 seconds (dataset_manager.py:508)
+16:40:22.232 INFO     Dataset client initialized and freed 12800 conversations from memory (dataset_manager.py:327)
+16:40:22.232 INFO     Dataset configured in 13.33 seconds (dataset_manager.py:263)
+16:40:22.233 INFO     All services configured in 16.75 seconds (system_controller.py:316)
+16:40:22.233 INFO     AIPerf System is CONFIGURED (system_controller.py:294)
+16:40:22.240 INFO     All services started profiling successfully (system_controller.py:338)
+16:40:22.240 INFO     AIPerf System is PROFILING (system_controller.py:296)
+16:40:22.240 INFO     Creating interval generator: pattern=concurrency_burst, rate=None, smoothness=None (request_rate.py:114)
+16:40:22.241 NOTICE   Phase warmup (warmup) started | phase_index=0 | target: 60.0s duration (runner.py:559)
+16:40:22.241 INFO     Waiting for event 'warmup phase sending' with timeout of 59.999584289s (runner.py:1178)
+16:40:22.242 INFO     Credit phase start: warmup (records_manager.py:943)
+
+Warmup:   0% |[33m          [0m| [00:00<?]
+Warmup:   0% |[33m          [0m| [00:00<?]
+                                   
+
+Warmup:   3% |[33m▎         [0m| [00:01<00:57]
+Warmup:   3% |[33m▎         [0m| [00:01<00:57]
+Warmup:   7% |[33m▋         [0m| [00:03<00:55]
+Warmup:   7% |[33m▋         [0m| [00:03<00:55]
+Warmup:  10% |[33m█         [0m| [00:05<00:53]
+Warmup:  10% |[33m█         [0m| [00:05<00:53]
+Warmup:  13% |[33m█▎        [0m| [00:07<00:51]
+Warmup:  13% |[33m█▎        [0m| [00:07<00:51]
+Warmup:  17% |[33m█▋        [0m| [00:09<00:49]
+Warmup:  17% |[33m█▋        [0m| [00:09<00:49]
+Warmup:  20% |[33m██        [0m| [00:11<00:47]
+Warmup:  20% |[33m██        [0m| [00:11<00:47]
+Warmup:  23% |[33m██▎       [0m| [00:13<00:45]
+Warmup:  23% |[33m██▎       [0m| [00:13<00:45]
+Warmup:  27% |[33m██▋       [0m| [00:15<00:43]
+Warmup:  27% |[33m██▋       [0m| [00:15<00:43]
+Warmup:  30% |[33m███       [0m| [00:17<00:41]
+Warmup:  30% |[33m███       [0m| [00:17<00:41]
+Warmup:  33% |[33m███▎      [0m| [00:19<00:39]
+Warmup:  33% |[33m███▎      [0m| [00:19<00:39]
+Warmup:  37% |[33m███▋      [0m| [00:21<00:37]
+Warmup:  37% |[33m███▋      [0m| [00:21<00:37]
+Warmup:  40% |[33m████      [0m| [00:23<00:35]
+Warmup:  40% |[33m████      [0m| [00:23<00:35]
+Warmup:  43% |[33m████▎     [0m| [00:25<00:33]
+Warmup:  43% |[33m████▎     [0m| [00:25<00:33]
+Warmup:  47% |[33m████▋     [0m| [00:27<00:31]
+Warmup:  47% |[33m████▋     [0m| [00:27<00:31]16:40:52.242 INFO     Phase warmup progress | returned=968 | sent=1,112 | in_flight=144 | errors=0 | elapsed=30.0s (runner.py:1212)
+
+Warmup:  50% |[33m█████     [0m| [00:29<00:29]
+Warmup:  50% |[33m█████     [0m| [00:29<00:29]
+Warmup:  53% |[33m█████▎    [0m| [00:31<00:27]
+Warmup:  53% |[33m█████▎    [0m| [00:31<00:27]
+Warmup:  57% |[33m█████▋    [0m| [00:33<00:25]
+Warmup:  57% |[33m█████▋    [0m| [00:33<00:25]
+Warmup:  60% |[33m██████    [0m| [00:35<00:23]
+Warmup:  60% |[33m██████    [0m| [00:35<00:23]
+Warmup:  63% |[33m██████▎   [0m| [00:37<00:21]
+Warmup:  63% |[33m██████▎   [0m| [00:37<00:21]
+Warmup:  67% |[33m██████▋   [0m| [00:39<00:19]
+Warmup:  67% |[33m██████▋   [0m| [00:39<00:19]
+Warmup:  70% |[33m███████   [0m| [00:41<00:17]
+Warmup:  70% |[33m███████   [0m| [00:41<00:17]
+Warmup:  73% |[33m███████▎  [0m| [00:43<00:15]
+Warmup:  73% |[33m███████▎  [0m| [00:43<00:15]
+Warmup:  77% |[33m███████▋  [0m| [00:45<00:13]
+Warmup:  77% |[33m███████▋  [0m| [00:45<00:13]
+Warmup:  80% |[33m████████  [0m| [00:47<00:11]
+Warmup:  80% |[33m████████  [0m| [00:47<00:11]
+Warmup:  83% |[33m████████▎ [0m| [00:49<00:09]
+Warmup:  83% |[33m████████▎ [0m| [00:49<00:09]
+Warmup:  87% |[33m████████▋ [0m| [00:51<00:07]
+Warmup:  87% |[33m████████▋ [0m| [00:51<00:07]
+Warmup:  90% |[33m█████████ [0m| [00:53<00:05]
+Warmup:  90% |[33m█████████ [0m| [00:53<00:05]
+Warmup:  93% |[33m█████████▎[0m| [00:55<00:03]
+Warmup:  93% |[33m█████████▎[0m| [00:55<00:03]
+Warmup:  97% |[33m█████████▋[0m| [00:58<00:01]
+Warmup:  97% |[33m█████████▋[0m| [00:58<00:01]16:41:22.241 INFO     Timeout of 59.999584289s elapsed for event 'warmup phase sending' (runner.py:1166)
+16:41:22.241 NOTICE   Phase warmup (warmup) sending complete | sent=2,244, completed=2,100, in_flight=144 | sessions: sent=2,244, completed=2,100 | timeout_triggered=True (runner.py:997)
+16:41:22.242 INFO     Waiting for event 'warmup phase credits returned' with timeout of infs (runner.py:1178)
+16:41:22.242 INFO     Phase warmup progress | returned=2,100/2,244 | sent=2,244 | in_flight=144 | errors=0 | elapsed=60.0s (runner.py:1212)
+
+Warmup Grace Period: 0/2,244 |[36m          [0m|   0% [00:00<?]
+Warmup Grace Period: 2,100/2,244 |[36m█████████▎[0m|  94% [00:00<00:00]
+Warmup Grace Period: 2,179/2,244 |[36m█████████▋[0m|  97% [00:01<00:00]
+Warmup Grace Period: 2,179/2,244 |[36m█████████▋[0m|  97% [00:01<00:00]16:41:25.324 NOTICE   Phase warmup (warmup) complete | completed=2,244, cancelled=0, errors=0 | sessions: completed=2,244, cancelled=0 | elapsed=63.08s (runner.py:1120)
+
+Warmup Grace Period: 2,244/2,244 |[36m██████████[0m| 100% [00:03<00:00]
+Processing Records: 0/2,244 |[34m          [0m|   0% [00:00<?]16:41:25.337 INFO     Creating interval generator: pattern=concurrency_burst, rate=None, smoothness=None (request_rate.py:114)
+16:41:25.337 NOTICE   Phase profiling (profiling) started | phase_index=1 | profiling_index=0 | target: 120.0s duration (runner.py:559)
+16:41:25.338 INFO     Waiting for event 'profiling phase sending' with timeout of 119.999560411s (runner.py:1178)
+16:41:25.339 INFO     Credit phase start: profiling (records_manager.py:943)
+
+Profiling:   0% |[32m          [0m| [00:00<?]
+Profiling:   0% |[32m          [0m| [00:00<?]
+                                      
+
+Profiling:   2% |[32m▏         [0m| [00:01<01:57]
+Profiling:   2% |[32m▏         [0m| [00:01<01:57]
+Profiling:   3% |[32m▎         [0m| [00:03<01:55]
+Profiling:   3% |[32m▎         [0m| [00:03<01:55]
+Profiling:   5% |[32m▌         [0m| [00:05<01:53]
+Profiling:   5% |[32m▌         [0m| [00:05<01:53]
+Profiling:   7% |[32m▋         [0m| [00:07<01:51]
+Profiling:   7% |[32m▋         [0m| [00:07<01:51]
+Profiling:   8% |[32m▊         [0m| [00:09<01:49]
+Profiling:   8% |[32m▊         [0m| [00:09<01:49]
+Profiling:  10% |[32m█         [0m| [00:11<01:47]
+Profiling:  10% |[32m█         [0m| [00:11<01:47]
+Profiling:  12% |[32m█▏        [0m| [00:13<01:45]
+Profiling:  12% |[32m█▏        [0m| [00:13<01:45]
+Profiling:  13% |[32m█▎        [0m| [00:15<01:43]
+Profiling:  13% |[32m█▎        [0m| [00:15<01:43]
+Profiling:  15% |[32m█▌        [0m| [00:17<01:41]
+Profiling:  15% |[32m█▌        [0m| [00:17<01:41]
+Profiling:  17% |[32m█▋        [0m| [00:19<01:39]
+Profiling:  17% |[32m█▋        [0m| [00:19<01:39]
+Profiling:  18% |[32m█▊        [0m| [00:21<01:37]
+Profiling:  18% |[32m█▊        [0m| [00:21<01:37]
+Profiling:  20% |[32m██        [0m| [00:23<01:35]
+Profiling:  20% |[32m██        [0m| [00:23<01:35]
+Profiling:  22% |[32m██▏       [0m| [00:25<01:33]
+Profiling:  22% |[32m██▏       [0m| [00:25<01:33]
+Profiling:  23% |[32m██▎       [0m| [00:27<01:31]
+Profiling:  23% |[32m██▎       [0m| [00:27<01:31]
+Profiling:  25% |[32m██▌       [0m| [00:29<01:29]
+Profiling:  25% |[32m██▌       [0m| [00:29<01:29]
+Profiling:  27% |[32m██▋       [0m| [00:31<01:27]
+Profiling:  27% |[32m██▋       [0m| [00:31<01:27]
+Profiling:  28% |[32m██▊       [0m| [00:33<01:25]
+Profiling:  28% |[32m██▊       [0m| [00:33<01:25]
+Profiling:  30% |[32m███       [0m| [00:35<01:23]
+Profiling:  30% |[32m███       [0m| [00:35<01:23]
+Profiling:  32% |[32m███▏      [0m| [00:37<01:21]
+Profiling:  32% |[32m███▏      [0m| [00:37<01:21]
+Profiling:  33% |[32m███▎      [0m| [00:39<01:19]
+Profiling:  33% |[32m███▎      [0m| [00:39<01:19]
+Profiling:  35% |[32m███▌      [0m| [00:41<01:17]
+Profiling:  35% |[32m███▌      [0m| [00:41<01:17]
+Profiling:  37% |[32m███▋      [0m| [00:43<01:15]
+Profiling:  37% |[32m███▋      [0m| [00:43<01:15]
+Profiling:  38% |[32m███▊      [0m| [00:45<01:13]
+Profiling:  38% |[32m███▊      [0m| [00:45<01:13]
+Profiling:  40% |[32m████      [0m| [00:47<01:11]
+Profiling:  40% |[32m████      [0m| [00:47<01:11]
+Profiling:  42% |[32m████▏     [0m| [00:49<01:09]
+Profiling:  42% |[32m████▏     [0m| [00:49<01:09]
+Profiling:  43% |[32m████▎     [0m| [00:51<01:07]
+Profiling:  43% |[32m████▎     [0m| [00:51<01:07]
+Profiling:  45% |[32m████▌     [0m| [00:53<01:05]
+Profiling:  45% |[32m████▌     [0m| [00:53<01:05]
+Profiling:  47% |[32m████▋     [0m| [00:55<01:03]
+Profiling:  47% |[32m████▋     [0m| [00:55<01:03]
+Profiling:  48% |[32m████▊     [0m| [00:57<01:01]
+Profiling:  48% |[32m████▊     [0m| [00:57<01:01]
+Profiling:  50% |[32m█████     [0m| [00:59<00:59]
+Profiling:  50% |[32m█████     [0m| [00:59<00:59]
+Profiling:  52% |[32m█████▏    [0m| [01:01<00:57]
+Profiling:  52% |[32m█████▏    [0m| [01:01<00:57]
+Profiling:  53% |[32m█████▎    [0m| [01:03<00:55]
+Profiling:  53% |[32m█████▎    [0m| [01:03<00:55]
+Profiling:  55% |[32m█████▌    [0m| [01:05<00:53]
+Profiling:  55% |[32m█████▌    [0m| [01:05<00:53]
+Profiling:  57% |[32m█████▋    [0m| [01:07<00:51]
+Profiling:  57% |[32m█████▋    [0m| [01:07<00:51]
+Profiling:  58% |[32m█████▊    [0m| [01:09<00:49]
+Profiling:  58% |[32m█████▊    [0m| [01:09<00:49]
+Profiling:  60% |[32m██████    [0m| [01:11<00:47]
+Profiling:  60% |[32m██████    [0m| [01:11<00:47]
+Profiling:  62% |[32m██████▏   [0m| [01:13<00:45]
+Profiling:  62% |[32m██████▏   [0m| [01:13<00:45]
+Profiling:  63% |[32m██████▎   [0m| [01:15<00:43]
+Profiling:  63% |[32m██████▎   [0m| [01:15<00:43]
+Profiling:  65% |[32m██████▌   [0m| [01:17<00:41]
+Profiling:  65% |[32m██████▌   [0m| [01:17<00:41]
+Profiling:  67% |[32m██████▋   [0m| [01:19<00:39]
+Profiling:  67% |[32m██████▋   [0m| [01:19<00:39]
+Profiling:  68% |[32m██████▊   [0m| [01:21<00:37]
+Profiling:  68% |[32m██████▊   [0m| [01:21<00:37]
+Profiling:  70% |[32m███████   [0m| [01:23<00:35]
+Profiling:  70% |[32m███████   [0m| [01:23<00:35]
+Profiling:  72% |[32m███████▏  [0m| [01:25<00:33]
+Profiling:  72% |[32m███████▏  [0m| [01:25<00:33]
+Profiling:  73% |[32m███████▎  [0m| [01:27<00:31]
+Profiling:  73% |[32m███████▎  [0m| [01:27<00:31]
+Profiling:  75% |[32m███████▌  [0m| [01:29<00:29]
+Profiling:  75% |[32m███████▌  [0m| [01:29<00:29]
+Profiling:  77% |[32m███████▋  [0m| [01:31<00:27]
+Profiling:  77% |[32m███████▋  [0m| [01:31<00:27]
+Profiling:  78% |[32m███████▊  [0m| [01:33<00:25]
+Profiling:  78% |[32m███████▊  [0m| [01:33<00:25]
+Profiling:  80% |[32m████████  [0m| [01:35<00:23]
+Profiling:  80% |[32m████████  [0m| [01:35<00:23]
+Profiling:  82% |[32m████████▏ [0m| [01:37<00:21]
+Profiling:  82% |[32m████████▏ [0m| [01:37<00:21]
+Profiling:  83% |[32m████████▎ [0m| [01:39<00:19]
+Profiling:  83% |[32m████████▎ [0m| [01:39<00:19]
+Profiling:  85% |[32m████████▌ [0m| [01:41<00:17]
+Profiling:  85% |[32m████████▌ [0m| [01:41<00:17]
+Profiling:  87% |[32m████████▋ [0m| [01:43<00:15]
+Profiling:  87% |[32m████████▋ [0m| [01:43<00:15]
+Profiling:  88% |[32m████████▊ [0m| [01:45<00:13]
+Profiling:  88% |[32m████████▊ [0m| [01:45<00:13]
+Profiling:  90% |[32m█████████ [0m| [01:47<00:11]
+Profiling:  90% |[32m█████████ [0m| [01:47<00:11]
+Profiling:  92% |[32m█████████▏[0m| [01:49<00:09]
+Profiling:  92% |[32m█████████▏[0m| [01:49<00:09]
+Profiling:  93% |[32m█████████▎[0m| [01:51<00:07]
+Profiling:  93% |[32m█████████▎[0m| [01:51<00:07]
+Profiling:  95% |[32m█████████▌[0m| [01:53<00:05]
+Profiling:  95% |[32m█████████▌[0m| [01:53<00:05]
+Profiling:  97% |[32m█████████▋[0m| [01:55<00:03]
+Profiling:  97% |[32m█████████▋[0m| [01:55<00:03]
+Profiling:  98% |[32m█████████▊[0m| [01:57<00:01]
+Profiling:  98% |[32m█████████▊[0m| [01:57<00:01]16:43:25.339 INFO     Timeout of 119.999560411s elapsed for event 'profiling phase sending' (runner.py:1166)
+
+Profiling: 100% |[32m██████████[0m| [01:59<00:00]
+Profiling: 100% |[32m██████████[0m| [01:59<00:00]16:43:25.339 NOTICE   Phase profiling (profiling) sending complete | sent=4,557, completed=4,413, in_flight=144 | sessions: sent=4,557, completed=4,413 | timeout_triggered=True (runner.py:997)
+16:43:25.340 INFO     Waiting for event 'profiling phase credits returned' with timeout of 29.997675213999997s (runner.py:1178)
+16:43:25.340 INFO     Sent 4,557 requests. Waiting for all to complete... (records_manager.py:959)
+
+Profiling Grace Period: 0/4,557 |[35m          [0m|   0% [00:00<?]
+Profiling Grace Period: 4,413/4,557 |[35m█████████▋[0m|  97% [00:00<00:00]
+Profiling Grace Period: 4,486/4,557 |[35m█████████▊[0m|  98% [00:01<00:00]
+Profiling Grace Period: 4,486/4,557 |[35m█████████▊[0m|  98% [00:01<00:00]16:43:28.514 NOTICE   Phase profiling (profiling) complete | completed=4,557, cancelled=0, errors=0 | sessions: completed=4,557, cancelled=0 | elapsed=123.18s (runner.py:1120)
+16:43:28.515 NOTICE   All credits completed (phase_orchestrator.py:245)
+16:43:28.515 INFO     Received CREDIT_PHASE_COMPLETE message, Phase complete: PhaseRecordsStats(phase=CreditPhase.PROFILING, phase_index=1, profiling_index=0, phase_name='profiling', phase_kind='profiling', start_ns=1793954485337921441, sent_end_ns=1793954605339759796, requests_end_ns=1793954608514703158, baseline_start_ns=1793954485337906028, baseline_end_ns=1793954608514720740, total_expected_requests=None, expected_duration_sec=None, expected_num_sessions=None, expected_grace_period_sec=None, final_requests_sent=None, final_requests_completed=4557, final_requests_cancelled=0, final_request_errors=0, final_sent_sessions=None, final_completed_sessions=None, final_cancelled_sessions=None, timeout_triggered=True, grace_period_timeout_triggered=False, was_cancelled=False, records_end_ns=None, success_records=4555, error_records=0) (records_manager.py:985)
+16:43:28.516 NOTICE   All requests have completed, please wait for the results to be processed (currently 4,555 of 4,557 records processed)... (records_manager.py:996)
+16:43:28.516 INFO     All credits complete, please wait for the results to be processed... (records_manager.py:1022)
+16:43:28.518 INFO     Received credits complete from 'timing_manager' (system_controller.py:446)
+
+Profiling Grace Period: 4,557/4,557 |[35m██████████[0m| 100% [00:03<00:00]
+Processing Records: 0/4,557 |[34m          [0m|   0% [00:00<?]16:43:28.523 INFO     Processed 4557 valid requests and 0 errors (4557 total). (records_manager.py:858)
+16:43:28.524 INFO     Received all records, processing now... (records_manager.py:864)
+16:43:28.530 INFO     Waiting 2.0s for server metrics flush period... (records_manager.py:918)
+
+Processing Records: 4,557/4,557 |[34m██████████[0m| 100% [00:00<00:00]
+Processing Records: 4,557/4,557 |[34m██████████[0m| 100% [00:00<00:00]16:43:30.515 INFO     Processing records results... (records_manager.py:1908)
+16:43:31.306 INFO     _finalize_and_process_results completed (records_manager.py:925)
+16:43:31.307 INFO     All results received, initiating shutdown (system_controller.py:819)
+16:43:31.919 INFO     Exporting all records (exporter_manager.py:69)
+16:43:32.034 INFO     Exporting console data (exporter_manager.py:326)
+
+
+                                               NVIDIA AIPerf | LLM Metrics: Effective                                                
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━┓
+┃                                    Metric ┃        avg ┃      min ┃        max ┃        p99 ┃        p90 ┃        p50 ┃       std ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━┩
+│          Effective Concurrency (requests) │     142.32 │     0.00 │     144.00 │     144.00 │     144.00 │     144.00 │     11.77 │
+│  Effective Decode Throughput (tokens/sec) │   7,362.01 │     0.00 │  97,037.60 │   8,780.67 │   7,943.85 │   7,469.35 │  1,303.71 │
+│ Effective Prefill Throughput (tokens/sec) │ 147,464.71 │     0.00 │ 273,458.35 │ 196,503.67 │ 161,115.97 │ 150,315.87 │ 25,906.93 │
+│   Effective Decode Concurrency (requests) │      90.37 │     0.00 │     111.00 │     101.00 │      96.00 │      93.00 │     12.42 │
+│  Effective Prefill Concurrency (requests) │      51.95 │     0.00 │     144.00 │     126.00 │      56.00 │      51.00 │     13.37 │
+│   Effective Total Throughput (tokens/sec) │ 154,826.72 │     0.00 │ 273,458.35 │ 198,850.52 │ 168,274.62 │ 157,838.55 │ 25,816.70 │
+│      Effective Decode Throughput Per User │      81.84 │     0.00 │  10,978.38 │     130.96 │      85.36 │      80.91 │     19.75 │
+│                         (tokens/sec/user) │            │          │            │            │            │            │           │
+│     Effective Prefill Throughput Per User │   2,833.47 │     0.00 │   5,382.16 │   3,306.35 │   3,120.03 │   2,913.18 │    501.03 │
+│                         (tokens/sec/user) │            │          │            │            │            │            │           │
+│                 Tokens In Flight (tokens) │ 577,111.73 │     0.00 │ 585,417.63 │ 585,015.86 │ 584,547.39 │ 583,995.80 │ 47,313.01 │
+│         Effective Latency (CO-aware) (ms) │   3,847.83 │ 1,805.48 │   7,255.64 │   5,780.13 │   4,176.52 │   3,807.01 │    402.07 │
+└───────────────────────────────────────────┴────────────┴──────────┴────────────┴────────────┴────────────┴────────────┴───────────┘
+                                               NVIDIA AIPerf | LLM Metrics: Active                                                
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━┓
+┃                                 Metric ┃        avg ┃      min ┃        max ┃        p99 ┃        p90 ┃        p50 ┃       std ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━┩
+│  Active Decode Throughput (tokens/sec) │   7,406.65 │     0.00 │  97,037.60 │   8,788.61 │   7,947.22 │   7,472.80 │  1,174.46 │
+│ Active Prefill Throughput (tokens/sec) │ 150,314.20 │ 4,207.44 │ 273,458.35 │ 196,503.67 │ 161,217.85 │ 150,512.92 │ 15,994.33 │
+│      Active Decode Throughput Per User │      82.34 │     0.00 │  10,978.38 │     130.96 │      85.42 │      80.93 │     18.75 │
+│                      (tokens/sec/user) │            │          │            │            │            │            │           │
+│     Active Prefill Throughput Per User │   2,888.22 │ 1,163.59 │   5,382.16 │   3,308.41 │   3,121.12 │   2,918.87 │    312.64 │
+│                      (tokens/sec/user) │            │          │            │            │            │            │           │
+│   Active Total Throughput (tokens/sec) │ 154,829.85 │    85.31 │ 273,458.35 │ 198,850.52 │ 168,274.62 │ 157,838.55 │ 25,807.57 │
+└────────────────────────────────────────┴────────────┴──────────┴────────────┴────────────┴────────────┴────────────┴───────────┘
+                                                 NVIDIA AIPerf | LLM Metrics                                                  
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━┓
+┃                                        Metric ┃        avg ┃      min ┃      max ┃      p99 ┃      p90 ┃      p50 ┃    std ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━┩
+│                      Time to First Token (ms) │   1,404.30 │   702.56 │ 4,610.20 │ 3,311.90 │ 1,598.91 │ 1,327.83 │ 349.96 │
+│                     Time to Second Token (ms) │       0.28 │     0.00 │    69.98 │     0.10 │     0.06 │     0.00 │   4.18 │
+│               Time to First Output Token (ms) │   1,404.30 │   702.56 │ 4,610.20 │ 3,311.90 │ 1,598.91 │ 1,327.83 │ 349.96 │
+│                          Request Latency (ms) │   3,846.89 │ 1,804.64 │ 7,254.72 │ 5,779.26 │ 4,175.51 │ 3,806.17 │ 402.07 │
+│                          Decode Duration (ms) │   2,442.59 │ 1,064.96 │ 3,698.54 │ 2,930.54 │ 2,690.26 │ 2,437.07 │ 201.38 │
+│                      Inter Token Latency (ms) │      12.27 │     5.35 │    18.59 │    14.73 │    13.52 │    12.25 │   1.01 │
+│              Output Token Throughput Per User │      82.05 │    53.81 │   186.86 │   100.03 │    90.01 │    81.66 │   7.30 │
+│                             (tokens/sec/user) │            │          │          │          │          │          │        │
+│ E2E Output Token Throughput (tokens/sec/user) │      52.46 │    27.57 │   110.83 │    62.18 │    57.23 │    52.54 │   4.78 │
+│               Output Sequence Length (tokens) │     200.00 │   197.00 │   201.00 │   200.00 │   200.00 │   200.00 │   0.08 │
+│                Input Sequence Length (tokens) │   3,986.01 │ 3,986.00 │ 3,987.00 │ 3,986.00 │ 3,986.00 │ 3,986.00 │   0.08 │
+│          Output Token Throughput (tokens/sec) │   7,399.01 │      N/A │      N/A │      N/A │      N/A │      N/A │    N/A │
+│           Input Token Throughput (tokens/sec) │ 147,464.71 │      N/A │      N/A │      N/A │      N/A │      N/A │    N/A │
+│             Request Throughput (requests/sec) │      37.00 │      N/A │      N/A │      N/A │      N/A │      N/A │    N/A │
+│                        Goodput (requests/sec) │      36.56 │      N/A │      N/A │      N/A │      N/A │      N/A │    N/A │
+│                      Request Count (requests) │   4,557.00 │      N/A │      N/A │      N/A │      N/A │      N/A │    N/A │
+└───────────────────────────────────────────────┴────────────┴──────────┴──────────┴──────────┴──────────┴──────────┴────────┘
+
+
+╭──────────────────────────────────────────── GPU Telemetry Platform ─────────────────────────────────────────────╮
+│  Platform: unknown                                                                                              │
+│  Metric semantics are platform-specific; cross-platform comparisons require workload and collector validation.  │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+
+No GPU telemetry data collected during the benchmarking run.
+
+CLI Command: aiperf profile --model 'qwen3-235b' --tokenizer 'Qwen/Qwen3-235B-A22B-Instruct-2507' 
+--url 'http://node0:30200' --endpoint-type 'chat' --streaming --concurrency 144 --workers-max 144 
+--warmup-duration 60 --benchmark-duration 120 --benchmark-grace-period 30 
+--synthetic-input-tokens-mean 4000 --synthetic-input-tokens-stddev 0 --output-tokens-mean 200 
+--output-tokens-stddev 0 --random-seed 2026 --extra-inputs 'min_tokens:200' --extra-inputs 
+'max_tokens:200' --extra-inputs 'ignore_eos:true' --extra-inputs 'temperature:0.0' --extra-inputs 
+'repetition_penalty:1.0' --goodput 'time_to_first_token:3000 inter_token_latency:20' --cache-bust 
+'first_turn_prefix' --num-dataset-entries 12800 --endpoint '/v1/chat/completions' --api-key 
+'<redacted>' -H 'Accept: text/event-stream' --ui 'simple' --artifact-dir 
+'<path>'
+Benchmark Duration: 123.17 sec
+CSV Export: <path>
+JSON Export: <path>
+Log File: <path>
+

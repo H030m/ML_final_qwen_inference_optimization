@@ -1,0 +1,961 @@
+16:28:05.402 INFO     Starting AIPerf System (_single_run.py:64)
+16:28:05.434 INFO     [OK] Tokenizer Qwen/Qwen3-235B-A22B-Instruct-2507 detected (tokenizer_display.py:297)
+16:28:05.434 INFO     1 tokenizer validated | 0.0s (tokenizer_display.py:306)
+16:28:05.434 INFO     HF offline mode already set, skipping cache warming (tokenizer_validator.py:306)
+16:28:06.272 INFO     Registered Worker Manager (id: 'worker_manager') (system_controller.py:411)
+16:28:06.371 INFO     Server Metrics: Discovered 1 endpoints: ['http://<node>:30560/metrics'] (manager.py:97)
+16:28:06.498 INFO     GPU telemetry export enabled: <path> (jsonl_writer.py:56)
+16:28:06.560 INFO     Telemetry streaming is disabled (set --otel-url and/or --mlflow-tracking-uri to enable) (otel_metrics_results_processor.py:127)
+16:28:06.562 INFO     Record metrics export enabled: <path> (record_export_jsonl_writer.py:62)
+16:28:06.869 INFO     Connection probe for worker_11486906 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:06.869 INFO     Connection probe for worker_370ecf09 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:06.869 INFO     Connection probe for worker_277135b2 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:06.869 INFO     Connection probe for worker_1138f1d2 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:06.869 INFO     Connection probe for worker_5f31bef3 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:06.870 INFO     Connection probe for worker_bc7c0a4e succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:06.870 INFO     Connection probe for worker_cac1402e succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:06.870 INFO     Connection probe for worker_fb63c12c succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:06.877 INFO     Connection probe for worker_722290e3 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:06.877 INFO     Connection probe for worker_ecb79d40 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:06.912 INFO     Connection probe for worker_29034cd5 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:06.912 INFO     Connection probe for worker_bef84b4f succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:06.912 INFO     Connection probe for worker_b3334028 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:06.926 INFO     Connection probe for worker_8e032ee6 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:06.926 INFO     Connection probe for worker_da54d96a succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:06.926 INFO     Connection probe for worker_dd7389fc succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:06.929 INFO     Connection probe for worker_d4c8c277 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:06.929 INFO     Connection probe for worker_1f7436ea succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:06.945 INFO     Connection probe for worker_0fd03e6d succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:06.945 INFO     Connection probe for worker_1dee2e4a succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:06.946 INFO     Connection probe for worker_9711c6e8 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:06.946 INFO     Connection probe for worker_948ba43a succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:06.962 INFO     Connection probe for worker_d8e78e6c succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:06.962 INFO     Connection probe for worker_fe3f9a64 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:06.962 INFO     Connection probe for worker_88c74110 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:06.962 INFO     Connection probe for worker_9a9d5d97 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:06.974 INFO     Connection probe for worker_bd495757 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:06.985 INFO     Connection probe for worker_0990ffe6 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:06.985 INFO     Connection probe for worker_a02369dd succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:07.078 INFO     Connection probe for worker_1898d87a succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.078 INFO     Connection probe for worker_f5862f75 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.078 INFO     Connection probe for worker_dc28a58a succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.078 INFO     Connection probe for worker_023d2593 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.078 INFO     Connection probe for worker_8568d12a succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.078 INFO     Connection probe for worker_2bda453a succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.094 INFO     Connection probe for worker_0a330d31 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.094 INFO     Connection probe for worker_975ce14e succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.094 INFO     Connection probe for worker_38850c1c succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.094 INFO     Connection probe for worker_ac1b7a6d succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.121 INFO     Connection probe for worker_544122a3 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.121 INFO     Connection probe for worker_f2798428 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.136 INFO     Connection probe for worker_41e1a2ec succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.136 INFO     Connection probe for worker_2d2f1ebe succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.136 INFO     Connection probe for worker_6e8a1b68 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.136 INFO     Connection probe for worker_6ecb7098 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.136 INFO     Connection probe for worker_752ad4b0 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.136 INFO     Connection probe for worker_31fab9d0 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.136 INFO     Connection probe for worker_1d046136 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.253 INFO     Connection probe for worker_c506efa5 succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.253 INFO     Connection probe for worker_c1cb71c7 succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.257 INFO     Connection probe for worker_eb7d70be succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.257 INFO     Connection probe for worker_f13ce681 succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.278 INFO     Connection probe for worker_69c43dcf succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.278 INFO     Connection probe for worker_e55b2cef succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.278 INFO     Connection probe for worker_69694644 succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.299 INFO     Connection probe for worker_1440bbbe succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.299 INFO     Connection probe for worker_c3a96a1d succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.299 INFO     Connection probe for worker_da826f68 succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.299 INFO     Connection probe for worker_3cf19ffe succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.299 INFO     Connection probe for worker_4b98dc18 succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.299 INFO     Connection probe for worker_4e4b7ce5 succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.299 INFO     Connection probe for worker_f1b70273 succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.307 INFO     Connection probe for worker_ab1f6e9f succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.321 INFO     Connection probe for worker_ae8cfbd7 succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.321 INFO     Connection probe for worker_a39c45fd succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.328 INFO     Connection probe for worker_642b5284 succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.441 INFO     Connection probe for worker_13985c1f succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.441 INFO     Connection probe for worker_4cc5b9dc succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.441 INFO     Connection probe for worker_611679c6 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.463 INFO     Connection probe for worker_ef9e0b70 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.463 INFO     Connection probe for worker_b3ed3c6d succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.463 INFO     Connection probe for worker_b8e550db succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.463 INFO     Connection probe for worker_23d48283 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.463 INFO     Connection probe for worker_a0a22e63 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.463 INFO     Connection probe for worker_7026ce00 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.503 INFO     Connection probe for worker_c9ad4218 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.517 INFO     Connection probe for worker_c02b92a0 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.517 INFO     Connection probe for worker_bb5e9bd9 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.517 INFO     Connection probe for worker_76a258df succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.517 INFO     Connection probe for worker_0c81428d succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.596 INFO     Connection probe for worker_ed6a79d5 succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.615 INFO     Connection probe for worker_2519f9d7 succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.615 INFO     Connection probe for worker_cb2a061e succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.615 INFO     Connection probe for worker_ae15b4eb succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.615 INFO     Connection probe for worker_e6b9037e succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.615 INFO     Connection probe for worker_5a354344 succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.626 INFO     Connection probe for worker_a18702e9 succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.735 INFO     Connection probe for worker_499dec79 succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.735 INFO     Connection probe for worker_907fac4f succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.735 INFO     Connection probe for worker_fb9e0460 succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.735 INFO     Connection probe for worker_cc1f1f90 succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.735 INFO     Connection probe for worker_0468911c succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.735 INFO     Connection probe for worker_ea7a6e8b succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.745 INFO     Connection probe for worker_c80b1236 succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.745 INFO     Connection probe for worker_1476665b succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.757 INFO     Connection probe for worker_6a343397 succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.758 INFO     Registered Gpu Telemetry Manager (id: 'gpu_telemetry_manager') (system_controller.py:411)
+16:28:07.759 INFO     Registered Server Metrics Manager (id: 'server_metrics_manager') (system_controller.py:411)
+16:28:07.759 INFO     Connection probe for worker_90dd81f7 succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.759 INFO     Registered Dataset Manager (id: 'dataset_manager') (system_controller.py:411)
+16:28:07.759 INFO     Connection probe for worker_559542df succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.760 INFO     Registered Records Manager (id: 'records_manager') (system_controller.py:411)
+16:28:07.760 INFO     Registered Timing Manager (id: 'timing_manager') (system_controller.py:411)
+16:28:07.760 INFO     Registered Worker (id: 'worker_481e34ad') (system_controller.py:411)
+16:28:07.762 INFO     Registered Worker (id: 'worker_aa99fed0') (system_controller.py:411)
+16:28:07.762 INFO     Connection probe for worker_7f0a00ee succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.762 INFO     Registered Worker (id: 'worker_ad8ed8c7') (system_controller.py:411)
+16:28:07.763 INFO     AIPerf System is CONFIGURING (system_controller.py:292)
+16:28:07.764 INFO     Configuring all services to start profiling (system_controller.py:305)
+16:28:07.765 INFO     Connection probe for worker_2f32ea3f succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.765 INFO     Registered Worker (id: 'worker_86b13888') (system_controller.py:411)
+16:28:07.766 INFO     Registered Worker (id: 'worker_0bbe9fed') (system_controller.py:411)
+16:28:07.766 INFO     Registered Worker (id: 'worker_d92b874c') (system_controller.py:411)
+16:28:07.767 INFO     Registered Worker (id: 'worker_fcc2fd41') (system_controller.py:411)
+16:28:07.767 INFO     Registered Worker (id: 'worker_2ac2bb5d') (system_controller.py:411)
+16:28:07.767 INFO     Registered Worker (id: 'worker_e9cd8398') (system_controller.py:411)
+16:28:07.768 INFO     Registered Worker (id: 'worker_c8083935') (system_controller.py:411)
+16:28:07.768 INFO     Registered Worker (id: 'worker_69b25377') (system_controller.py:411)
+16:28:07.768 INFO     Waiting for dataset to be configured before configuring timing (manager.py:124)
+16:28:07.768 INFO     Registered Worker (id: 'worker_57cc2b13') (system_controller.py:411)
+16:28:07.770 INFO     Registered Worker (id: 'worker_4ea09853') (system_controller.py:411)
+16:28:07.770 INFO     Configuring tokenizer(s) for dataset manager (dataset_manager.py:240)
+16:28:07.770 INFO     Connection probe for worker_dabd859f succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.770 INFO     Connection probe for worker_79074f95 succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.770 INFO     Registered Worker (id: 'worker_10af128a') (system_controller.py:411)
+16:28:07.771 INFO     Registered Worker (id: 'worker_7b984b7d') (system_controller.py:411)
+16:28:07.771 INFO     Registered Worker (id: 'worker_6e0f21cb') (system_controller.py:411)
+16:28:07.772 INFO     Registered Worker (id: 'worker_b8154acd') (system_controller.py:411)
+16:28:07.772 INFO     Registered Worker (id: 'worker_fa396bd1') (system_controller.py:411)
+16:28:07.773 INFO     Registered Worker (id: 'worker_cb5b92db') (system_controller.py:411)
+16:28:07.773 INFO     Registered Worker (id: 'worker_4b57f505') (system_controller.py:411)
+16:28:07.774 INFO     Registered Worker (id: 'worker_1138f1d2') (system_controller.py:411)
+16:28:07.775 INFO     Registered Worker (id: 'worker_5f31bef3') (system_controller.py:411)
+16:28:07.775 INFO     Registered Worker (id: 'worker_370ecf09') (system_controller.py:411)
+16:28:07.776 INFO     Registered Worker (id: 'worker_277135b2') (system_controller.py:411)
+16:28:07.776 INFO     Registered Worker (id: 'worker_bc7c0a4e') (system_controller.py:411)
+16:28:07.777 INFO     Registered Worker (id: 'worker_cac1402e') (system_controller.py:411)
+16:28:07.777 INFO     Registered Worker (id: 'worker_fb63c12c') (system_controller.py:411)
+16:28:07.777 INFO     Connection probe for worker_2a33764d succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.777 INFO     Connection probe for worker_beb6dcd8 succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.777 INFO     Connection probe for worker_b54f9c33 succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.778 INFO     Registered Worker (id: 'worker_11486906') (system_controller.py:411)
+16:28:07.779 INFO     Registered Worker (id: 'worker_1a20b889') (system_controller.py:411)
+16:28:07.779 INFO     Registered Worker (id: 'worker_722290e3') (system_controller.py:411)
+16:28:07.779 INFO     Registered Worker (id: 'worker_ecb79d40') (system_controller.py:411)
+16:28:07.780 INFO     Registered Worker (id: 'worker_29034cd5') (system_controller.py:411)
+16:28:07.780 INFO     Registered Worker (id: 'worker_bef84b4f') (system_controller.py:411)
+16:28:07.780 INFO     Registered Worker (id: 'worker_b3334028') (system_controller.py:411)
+16:28:07.781 INFO     Registered Worker (id: 'worker_8e032ee6') (system_controller.py:411)
+16:28:07.781 INFO     Registered Worker (id: 'worker_dd7389fc') (system_controller.py:411)
+16:28:07.781 INFO     Registered Worker (id: 'worker_da54d96a') (system_controller.py:411)
+16:28:07.782 INFO     Registered Worker (id: 'worker_1f7436ea') (system_controller.py:411)
+16:28:07.782 INFO     Registered Worker (id: 'worker_d4c8c277') (system_controller.py:411)
+16:28:07.782 INFO     Registered Worker (id: 'worker_948ba43a') (system_controller.py:411)
+16:28:07.783 INFO     Registered Worker (id: 'worker_1dee2e4a') (system_controller.py:411)
+16:28:07.783 INFO     Registered Worker (id: 'worker_9711c6e8') (system_controller.py:411)
+16:28:07.783 INFO     Registered Worker (id: 'worker_0fd03e6d') (system_controller.py:411)
+16:28:07.784 INFO     Registered Worker (id: 'worker_88c74110') (system_controller.py:411)
+16:28:07.784 INFO     Registered Worker (id: 'worker_9a9d5d97') (system_controller.py:411)
+16:28:07.784 INFO     Registered Worker (id: 'worker_fe3f9a64') (system_controller.py:411)
+16:28:07.785 INFO     Registered Worker (id: 'worker_d8e78e6c') (system_controller.py:411)
+16:28:07.785 INFO     Registered Worker (id: 'worker_bd495757') (system_controller.py:411)
+16:28:07.785 INFO     Connection probe for worker_65f8a73b succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.785 INFO     Registered Worker (id: 'worker_a02369dd') (system_controller.py:411)
+16:28:07.786 INFO     Registered Worker (id: 'worker_0990ffe6') (system_controller.py:411)
+16:28:07.786 INFO     Registered Worker (id: 'worker_2bda453a') (system_controller.py:411)
+16:28:07.786 INFO     Registered Worker (id: 'worker_8568d12a') (system_controller.py:411)
+16:28:07.787 INFO     Connection probe for worker_0e0aa8e0 succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.787 INFO     Registered Worker (id: 'worker_dc28a58a') (system_controller.py:411)
+16:28:07.787 INFO     Registered Worker (id: 'worker_f5862f75') (system_controller.py:411)
+16:28:07.788 INFO     Registered Worker (id: 'worker_023d2593') (system_controller.py:411)
+16:28:07.788 INFO     Registered Worker (id: 'worker_1898d87a') (system_controller.py:411)
+16:28:07.788 INFO     Connection probe for worker_6615c8b7 succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.788 INFO     Registered Worker (id: 'worker_0a330d31') (system_controller.py:411)
+16:28:07.789 INFO     Registered Worker (id: 'worker_38850c1c') (system_controller.py:411)
+16:28:07.789 INFO     Registered Worker (id: 'worker_ac1b7a6d') (system_controller.py:411)
+16:28:07.789 INFO     Connection probe for worker_34d70d00 succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.789 INFO     Registered Worker (id: 'worker_975ce14e') (system_controller.py:411)
+16:28:07.790 INFO     Registered Worker (id: 'worker_544122a3') (system_controller.py:411)
+16:28:07.790 INFO     Registered Worker (id: 'worker_f2798428') (system_controller.py:411)
+16:28:07.791 INFO     Registered Worker (id: 'worker_31fab9d0') (system_controller.py:411)
+16:28:07.791 INFO     Connection probe for worker_8bc376fc succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.791 INFO     Registered Worker (id: 'worker_1d046136') (system_controller.py:411)
+16:28:07.791 INFO     Connection probe for worker_a5f95172 succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.792 INFO     Registered Worker (id: 'worker_752ad4b0') (system_controller.py:411)
+16:28:07.792 INFO     Registered Worker (id: 'worker_41e1a2ec') (system_controller.py:411)
+16:28:07.792 INFO     Registered Worker (id: 'worker_2d2f1ebe') (system_controller.py:411)
+16:28:07.792 INFO     Registered Worker (id: 'worker_6e8a1b68') (system_controller.py:411)
+16:28:07.793 INFO     Registered Worker (id: 'worker_6ecb7098') (system_controller.py:411)
+16:28:07.793 INFO     Registered Worker (id: 'worker_c1cb71c7') (system_controller.py:411)
+16:28:07.793 INFO     Registered Worker (id: 'worker_c506efa5') (system_controller.py:411)
+16:28:07.794 INFO     Connection probe for worker_bc9180b1 succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.794 INFO     Registered Worker (id: 'worker_eb7d70be') (system_controller.py:411)
+16:28:07.794 INFO     Connection probe for worker_220963bd succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.794 INFO     Registered Worker (id: 'worker_f13ce681') (system_controller.py:411)
+16:28:07.795 INFO     Registered Worker (id: 'worker_e55b2cef') (system_controller.py:411)
+16:28:07.795 INFO     Registered Worker (id: 'worker_69694644') (system_controller.py:411)
+16:28:07.795 INFO     Registered Worker (id: 'worker_69c43dcf') (system_controller.py:411)
+16:28:07.796 INFO     Registered Worker (id: 'worker_f1b70273') (system_controller.py:411)
+16:28:07.796 INFO     Registered Worker (id: 'worker_c3a96a1d') (system_controller.py:411)
+16:28:07.796 INFO     Registered Worker (id: 'worker_4e4b7ce5') (system_controller.py:411)
+16:28:07.796 INFO     Connection probe for worker_cb928e29 succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.796 INFO     Registered Worker (id: 'worker_4b98dc18') (system_controller.py:411)
+16:28:07.797 INFO     Registered Worker (id: 'worker_da826f68') (system_controller.py:411)
+16:28:07.797 INFO     Registered Worker (id: 'worker_1440bbbe') (system_controller.py:411)
+16:28:07.797 INFO     Registered Worker (id: 'worker_3cf19ffe') (system_controller.py:411)
+16:28:07.798 INFO     Registered Worker (id: 'worker_ab1f6e9f') (system_controller.py:411)
+16:28:07.798 INFO     Registered Worker (id: 'worker_a39c45fd') (system_controller.py:411)
+16:28:07.798 INFO     Registered Worker (id: 'worker_ae8cfbd7') (system_controller.py:411)
+16:28:07.799 INFO     Registered Worker (id: 'worker_642b5284') (system_controller.py:411)
+16:28:07.799 INFO     Registered Worker (id: 'worker_611679c6') (system_controller.py:411)
+16:28:07.799 INFO     Registered Worker (id: 'worker_13985c1f') (system_controller.py:411)
+16:28:07.800 INFO     Registered Worker (id: 'worker_4cc5b9dc') (system_controller.py:411)
+16:28:07.800 INFO     Connection probe for worker_3370da82 succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.800 INFO     Registered Worker (id: 'worker_7026ce00') (system_controller.py:411)
+16:28:07.800 INFO     Registered Worker (id: 'worker_23d48283') (system_controller.py:411)
+16:28:07.801 INFO     Registered Worker (id: 'worker_ef9e0b70') (system_controller.py:411)
+16:28:07.801 INFO     Registered Worker (id: 'worker_b3ed3c6d') (system_controller.py:411)
+16:28:07.801 INFO     Connection probe for worker_f15cd72f succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.801 INFO     Registered Worker (id: 'worker_b8e550db') (system_controller.py:411)
+16:28:07.802 INFO     Registered Worker (id: 'worker_a0a22e63') (system_controller.py:411)
+16:28:07.802 INFO     Registered Worker (id: 'worker_c9ad4218') (system_controller.py:411)
+16:28:07.802 INFO     Registered Worker (id: 'worker_76a258df') (system_controller.py:411)
+16:28:07.803 INFO     Registered Worker (id: 'worker_bb5e9bd9') (system_controller.py:411)
+16:28:07.803 INFO     Connection probe for worker_f036f9d7 succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.803 INFO     Registered Worker (id: 'worker_c02b92a0') (system_controller.py:411)
+16:28:07.803 INFO     Registered Worker (id: 'worker_0c81428d') (system_controller.py:411)
+16:28:07.804 INFO     Registered Worker (id: 'worker_ed6a79d5') (system_controller.py:411)
+16:28:07.804 INFO     Registered Worker (id: 'worker_e6b9037e') (system_controller.py:411)
+16:28:07.804 INFO     Registered Worker (id: 'worker_5a354344') (system_controller.py:411)
+16:28:07.804 INFO     Registered Worker (id: 'worker_2519f9d7') (system_controller.py:411)
+16:28:07.805 INFO     Registered Worker (id: 'worker_cb2a061e') (system_controller.py:411)
+16:28:07.805 INFO     Connection probe for worker_4321e75d succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.805 INFO     Registered Worker (id: 'worker_ae15b4eb') (system_controller.py:411)
+16:28:07.805 INFO     Registered Worker (id: 'worker_a18702e9') (system_controller.py:411)
+16:28:07.806 INFO     Registered Worker (id: 'worker_0468911c') (system_controller.py:411)
+16:28:07.806 INFO     Registered Worker (id: 'worker_ea7a6e8b') (system_controller.py:411)
+16:28:07.806 INFO     Registered Worker (id: 'worker_fb9e0460') (system_controller.py:411)
+16:28:07.807 INFO     Registered Worker (id: 'worker_499dec79') (system_controller.py:411)
+16:28:07.807 INFO     Registered Worker (id: 'worker_cc1f1f90') (system_controller.py:411)
+16:28:07.808 INFO     Registered Worker (id: 'worker_907fac4f') (system_controller.py:411)
+16:28:07.808 INFO     Registered Worker (id: 'worker_c80b1236') (system_controller.py:411)
+16:28:07.809 INFO     Registered Worker (id: 'worker_1476665b') (system_controller.py:411)
+16:28:07.809 INFO     Registered Worker (id: 'worker_6a343397') (system_controller.py:411)
+16:28:07.809 INFO     Registered Worker (id: 'worker_90dd81f7') (system_controller.py:411)
+16:28:07.809 INFO     Connection probe for worker_04cff9c3 succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.810 INFO     Registered Worker (id: 'worker_559542df') (system_controller.py:411)
+16:28:07.810 INFO     Registered Worker (id: 'worker_7f0a00ee') (system_controller.py:411)
+16:28:07.811 INFO     Registered Worker (id: 'worker_2f32ea3f') (system_controller.py:411)
+16:28:07.811 INFO     Connection probe for worker_7e606dca succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.811 INFO     Registered Worker (id: 'worker_dabd859f') (system_controller.py:411)
+16:28:07.812 INFO     Registered Worker (id: 'worker_79074f95') (system_controller.py:411)
+16:28:07.812 INFO     Registered Worker (id: 'worker_2a33764d') (system_controller.py:411)
+16:28:07.813 INFO     Registered Worker (id: 'worker_b54f9c33') (system_controller.py:411)
+16:28:07.813 INFO     Registered Worker (id: 'worker_beb6dcd8') (system_controller.py:411)
+16:28:07.814 INFO     Server metrics disabled - no Prometheus endpoints reachable (system_controller.py:557)
+16:28:07.814 INFO     Waiting for result domains: profile, telemetry (system_controller.py:824)
+16:28:07.815 INFO     Registered Worker (id: 'worker_65f8a73b') (system_controller.py:411)
+16:28:07.815 INFO     Connection probe for worker_5411966c succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.815 INFO     Registered Worker (id: 'worker_0e0aa8e0') (system_controller.py:411)
+16:28:07.816 INFO     Registered Worker (id: 'worker_6615c8b7') (system_controller.py:411)
+16:28:07.816 INFO     Registered Worker (id: 'worker_34d70d00') (system_controller.py:411)
+16:28:07.816 INFO     Registered Worker (id: 'worker_8bc376fc') (system_controller.py:411)
+16:28:07.817 INFO     Registered Worker (id: 'worker_a5f95172') (system_controller.py:411)
+16:28:07.817 INFO     Registered Worker (id: 'worker_bc9180b1') (system_controller.py:411)
+16:28:07.818 INFO     Registered Worker (id: 'worker_220963bd') (system_controller.py:411)
+16:28:07.818 INFO     Registered Worker (id: 'worker_cb928e29') (system_controller.py:411)
+16:28:07.818 INFO     Registered Worker (id: 'worker_3370da82') (system_controller.py:411)
+16:28:07.819 INFO     Registered Worker (id: 'worker_f15cd72f') (system_controller.py:411)
+16:28:07.819 INFO     Registered Worker (id: 'worker_f036f9d7') (system_controller.py:411)
+16:28:07.820 INFO     Registered Worker (id: 'worker_4321e75d') (system_controller.py:411)
+16:28:07.821 INFO     Registered Worker (id: 'worker_04cff9c3') (system_controller.py:411)
+16:28:07.821 INFO     Registered Worker (id: 'worker_7e606dca') (system_controller.py:411)
+16:28:07.821 INFO     Registered Worker (id: 'worker_5411966c') (system_controller.py:411)
+16:28:07.822 INFO     Connection probe for worker_7338436a succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.825 INFO     Connection probe for worker_6d2ec555 succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.827 WARNING  GPU Telemetry: http://localhost:9400/metrics is not reachable (manager.py:253)
+16:28:07.828 INFO     Connection probe for worker_c5dc806f succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.828 INFO     Registered Worker (id: 'worker_7338436a') (system_controller.py:411)
+16:28:07.828 WARNING  GPU Telemetry: http://localhost:9401/metrics is not reachable (manager.py:253)
+16:28:07.831 INFO     Registered Worker (id: 'worker_6d2ec555') (system_controller.py:411)
+16:28:07.833 INFO     Connection probe for worker_e8696c62 succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.834 INFO     DCGM telemetry skipped: no telemetry sources reachable (system_controller.py:531)
+16:28:07.834 INFO     Waiting for result domains: profile (system_controller.py:824)
+16:28:07.834 INFO     Connection probe for worker_54031fd6 succeeded after 9 attempts (0.8s) (message_bus_mixin.py:99)
+16:28:07.834 INFO     Registered Worker (id: 'worker_c5dc806f') (system_controller.py:411)
+16:28:07.836 INFO     Connection probe for worker_737fe80d succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.837 INFO     Connection probe for worker_771cba3e succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.839 INFO     Connection probe for worker_8ad6c732 succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.839 INFO     Connection probe for worker_ec6ce6fd succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.839 INFO     Registered Worker (id: 'worker_54031fd6') (system_controller.py:411)
+16:28:07.840 INFO     Registered Worker (id: 'worker_e8696c62') (system_controller.py:411)
+16:28:07.842 INFO     Registered Worker (id: 'worker_771cba3e') (system_controller.py:411)
+16:28:07.842 INFO     Registered Worker (id: 'worker_737fe80d') (system_controller.py:411)
+16:28:07.842 INFO     Connection probe for worker_20dc4a0f succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.845 INFO     Registered Worker (id: 'worker_ec6ce6fd') (system_controller.py:411)
+16:28:07.845 INFO     Registered Worker (id: 'worker_8ad6c732') (system_controller.py:411)
+16:28:07.845 INFO     Connection probe for worker_d70443a5 succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.847 INFO     Connection probe for worker_55af1218 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.847 INFO     Connection probe for worker_398592a7 succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.848 INFO     Registered Worker (id: 'worker_20dc4a0f') (system_controller.py:411)
+16:28:07.848 INFO     Connection probe for worker_37ea6ad7 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.851 INFO     Registered Worker (id: 'worker_d70443a5') (system_controller.py:411)
+16:28:07.851 INFO     Registered Worker (id: 'worker_55af1218') (system_controller.py:411)
+16:28:07.851 INFO     Registered Worker (id: 'worker_398592a7') (system_controller.py:411)
+16:28:07.853 INFO     Connection probe for worker_0faa2b7f succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.853 INFO     Registered Worker (id: 'worker_37ea6ad7') (system_controller.py:411)
+16:28:07.854 INFO     Connection probe for worker_13257d54 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.855 INFO     Connection probe for worker_30b8b9c5 succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.856 INFO     Connection probe for worker_e3ef8a8e succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.857 INFO     Connection probe for worker_793988fe succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.859 INFO     Registered Worker (id: 'worker_0faa2b7f') (system_controller.py:411)
+16:28:07.859 INFO     Connection probe for worker_7b7ed122 succeeded after 9 attempts (0.8s) (message_bus_mixin.py:99)
+16:28:07.859 INFO     Registered Worker (id: 'worker_13257d54') (system_controller.py:411)
+16:28:07.860 INFO     Registered Worker (id: 'worker_30b8b9c5') (system_controller.py:411)
+16:28:07.862 INFO     Registered Worker (id: 'worker_e3ef8a8e') (system_controller.py:411)
+16:28:07.862 INFO     Registered Worker (id: 'worker_793988fe') (system_controller.py:411)
+16:28:07.862 INFO     Connection probe for worker_af620897 succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.864 INFO     Registered Worker (id: 'worker_7b7ed122') (system_controller.py:411)
+16:28:07.866 INFO     Connection probe for worker_a260dd09 succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.866 INFO     Connection probe for worker_b0a6c394 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.866 INFO     Connection probe for worker_28a81dd2 succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.866 INFO     Connection probe for worker_345aee2d succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.866 INFO     Connection probe for worker_eea252d1 succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.867 INFO     Registered Worker (id: 'worker_af620897') (system_controller.py:411)
+16:28:07.868 INFO     Connection probe for worker_1815061d succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.870 INFO     Connection probe for worker_6768707a succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.871 INFO     Registered Worker (id: 'worker_a260dd09') (system_controller.py:411)
+16:28:07.871 INFO     Connection probe for worker_4eeb8f1e succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.871 INFO     Registered Worker (id: 'worker_b0a6c394') (system_controller.py:411)
+16:28:07.871 INFO     Registered Worker (id: 'worker_28a81dd2') (system_controller.py:411)
+16:28:07.872 INFO     Registered Worker (id: 'worker_345aee2d') (system_controller.py:411)
+16:28:07.872 INFO     Registered Worker (id: 'worker_eea252d1') (system_controller.py:411)
+16:28:07.873 INFO     Registered Worker (id: 'worker_1815061d') (system_controller.py:411)
+16:28:07.873 INFO     Connection probe for worker_32747e58 succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.876 INFO     Connection probe for worker_c0181580 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.876 INFO     Connection probe for worker_eecf0b11 succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.876 INFO     Connection probe for worker_6cd2efee succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.876 INFO     Registered Worker (id: 'worker_6768707a') (system_controller.py:411)
+16:28:07.877 INFO     Registered Worker (id: 'worker_4eeb8f1e') (system_controller.py:411)
+16:28:07.877 INFO     Registered Worker (id: 'worker_32747e58') (system_controller.py:411)
+16:28:07.878 INFO     Connection probe for worker_93c27546 succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.881 INFO     Connection probe for worker_c9dabb41 succeeded after 8 attempts (0.7s) (message_bus_mixin.py:99)
+16:28:07.881 INFO     Connection probe for worker_ba6fc1e8 succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.882 INFO     Connection probe for worker_a15e3881 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.882 INFO     Registered Worker (id: 'worker_c0181580') (system_controller.py:411)
+16:28:07.882 INFO     Registered Worker (id: 'worker_eecf0b11') (system_controller.py:411)
+16:28:07.883 INFO     Registered Worker (id: 'worker_6cd2efee') (system_controller.py:411)
+16:28:07.883 INFO     Registered Worker (id: 'worker_93c27546') (system_controller.py:411)
+16:28:07.883 INFO     Connection probe for worker_a7a95dc9 succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.885 INFO     Registered Worker (id: 'worker_c9dabb41') (system_controller.py:411)
+16:28:07.886 INFO     Registered Worker (id: 'worker_ba6fc1e8') (system_controller.py:411)
+16:28:07.889 INFO     Registered Worker (id: 'worker_a15e3881') (system_controller.py:411)
+16:28:07.889 INFO     Registered Worker (id: 'worker_a7a95dc9') (system_controller.py:411)
+16:28:07.890 INFO     Connection probe for worker_80cc136b succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.893 INFO     Connection probe for worker_f7f88497 succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.894 INFO     Connection probe for worker_beca8607 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.895 INFO     Registered Worker (id: 'worker_80cc136b') (system_controller.py:411)
+16:28:07.897 INFO     Connection probe for worker_0c53a25e succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.897 INFO     Connection probe for worker_f75ac90a succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.899 INFO     Registered Worker (id: 'worker_f7f88497') (system_controller.py:411)
+16:28:07.899 INFO     Registered Worker (id: 'worker_beca8607') (system_controller.py:411)
+16:28:07.900 INFO     Connection probe for worker_41d64d1d succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.900 INFO     Connection probe for worker_c7ff6c58 succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.900 INFO     Connection probe for worker_8a05b332 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.901 INFO     Connection probe for worker_baff5fa2 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:07.901 INFO     Connection probe for worker_3555adee succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.901 INFO     Connection probe for worker_e4edc608 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:07.904 INFO     Connection probe for worker_e29b369f succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.904 INFO     Connection probe for worker_1dc054f8 succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.904 INFO     Registered Worker (id: 'worker_f75ac90a') (system_controller.py:411)
+16:28:07.904 INFO     Connection probe for worker_2a5e5e9b succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.904 INFO     Connection probe for worker_468d6eb1 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.904 INFO     Registered Worker (id: 'worker_0c53a25e') (system_controller.py:411)
+16:28:07.905 INFO     Registered Worker (id: 'worker_8a05b332') (system_controller.py:411)
+16:28:07.905 INFO     Registered Worker (id: 'worker_3555adee') (system_controller.py:411)
+16:28:07.905 INFO     Registered Worker (id: 'worker_e4edc608') (system_controller.py:411)
+16:28:07.907 INFO     Registered Worker (id: 'worker_c7ff6c58') (system_controller.py:411)
+16:28:07.907 INFO     Registered Worker (id: 'worker_41d64d1d') (system_controller.py:411)
+16:28:07.908 INFO     Registered Worker (id: 'worker_baff5fa2') (system_controller.py:411)
+16:28:07.908 INFO     Registered Worker (id: 'worker_e29b369f') (system_controller.py:411)
+16:28:07.908 INFO     Registered Worker (id: 'worker_1dc054f8') (system_controller.py:411)
+16:28:07.908 INFO     Connection probe for worker_3d0cb750 succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.911 INFO     Registered Worker (id: 'worker_2a5e5e9b') (system_controller.py:411)
+16:28:07.911 INFO     Registered Worker (id: 'worker_468d6eb1') (system_controller.py:411)
+16:28:07.914 INFO     Registered Worker (id: 'worker_3d0cb750') (system_controller.py:411)
+16:28:07.915 INFO     Connection probe for worker_ed1be504 succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.915 INFO     Connection probe for worker_5a2f9246 succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.917 INFO     Connection probe for worker_2eb805db succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.917 INFO     Connection probe for worker_23a05ef9 succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.920 INFO     Connection probe for worker_83e482b3 succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.921 INFO     Connection probe for worker_882e9e23 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.922 INFO     Connection probe for worker_5b5b15fd succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.923 INFO     Registered Worker (id: 'worker_5a2f9246') (system_controller.py:411)
+16:28:07.923 INFO     Registered Worker (id: 'worker_ed1be504') (system_controller.py:411)
+16:28:07.923 INFO     Registered Worker (id: 'worker_23a05ef9') (system_controller.py:411)
+16:28:07.923 INFO     Registered Worker (id: 'worker_2eb805db') (system_controller.py:411)
+16:28:07.924 INFO     Connection probe for worker_5e2de456 succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.924 INFO     Registered Worker (id: 'worker_83e482b3') (system_controller.py:411)
+16:28:07.925 INFO     Registered Worker (id: 'worker_882e9e23') (system_controller.py:411)
+16:28:07.927 INFO     Connection probe for worker_edf4b41c succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.927 INFO     Connection probe for worker_5efafce8 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.929 INFO     Connection probe for worker_e0c04520 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.929 INFO     Connection probe for worker_b9c08152 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.930 INFO     Registered Worker (id: 'worker_5b5b15fd') (system_controller.py:411)
+16:28:07.930 INFO     Registered Worker (id: 'worker_5e2de456') (system_controller.py:411)
+16:28:07.933 INFO     Connection probe for worker_8326a2c3 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.933 INFO     Connection probe for worker_f813e255 succeeded after 7 attempts (0.6s) (message_bus_mixin.py:99)
+16:28:07.933 INFO     Connection probe for worker_4aa6e856 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.935 INFO     Registered Worker (id: 'worker_5efafce8') (system_controller.py:411)
+16:28:07.936 INFO     Registered Worker (id: 'worker_edf4b41c') (system_controller.py:411)
+16:28:07.936 INFO     Registered Worker (id: 'worker_b9c08152') (system_controller.py:411)
+16:28:07.936 INFO     Registered Worker (id: 'worker_e0c04520') (system_controller.py:411)
+16:28:07.937 INFO     Connection probe for worker_c3f95066 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.939 INFO     Connection probe for worker_f33e09f2 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.939 INFO     Connection probe for worker_874ac7f5 succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.939 INFO     Connection probe for worker_3c24c5a2 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.939 INFO     Registered Worker (id: 'worker_f813e255') (system_controller.py:411)
+16:28:07.940 INFO     Registered Worker (id: 'worker_8326a2c3') (system_controller.py:411)
+16:28:07.940 INFO     Registered Worker (id: 'worker_4aa6e856') (system_controller.py:411)
+16:28:07.942 INFO     Connection probe for worker_ff794bab succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.942 INFO     Connection probe for worker_5f20909b succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.942 INFO     Connection probe for worker_87c95590 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.943 INFO     Registered Worker (id: 'worker_c3f95066') (system_controller.py:411)
+16:28:07.944 INFO     Registered Worker (id: 'worker_3c24c5a2') (system_controller.py:411)
+16:28:07.944 INFO     Registered Worker (id: 'worker_f33e09f2') (system_controller.py:411)
+16:28:07.944 INFO     Registered Worker (id: 'worker_874ac7f5') (system_controller.py:411)
+16:28:07.944 INFO     Connection probe for worker_ce86c6e1 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.947 INFO     Registered Worker (id: 'worker_ff794bab') (system_controller.py:411)
+16:28:07.947 INFO     Registered Worker (id: 'worker_87c95590') (system_controller.py:411)
+16:28:07.948 INFO     Connection probe for worker_6ff1a824 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.948 INFO     Connection probe for worker_abeb2dd8 succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.949 INFO     Connection probe for worker_59521319 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.949 INFO     Connection probe for worker_f169dbc2 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.949 INFO     Registered Worker (id: 'worker_5f20909b') (system_controller.py:411)
+16:28:07.950 INFO     Registered Worker (id: 'worker_ce86c6e1') (system_controller.py:411)
+16:28:07.950 INFO     Connection probe for worker_17b377ee succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.953 INFO     Registered Worker (id: 'worker_6ff1a824') (system_controller.py:411)
+16:28:07.954 INFO     Registered Worker (id: 'worker_abeb2dd8') (system_controller.py:411)
+16:28:07.954 INFO     Registered Worker (id: 'worker_f169dbc2') (system_controller.py:411)
+16:28:07.954 INFO     Registered Worker (id: 'worker_59521319') (system_controller.py:411)
+16:28:07.954 INFO     Connection probe for worker_35655d14 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.955 INFO     Registered Worker (id: 'worker_17b377ee') (system_controller.py:411)
+16:28:07.957 INFO     Connection probe for worker_74cdcb72 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.958 INFO     Connection probe for worker_4481b232 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.958 INFO     Connection probe for worker_5307e0a2 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.960 INFO     Registered Worker (id: 'worker_35655d14') (system_controller.py:411)
+16:28:07.960 INFO     Registered Worker (id: 'worker_74cdcb72') (system_controller.py:411)
+16:28:07.962 INFO     Connection probe for worker_8aa46136 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.962 INFO     Registered Worker (id: 'worker_5307e0a2') (system_controller.py:411)
+16:28:07.962 INFO     Connection probe for worker_ced93292 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.963 INFO     Registered Worker (id: 'worker_4481b232') (system_controller.py:411)
+16:28:07.963 INFO     Connection probe for worker_deb81f26 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:07.963 INFO     Connection probe for worker_b5144886 succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.965 INFO     Connection probe for worker_322407a8 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:07.965 INFO     Connection probe for worker_b6b664dc succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.966 INFO     Registered Worker (id: 'worker_8aa46136') (system_controller.py:411)
+16:28:07.967 INFO     Registered Worker (id: 'worker_ced93292') (system_controller.py:411)
+16:28:07.967 INFO     Registered Worker (id: 'worker_deb81f26') (system_controller.py:411)
+16:28:07.967 INFO     Registered Worker (id: 'worker_b5144886') (system_controller.py:411)
+16:28:07.968 INFO     Registered Worker (id: 'worker_322407a8') (system_controller.py:411)
+16:28:07.968 INFO     Registered Worker (id: 'worker_b6b664dc') (system_controller.py:411)
+16:28:07.970 INFO     Connection probe for worker_a9a7615f succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.971 INFO     Connection probe for worker_72f5855d succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:07.973 INFO     Connection probe for worker_48ba74f4 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.973 INFO     Connection probe for worker_7c0de780 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.973 INFO     Connection probe for worker_7c000621 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:07.974 INFO     Registered Worker (id: 'worker_a9a7615f') (system_controller.py:411)
+16:28:07.976 INFO     Registered Worker (id: 'worker_72f5855d') (system_controller.py:411)
+16:28:07.976 INFO     Connection probe for record_processor_c30e5759 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:07.976 INFO     Registered Worker (id: 'worker_7c000621') (system_controller.py:411)
+16:28:07.977 INFO     Registered Worker (id: 'worker_7c0de780') (system_controller.py:411)
+16:28:07.977 INFO     Registered Worker (id: 'worker_48ba74f4') (system_controller.py:411)
+16:28:07.978 INFO     Connection probe for record_processor_ba112cc1 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:07.978 INFO     Registered Record Processor (id: 'record_processor_c30e5759') (system_controller.py:411)
+16:28:07.979 INFO     Connection probe for worker_c2c0459a succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:07.980 INFO     Connection probe for record_processor_396b1917 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:07.981 INFO     Connection probe for record_processor_12a4f6c9 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:07.981 INFO     Connection probe for record_processor_6ef2f42a succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:07.981 INFO     Registered Record Processor (id: 'record_processor_ba112cc1') (system_controller.py:411)
+16:28:07.982 INFO     Connection probe for record_processor_dd667443 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:07.983 INFO     Registered Record Processor (id: 'record_processor_396b1917') (system_controller.py:411)
+16:28:07.983 INFO     Registered Worker (id: 'worker_c2c0459a') (system_controller.py:411)
+16:28:07.984 INFO     Connection probe for worker_014fe1f2 succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.984 INFO     Registered Record Processor (id: 'record_processor_12a4f6c9') (system_controller.py:411)
+16:28:07.984 INFO     Registered Record Processor (id: 'record_processor_6ef2f42a') (system_controller.py:411)
+16:28:07.985 INFO     Connection probe for record_processor_d95b51f0 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:07.985 INFO     Connection probe for worker_0aacb57c succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.985 INFO     Connection probe for record_processor_8316248b succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:07.986 INFO     Registered Record Processor (id: 'record_processor_dd667443') (system_controller.py:411)
+16:28:07.987 INFO     Registered Worker (id: 'worker_014fe1f2') (system_controller.py:411)
+16:28:07.988 INFO     Connection probe for worker_1e9187df succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:07.988 INFO     Registered Worker (id: 'worker_0aacb57c') (system_controller.py:411)
+16:28:07.989 INFO     Registered Record Processor (id: 'record_processor_8316248b') (system_controller.py:411)
+16:28:07.989 INFO     Registered Record Processor (id: 'record_processor_d95b51f0') (system_controller.py:411)
+16:28:07.989 INFO     Connection probe for worker_f16a38ad succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.989 INFO     Connection probe for worker_3da690e2 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:07.991 INFO     Connection probe for worker_f35098c9 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:07.991 INFO     Registered Worker (id: 'worker_1e9187df') (system_controller.py:411)
+16:28:07.992 INFO     Connection probe for worker_b279f427 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:07.992 INFO     Connection probe for worker_026f3ae0 succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.992 INFO     Connection probe for record_processor_c77b38fa succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:07.993 INFO     Registered Worker (id: 'worker_f16a38ad') (system_controller.py:411)
+16:28:07.993 INFO     Registered Worker (id: 'worker_3da690e2') (system_controller.py:411)
+16:28:07.994 INFO     Connection probe for worker_2b8eacb8 succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:07.994 INFO     Registered Worker (id: 'worker_f35098c9') (system_controller.py:411)
+16:28:07.996 INFO     Registered Worker (id: 'worker_026f3ae0') (system_controller.py:411)
+16:28:07.996 INFO     Registered Worker (id: 'worker_b279f427') (system_controller.py:411)
+16:28:07.996 INFO     Registered Record Processor (id: 'record_processor_c77b38fa') (system_controller.py:411)
+16:28:07.998 INFO     Connection probe for worker_b3e81415 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:07.998 INFO     Registered Worker (id: 'worker_2b8eacb8') (system_controller.py:411)
+16:28:08.001 INFO     Registered Worker (id: 'worker_b3e81415') (system_controller.py:411)
+16:28:08.004 INFO     Connection probe for worker_35a1d2a8 succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:08.007 INFO     Connection probe for worker_f671ec59 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:08.007 INFO     Connection probe for worker_f3b92716 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:08.007 INFO     Connection probe for worker_d53c59ad succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:08.007 INFO     Registered Worker (id: 'worker_35a1d2a8') (system_controller.py:411)
+16:28:08.008 INFO     Connection probe for worker_df98fc83 succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:08.009 INFO     Connection probe for worker_38050f59 succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:08.010 INFO     Connection probe for worker_a490bb48 succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:08.011 INFO     Registered Worker (id: 'worker_f671ec59') (system_controller.py:411)
+16:28:08.011 INFO     Registered Worker (id: 'worker_f3b92716') (system_controller.py:411)
+16:28:08.012 INFO     Registered Worker (id: 'worker_d53c59ad') (system_controller.py:411)
+16:28:08.012 INFO     Registered Worker (id: 'worker_df98fc83') (system_controller.py:411)
+16:28:08.012 INFO     Connection probe for worker_2d37b7e9 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:08.012 INFO     Registered Worker (id: 'worker_a490bb48') (system_controller.py:411)
+16:28:08.014 INFO     Connection probe for worker_7b55843a succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:08.014 INFO     Connection probe for worker_e9fe80c8 succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:08.014 INFO     Connection probe for worker_72e467f3 succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:08.014 INFO     Registered Worker (id: 'worker_38050f59') (system_controller.py:411)
+16:28:08.015 INFO     Connection probe for worker_961db3bc succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:08.015 INFO     Connection probe for worker_25f5481d succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:08.017 INFO     Registered Worker (id: 'worker_2d37b7e9') (system_controller.py:411)
+16:28:08.018 INFO     Connection probe for worker_353054db succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:08.018 INFO     Registered Worker (id: 'worker_7b55843a') (system_controller.py:411)
+16:28:08.019 INFO     Registered Worker (id: 'worker_e9fe80c8') (system_controller.py:411)
+16:28:08.019 INFO     Registered Worker (id: 'worker_72e467f3') (system_controller.py:411)
+16:28:08.019 INFO     Registered Worker (id: 'worker_961db3bc') (system_controller.py:411)
+16:28:08.019 INFO     Registered Worker (id: 'worker_25f5481d') (system_controller.py:411)
+16:28:08.022 INFO     Registered Worker (id: 'worker_353054db') (system_controller.py:411)
+16:28:08.022 INFO     Connection probe for worker_44b14d02 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:08.023 INFO     Registered Worker (id: 'worker_61a826fd') (system_controller.py:411)
+16:28:08.023 INFO     Registered Worker (id: 'worker_44b14d02') (system_controller.py:411)
+16:28:08.023 INFO     Registered Worker (id: 'worker_30261f2b') (system_controller.py:411)
+16:28:08.026 INFO     Connection probe for worker_78e14c2b succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:08.027 INFO     Registered Worker (id: 'worker_78e14c2b') (system_controller.py:411)
+16:28:08.027 INFO     Connection probe for worker_d99838f3 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:08.028 INFO     Registered Worker (id: 'worker_d99838f3') (system_controller.py:411)
+16:28:08.029 INFO     Connection probe for worker_9a5fd8bb succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:08.030 INFO     Registered Worker (id: 'worker_9a5fd8bb') (system_controller.py:411)
+16:28:08.030 INFO     Connection probe for worker_e8d9a96a succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:08.030 INFO     Registered Worker (id: 'worker_cdd3542f') (system_controller.py:411)
+16:28:08.031 INFO     Registered Worker (id: 'worker_e8d9a96a') (system_controller.py:411)
+16:28:08.033 INFO     Connection probe for worker_89343a03 succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:08.034 INFO     Registered Worker (id: 'worker_89343a03') (system_controller.py:411)
+16:28:08.034 INFO     Connection probe for worker_d4b24752 succeeded after 5 attempts (0.4s) (message_bus_mixin.py:99)
+16:28:08.035 INFO     Registered Worker (id: 'worker_d4b24752') (system_controller.py:411)
+16:28:08.035 INFO     Registered Worker (id: 'worker_884ab293') (system_controller.py:411)
+16:28:08.035 INFO     Connection probe for worker_e1bd7166 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:08.036 INFO     Registered Worker (id: 'worker_e1bd7166') (system_controller.py:411)
+16:28:08.041 INFO     Connection probe for worker_b317b32d succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:08.042 INFO     Registered Worker (id: 'worker_b317b32d') (system_controller.py:411)
+16:28:08.044 INFO     Registered Worker (id: 'worker_9434a3cb') (system_controller.py:411)
+16:28:08.044 INFO     Connection probe for worker_ff55cbb8 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:08.045 INFO     Registered Worker (id: 'worker_ff55cbb8') (system_controller.py:411)
+16:28:08.046 INFO     Connection probe for worker_57a42f39 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:08.047 INFO     Registered Worker (id: 'worker_57a42f39') (system_controller.py:411)
+16:28:08.047 INFO     Connection probe for worker_4491c212 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:08.048 INFO     Registered Worker (id: 'worker_4491c212') (system_controller.py:411)
+16:28:08.052 INFO     Registered Worker (id: 'worker_1a694945') (system_controller.py:411)
+16:28:08.059 INFO     Connection probe for worker_44c08dd2 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:08.059 INFO     Registered Worker (id: 'worker_44c08dd2') (system_controller.py:411)
+16:28:08.059 INFO     Connection probe for worker_aeb60e7f succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:08.060 INFO     Registered Worker (id: 'worker_aeb60e7f') (system_controller.py:411)
+16:28:08.061 INFO     Registered Worker (id: 'worker_eead5d5b') (system_controller.py:411)
+16:28:08.061 INFO     Connection probe for worker_25d1099a succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:08.061 INFO     Connection probe for worker_b4feaee9 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:08.061 INFO     Registered Worker (id: 'worker_25d1099a') (system_controller.py:411)
+16:28:08.061 INFO     Connection probe for worker_e1428e3a succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:08.062 INFO     Registered Worker (id: 'worker_b4feaee9') (system_controller.py:411)
+16:28:08.062 INFO     Registered Worker (id: 'worker_e1428e3a') (system_controller.py:411)
+16:28:08.064 INFO     Connection probe for worker_fab15ce9 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:08.064 INFO     Registered Worker (id: 'worker_fab15ce9') (system_controller.py:411)
+16:28:08.065 INFO     Connection probe for worker_5f8042b4 succeeded after 4 attempts (0.3s) (message_bus_mixin.py:99)
+16:28:08.065 INFO     Registered Worker (id: 'worker_5f8042b4') (system_controller.py:411)
+16:28:08.069 INFO     Connection probe for worker_759b2402 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:08.070 INFO     Registered Worker (id: 'worker_e3b141f7') (system_controller.py:411)
+16:28:08.070 INFO     Registered Worker (id: 'worker_759b2402') (system_controller.py:411)
+16:28:08.071 INFO     Registered Worker (id: 'worker_de2cfb85') (system_controller.py:411)
+16:28:08.077 INFO     Connection probe for worker_5cf93aa9 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:08.078 INFO     Registered Worker (id: 'worker_5cf93aa9') (system_controller.py:411)
+16:28:08.079 INFO     Connection probe for worker_ab86ef75 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:08.080 INFO     Registered Worker (id: 'worker_ab86ef75') (system_controller.py:411)
+16:28:08.080 INFO     Connection probe for worker_3a151a68 succeeded after 6 attempts (0.5s) (message_bus_mixin.py:99)
+16:28:08.081 INFO     Registered Worker (id: 'worker_3a151a68') (system_controller.py:411)
+16:28:08.081 INFO     Connection probe for worker_5a6a2f01 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:08.082 INFO     Registered Worker (id: 'worker_5a6a2f01') (system_controller.py:411)
+16:28:08.089 INFO     Connection probe for worker_054a4fff succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:08.090 INFO     Registered Worker (id: 'worker_054a4fff') (system_controller.py:411)
+16:28:08.093 INFO     Connection probe for worker_dd2e5145 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:08.094 INFO     Registered Worker (id: 'worker_dd2e5145') (system_controller.py:411)
+16:28:08.096 INFO     Connection probe for worker_55d5e639 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:08.097 INFO     Registered Worker (id: 'worker_55d5e639') (system_controller.py:411)
+16:28:08.105 INFO     Connection probe for worker_4ae8762c succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:08.105 INFO     Registered Worker (id: 'worker_4ae8762c') (system_controller.py:411)
+16:28:08.114 INFO     Connection probe for worker_e5ca9626 succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:08.114 INFO     Registered Worker (id: 'worker_e5ca9626') (system_controller.py:411)
+16:28:08.115 INFO     Connection probe for worker_5cbfcbbc succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:08.115 INFO     Registered Worker (id: 'worker_5cbfcbbc') (system_controller.py:411)
+16:28:08.115 INFO     Connection probe for worker_d60f92cc succeeded after 3 attempts (0.2s) (message_bus_mixin.py:99)
+16:28:08.116 INFO     Registered Worker (id: 'worker_d60f92cc') (system_controller.py:411)
+16:28:09.989 INFO     Tokenizer(s) configured in 2.22 seconds (dataset_manager.py:244)
+16:28:09.989 INFO     Configuring dataset for dataset_manager (dataset_manager.py:250)
+16:28:22.089 INFO     Memory-mapped backing store initialized (streaming to /tmp/<user>/aiperf.GUWkUi19/aiperf_mmap_944a4a5be9fd/dataset.dat) (memory_map_utils.py:160)
+16:28:23.074 INFO     Data file finalized: 12800 conversations, 221.86 MB (memory_map_utils.py:288)
+16:28:23.075 INFO     Index file created: /tmp/<user>/aiperf.GUWkUi19/aiperf_mmap_944a4a5be9fd/index.dat (memory_map_utils.py:295)
+16:28:23.076 INFO     Backing store finalized: client_type=DatasetClientStoreType.MEMORY_MAP format=MemoryMapFormat.CONVERSATION data_file_path=PosixPath('/tmp/<user>/aiperf.GUWkUi19/aiperf_mmap_944a4a5be9fd/dataset.dat') index_file_path=PosixPath('/tmp/<user>/aiperf.GUWkUi19/aiperf_mmap_944a4a5be9fd/index.dat') conversation_count=12800 total_size_bytes=232641447 compressed=False compressed_data_file_path=None compressed_index_file_path=None compressed_size_bytes=0 (dataset_manager.py:969)
+16:28:23.330 INFO     sampling strategy: sequential, unique conversations: 12800, unique turn count: 12800 (dataset_manager.py:987)
+16:28:23.365 INFO     Generating inputs.json file at <path> (dataset_manager.py:489)
+16:28:23.774 WARNING  Received command response for service we were not expecting: worker_4321e75d. Ignoring. (command_handler_mixin.py:350)
+16:28:23.778 WARNING  Received command response for service we were not expecting: worker_722290e3. Ignoring. (command_handler_mixin.py:350)
+16:28:23.791 WARNING  Received command response for service we were not expecting: worker_7b7ed122. Ignoring. (command_handler_mixin.py:350)
+16:28:23.791 WARNING  Received command response for service we were not expecting: worker_88c74110. Ignoring. (command_handler_mixin.py:350)
+16:28:23.791 WARNING  Received command response for service we were not expecting: worker_da54d96a. Ignoring. (command_handler_mixin.py:350)
+16:28:23.792 WARNING  Received command response for service we were not expecting: worker_544122a3. Ignoring. (command_handler_mixin.py:350)
+16:28:23.792 WARNING  Received command response for service we were not expecting: worker_1898d87a. Ignoring. (command_handler_mixin.py:350)
+16:28:23.853 WARNING  Received command response for service we were not expecting: worker_54031fd6. Ignoring. (command_handler_mixin.py:350)
+16:28:23.853 WARNING  Received command response for service we were not expecting: worker_752ad4b0. Ignoring. (command_handler_mixin.py:350)
+16:28:23.854 WARNING  Received command response for service we were not expecting: worker_38850c1c. Ignoring. (command_handler_mixin.py:350)
+16:28:23.854 WARNING  Received command response for service we were not expecting: worker_6e8a1b68. Ignoring. (command_handler_mixin.py:350)
+16:28:23.855 WARNING  Received command response for service we were not expecting: worker_d8e78e6c. Ignoring. (command_handler_mixin.py:350)
+16:28:23.855 WARNING  Received command response for service we were not expecting: worker_1d046136. Ignoring. (command_handler_mixin.py:350)
+16:28:23.856 WARNING  Received command response for service we were not expecting: worker_10af128a. Ignoring. (command_handler_mixin.py:350)
+16:28:23.856 WARNING  Received command response for service we were not expecting: worker_cb5b92db. Ignoring. (command_handler_mixin.py:350)
+16:28:23.856 WARNING  Received command response for service we were not expecting: worker_fe3f9a64. Ignoring. (command_handler_mixin.py:350)
+16:28:23.856 WARNING  Received command response for service we were not expecting: worker_4e4b7ce5. Ignoring. (command_handler_mixin.py:350)
+16:28:23.858 WARNING  Received command response for service we were not expecting: worker_69b25377. Ignoring. (command_handler_mixin.py:350)
+16:28:23.858 WARNING  Received command response for service we were not expecting: worker_f5862f75. Ignoring. (command_handler_mixin.py:350)
+16:28:23.859 WARNING  Received command response for service we were not expecting: worker_e9cd8398. Ignoring. (command_handler_mixin.py:350)
+16:28:23.859 WARNING  Received command response for service we were not expecting: worker_4ea09853. Ignoring. (command_handler_mixin.py:350)
+16:28:23.861 WARNING  Received command response for service we were not expecting: worker_fcc2fd41. Ignoring. (command_handler_mixin.py:350)
+16:28:23.865 WARNING  Received command response for service we were not expecting: worker_1dee2e4a. Ignoring. (command_handler_mixin.py:350)
+16:28:23.865 WARNING  Received command response for service we were not expecting: worker_3cf19ffe. Ignoring. (command_handler_mixin.py:350)
+16:28:23.865 WARNING  Received command response for service we were not expecting: worker_dc28a58a. Ignoring. (command_handler_mixin.py:350)
+16:28:23.866 WARNING  Received command response for service we were not expecting: worker_cac1402e. Ignoring. (command_handler_mixin.py:350)
+16:28:23.866 WARNING  Received command response for service we were not expecting: worker_8e032ee6. Ignoring. (command_handler_mixin.py:350)
+16:28:23.866 WARNING  Received command response for service we were not expecting: worker_dabd859f. Ignoring. (command_handler_mixin.py:350)
+16:28:23.867 WARNING  Received command response for service we were not expecting: worker_ef9e0b70. Ignoring. (command_handler_mixin.py:350)
+16:28:23.867 WARNING  Received command response for service we were not expecting: worker_beb6dcd8. Ignoring. (command_handler_mixin.py:350)
+16:28:23.867 WARNING  Received command response for service we were not expecting: worker_dd7389fc. Ignoring. (command_handler_mixin.py:350)
+16:28:23.867 WARNING  Received command response for service we were not expecting: worker_8568d12a. Ignoring. (command_handler_mixin.py:350)
+16:28:23.868 WARNING  Received command response for service we were not expecting: worker_d4c8c277. Ignoring. (command_handler_mixin.py:350)
+16:28:23.868 WARNING  Received command response for service we were not expecting: worker_6e0f21cb. Ignoring. (command_handler_mixin.py:350)
+16:28:23.868 WARNING  Received command response for service we were not expecting: worker_b54f9c33. Ignoring. (command_handler_mixin.py:350)
+16:28:23.868 WARNING  Received command response for service we were not expecting: worker_0a330d31. Ignoring. (command_handler_mixin.py:350)
+16:28:23.869 WARNING  Received command response for service we were not expecting: worker_bef84b4f. Ignoring. (command_handler_mixin.py:350)
+16:28:23.869 WARNING  Received command response for service we were not expecting: worker_a02369dd. Ignoring. (command_handler_mixin.py:350)
+16:28:23.869 WARNING  Received command response for service we were not expecting: worker_907fac4f. Ignoring. (command_handler_mixin.py:350)
+16:28:23.870 WARNING  Received command response for service we were not expecting: worker_1440bbbe. Ignoring. (command_handler_mixin.py:350)
+16:28:23.870 WARNING  Received command response for service we were not expecting: worker_41e1a2ec. Ignoring. (command_handler_mixin.py:350)
+16:28:23.870 WARNING  Received command response for service we were not expecting: worker_65f8a73b. Ignoring. (command_handler_mixin.py:350)
+16:28:23.870 WARNING  Received command response for service we were not expecting: worker_0fd03e6d. Ignoring. (command_handler_mixin.py:350)
+16:28:23.870 WARNING  Received command response for service we were not expecting: worker_2ac2bb5d. Ignoring. (command_handler_mixin.py:350)
+16:28:23.871 WARNING  Received command response for service we were not expecting: worker_ed6a79d5. Ignoring. (command_handler_mixin.py:350)
+16:28:23.871 WARNING  Received command response for service we were not expecting: worker_f13ce681. Ignoring. (command_handler_mixin.py:350)
+16:28:23.880 WARNING  Received command response for service we were not expecting: worker_ae15b4eb. Ignoring. (command_handler_mixin.py:350)
+16:28:23.880 WARNING  Received command response for service we were not expecting: worker_ecb79d40. Ignoring. (command_handler_mixin.py:350)
+16:28:23.881 WARNING  Received command response for service we were not expecting: worker_975ce14e. Ignoring. (command_handler_mixin.py:350)
+16:28:23.881 WARNING  Received command response for service we were not expecting: worker_f2798428. Ignoring. (command_handler_mixin.py:350)
+16:28:23.881 WARNING  Received command response for service we were not expecting: worker_fb9e0460. Ignoring. (command_handler_mixin.py:350)
+16:28:23.881 WARNING  Received command response for service we were not expecting: worker_bb5e9bd9. Ignoring. (command_handler_mixin.py:350)
+16:28:23.882 WARNING  Received command response for service we were not expecting: worker_948ba43a. Ignoring. (command_handler_mixin.py:350)
+16:28:23.882 WARNING  Received command response for service we were not expecting: worker_cb2a061e. Ignoring. (command_handler_mixin.py:350)
+16:28:23.882 WARNING  Received command response for service we were not expecting: worker_b8e550db. Ignoring. (command_handler_mixin.py:350)
+16:28:23.882 WARNING  Received command response for service we were not expecting: worker_13985c1f. Ignoring. (command_handler_mixin.py:350)
+16:28:23.883 WARNING  Received command response for service we were not expecting: worker_9711c6e8. Ignoring. (command_handler_mixin.py:350)
+16:28:23.883 WARNING  Received command response for service we were not expecting: worker_1476665b. Ignoring. (command_handler_mixin.py:350)
+16:28:23.883 WARNING  Received command response for service we were not expecting: worker_023d2593. Ignoring. (command_handler_mixin.py:350)
+16:28:23.884 WARNING  Received command response for service we were not expecting: worker_31fab9d0. Ignoring. (command_handler_mixin.py:350)
+16:28:23.884 WARNING  Received command response for service we were not expecting: worker_86b13888. Ignoring. (command_handler_mixin.py:350)
+16:28:23.884 WARNING  Received command response for service we were not expecting: worker_e55b2cef. Ignoring. (command_handler_mixin.py:350)
+16:28:23.884 WARNING  Received command response for service we were not expecting: worker_7f0a00ee. Ignoring. (command_handler_mixin.py:350)
+16:28:23.885 WARNING  Received command response for service we were not expecting: worker_5f31bef3. Ignoring. (command_handler_mixin.py:350)
+16:28:23.886 WARNING  Received command response for service we were not expecting: worker_a0a22e63. Ignoring. (command_handler_mixin.py:350)
+16:28:23.886 WARNING  Received command response for service we were not expecting: worker_277135b2. Ignoring. (command_handler_mixin.py:350)
+16:28:23.886 WARNING  Received command response for service we were not expecting: worker_0bbe9fed. Ignoring. (command_handler_mixin.py:350)
+16:28:23.887 WARNING  Received command response for service we were not expecting: worker_0990ffe6. Ignoring. (command_handler_mixin.py:350)
+16:28:23.887 WARNING  Received command response for service we were not expecting: worker_57cc2b13. Ignoring. (command_handler_mixin.py:350)
+16:28:23.887 WARNING  Received command response for service we were not expecting: worker_d92b874c. Ignoring. (command_handler_mixin.py:350)
+16:28:23.887 WARNING  Received command response for service we were not expecting: worker_ac1b7a6d. Ignoring. (command_handler_mixin.py:350)
+16:28:23.887 WARNING  Received command response for service we were not expecting: worker_1a20b889. Ignoring. (command_handler_mixin.py:350)
+16:28:23.888 WARNING  Received command response for service we were not expecting: worker_bc7c0a4e. Ignoring. (command_handler_mixin.py:350)
+16:28:23.888 WARNING  Received command response for service we were not expecting: worker_b8154acd. Ignoring. (command_handler_mixin.py:350)
+16:28:23.888 WARNING  Received command response for service we were not expecting: worker_4b57f505. Ignoring. (command_handler_mixin.py:350)
+16:28:23.888 WARNING  Received command response for service we were not expecting: worker_1f7436ea. Ignoring. (command_handler_mixin.py:350)
+16:28:23.889 WARNING  Received command response for service we were not expecting: worker_c8083935. Ignoring. (command_handler_mixin.py:350)
+16:28:23.889 WARNING  Received command response for service we were not expecting: worker_1138f1d2. Ignoring. (command_handler_mixin.py:350)
+16:28:23.889 WARNING  Received command response for service we were not expecting: worker_29034cd5. Ignoring. (command_handler_mixin.py:350)
+16:28:23.889 WARNING  Received command response for service we were not expecting: worker_c1cb71c7. Ignoring. (command_handler_mixin.py:350)
+16:28:23.890 WARNING  Received command response for service we were not expecting: worker_9a9d5d97. Ignoring. (command_handler_mixin.py:350)
+16:28:23.890 WARNING  Received command response for service we were not expecting: worker_b3334028. Ignoring. (command_handler_mixin.py:350)
+16:28:23.890 WARNING  Received command response for service we were not expecting: worker_c80b1236. Ignoring. (command_handler_mixin.py:350)
+16:28:23.890 WARNING  Received command response for service we were not expecting: worker_11486906. Ignoring. (command_handler_mixin.py:350)
+16:28:23.891 WARNING  Received command response for service we were not expecting: worker_fa396bd1. Ignoring. (command_handler_mixin.py:350)
+16:28:23.891 WARNING  Received command response for service we were not expecting: worker_bc9180b1. Ignoring. (command_handler_mixin.py:350)
+16:28:23.891 WARNING  Received command response for service we were not expecting: worker_c3a96a1d. Ignoring. (command_handler_mixin.py:350)
+16:28:23.891 WARNING  Received command response for service we were not expecting: worker_6ecb7098. Ignoring. (command_handler_mixin.py:350)
+16:28:23.892 WARNING  Received command response for service we were not expecting: worker_c02b92a0. Ignoring. (command_handler_mixin.py:350)
+16:28:23.892 WARNING  Received command response for service we were not expecting: worker_fb63c12c. Ignoring. (command_handler_mixin.py:350)
+16:28:23.892 WARNING  Received command response for service we were not expecting: worker_4cc5b9dc. Ignoring. (command_handler_mixin.py:350)
+16:28:23.897 WARNING  Received command response for service we were not expecting: worker_7b984b7d. Ignoring. (command_handler_mixin.py:350)
+16:28:23.898 WARNING  Received command response for service we were not expecting: worker_499dec79. Ignoring. (command_handler_mixin.py:350)
+16:28:23.898 WARNING  Received command response for service we were not expecting: worker_69694644. Ignoring. (command_handler_mixin.py:350)
+16:28:23.913 WARNING  Received command response for service we were not expecting: worker_7026ce00. Ignoring. (command_handler_mixin.py:350)
+16:28:23.913 WARNING  Received command response for service we were not expecting: worker_8bc376fc. Ignoring. (command_handler_mixin.py:350)
+16:28:23.914 WARNING  Received command response for service we were not expecting: worker_0c81428d. Ignoring. (command_handler_mixin.py:350)
+16:28:23.915 WARNING  Received command response for service we were not expecting: worker_69c43dcf. Ignoring. (command_handler_mixin.py:350)
+16:28:23.916 WARNING  Received command response for service we were not expecting: worker_5a354344. Ignoring. (command_handler_mixin.py:350)
+16:28:23.918 WARNING  Received command response for service we were not expecting: worker_2bda453a. Ignoring. (command_handler_mixin.py:350)
+16:28:23.919 WARNING  Received command response for service we were not expecting: worker_b3ed3c6d. Ignoring. (command_handler_mixin.py:350)
+16:28:23.921 WARNING  Received command response for service we were not expecting: worker_bd495757. Ignoring. (command_handler_mixin.py:350)
+16:28:23.922 WARNING  Received command response for service we were not expecting: worker_6a343397. Ignoring. (command_handler_mixin.py:350)
+16:28:23.925 WARNING  Received command response for service we were not expecting: worker_eb7d70be. Ignoring. (command_handler_mixin.py:350)
+16:28:23.928 WARNING  Received command response for service we were not expecting: worker_cc1f1f90. Ignoring. (command_handler_mixin.py:350)
+16:28:23.932 WARNING  Received command response for service we were not expecting: worker_370ecf09. Ignoring. (command_handler_mixin.py:350)
+16:28:23.936 WARNING  Received command response for service we were not expecting: worker_4b98dc18. Ignoring. (command_handler_mixin.py:350)
+16:28:23.939 WARNING  Received command response for service we were not expecting: worker_559542df. Ignoring. (command_handler_mixin.py:350)
+16:28:23.944 WARNING  Received command response for service we were not expecting: worker_90dd81f7. Ignoring. (command_handler_mixin.py:350)
+16:28:23.946 WARNING  Received command response for service we were not expecting: worker_2d2f1ebe. Ignoring. (command_handler_mixin.py:350)
+16:28:23.955 WARNING  Received command response for service we were not expecting: worker_ea7a6e8b. Ignoring. (command_handler_mixin.py:350)
+16:28:23.960 WARNING  Received command response for service we were not expecting: worker_c506efa5. Ignoring. (command_handler_mixin.py:350)
+16:28:23.964 WARNING  Received command response for service we were not expecting: worker_0468911c. Ignoring. (command_handler_mixin.py:350)
+16:28:23.964 WARNING  Received command response for service we were not expecting: worker_a39c45fd. Ignoring. (command_handler_mixin.py:350)
+16:28:23.965 WARNING  Received command response for service we were not expecting: worker_2f32ea3f. Ignoring. (command_handler_mixin.py:350)
+16:28:23.970 WARNING  Received command response for service we were not expecting: worker_611679c6. Ignoring. (command_handler_mixin.py:350)
+16:28:23.977 WARNING  Received command response for service we were not expecting: worker_da826f68. Ignoring. (command_handler_mixin.py:350)
+16:28:23.980 WARNING  Received command response for service we were not expecting: worker_76a258df. Ignoring. (command_handler_mixin.py:350)
+16:28:23.983 WARNING  Received command response for service we were not expecting: worker_a5f95172. Ignoring. (command_handler_mixin.py:350)
+16:28:23.992 WARNING  Received command response for service we were not expecting: worker_c9ad4218. Ignoring. (command_handler_mixin.py:350)
+16:28:23.992 INFO     Initialized 2 phase(s): ['Warmup', 'Profiling'] (phase_orchestrator.py:228)
+16:28:23.992 WARNING  Received command response for service we were not expecting: worker_f1b70273. Ignoring. (command_handler_mixin.py:350)
+16:28:23.993 WARNING  Received command response for service we were not expecting: worker_79074f95. Ignoring. (command_handler_mixin.py:350)
+16:28:23.993 WARNING  Received command response for service we were not expecting: worker_ae8cfbd7. Ignoring. (command_handler_mixin.py:350)
+16:28:23.993 WARNING  Received command response for service we were not expecting: worker_a18702e9. Ignoring. (command_handler_mixin.py:350)
+16:28:23.994 WARNING  Received command response for service we were not expecting: worker_2519f9d7. Ignoring. (command_handler_mixin.py:350)
+16:28:23.996 WARNING  Received command response for service we were not expecting: worker_ab1f6e9f. Ignoring. (command_handler_mixin.py:350)
+16:28:23.999 WARNING  Received command response for service we were not expecting: worker_642b5284. Ignoring. (command_handler_mixin.py:350)
+16:28:24.000 WARNING  Received command response for service we were not expecting: worker_2a33764d. Ignoring. (command_handler_mixin.py:350)
+16:28:24.001 WARNING  Received command response for service we were not expecting: worker_e6b9037e. Ignoring. (command_handler_mixin.py:350)
+16:28:24.011 WARNING  Received command response for service we were not expecting: worker_23d48283. Ignoring. (command_handler_mixin.py:350)
+16:28:24.166 INFO     inputs.json file generated in 0.80 seconds (dataset_manager.py:508)
+16:28:24.414 INFO     Dataset client initialized and freed 12800 conversations from memory (dataset_manager.py:327)
+16:28:24.415 INFO     Dataset configured in 14.42 seconds (dataset_manager.py:263)
+16:28:24.419 INFO     All services configured in 16.65 seconds (system_controller.py:316)
+16:28:24.420 INFO     AIPerf System is CONFIGURED (system_controller.py:294)
+16:28:24.435 INFO     Creating interval generator: pattern=concurrency_burst, rate=None, smoothness=None (request_rate.py:114)
+16:28:24.435 NOTICE   Phase warmup (warmup) started | phase_index=0 | target: 60.0s duration (runner.py:559)
+16:28:24.436 INFO     Waiting for event 'warmup phase sending' with timeout of 59.9995474s (runner.py:1178)
+16:28:24.436 INFO     Credit phase start: warmup (records_manager.py:943)
+16:28:24.452 INFO     All services started profiling successfully (system_controller.py:338)
+16:28:24.457 INFO     AIPerf System is PROFILING (system_controller.py:296)
+16:28:24.472 WARNING  Event loop for worker_31fab9d0 is taking too long to run. Overhead: 25.36ms (event_loop_monitor.py:89)
+16:28:24.474 WARNING  Event loop for worker_023d2593 is taking too long to run. Overhead: 28.88ms (event_loop_monitor.py:89)
+16:28:24.529 WARNING  Event loop for worker_2f32ea3f is taking too long to run. Overhead: 64.09ms (event_loop_monitor.py:89)
+16:28:24.531 WARNING  Event loop for worker_e6b9037e is taking too long to run. Overhead: 30.71ms (event_loop_monitor.py:89)
+16:28:24.538 WARNING  Event loop for worker_da826f68 is taking too long to run. Overhead: 61.14ms (event_loop_monitor.py:89)
+16:28:24.544 WARNING  Event loop for worker_ab1f6e9f is taking too long to run. Overhead: 47.63ms (event_loop_monitor.py:89)
+16:28:24.546 WARNING  Event loop for worker_ea7a6e8b is taking too long to run. Overhead: 90.31ms (event_loop_monitor.py:89)
+16:28:24.546 WARNING  Event loop for worker_2a33764d is taking too long to run. Overhead: 45.51ms (event_loop_monitor.py:89)
+16:28:24.547 WARNING  Event loop for worker_1476665b is taking too long to run. Overhead: 102.76ms (event_loop_monitor.py:89)
+16:28:24.548 WARNING  Event loop for worker_76a258df is taking too long to run. Overhead: 67.33ms (event_loop_monitor.py:89)
+16:28:24.548 WARNING  Event loop for worker_c9ad4218 is taking too long to run. Overhead: 55.87ms (event_loop_monitor.py:89)
+16:28:24.548 WARNING  Event loop for worker_a39c45fd is taking too long to run. Overhead: 83.75ms (event_loop_monitor.py:89)
+16:28:24.548 WARNING  Event loop for worker_f1b70273 is taking too long to run. Overhead: 56.18ms (event_loop_monitor.py:89)
+16:28:24.548 WARNING  Event loop for worker_ae8cfbd7 is taking too long to run. Overhead: 55.33ms (event_loop_monitor.py:89)
+16:28:24.549 WARNING  Event loop for worker_611679c6 is taking too long to run. Overhead: 78.00ms (event_loop_monitor.py:89)
+16:28:24.550 WARNING  Event loop for worker_642b5284 is taking too long to run. Overhead: 50.50ms (event_loop_monitor.py:89)
+16:28:35.165 WARNING  OSL mismatch: got 184 tokens (requested 200, diff -8.0%) (osl_mismatch_metrics.py:193)
+Warmup:   0% |[33m          [0m| [00:00<?]Warmup:   0% |[33m          [0m| [00:00<?]                                   Warmup:   3% |[33m▎         [0m| [00:01<00:57]Warmup:   3% |[33m▎         [0m| [00:01<00:57]Warmup:   7% |[33m▋         [0m| [00:03<00:55]Warmup:   7% |[33m▋         [0m| [00:03<00:55]Warmup:  10% |[33m█         [0m| [00:05<00:53]Warmup:  10% |[33m█         [0m| [00:05<00:53]Warmup:  13% |[33m█▎        [0m| [00:07<00:51]Warmup:  13% |[33m█▎        [0m| [00:07<00:51]Warmup:  17% |[33m█▋        [0m| [00:09<00:49]Warmup:  17% |[33m█▋        [0m| [00:09<00:49]Warmup:  20% |[33m██        [0m| [00:11<00:47]Warmup:  20% |[33m██        [0m| [00:11<00:47]Warmup:  23% |[33m██▎       [0m| [00:13<00:45]Warmup:  23% |[33m██▎       [0m| [00:13<00:45]Warmup:  27% |[33m██▋       [0m| [00:15<00:43]Warmup:  27% |[33m██▋       [0m| [00:15<00:43]Warmup:  30% |[33m███       [0m| [00:17<00:416:28:47.049 WARNING  OSL mismatch: got 184 tokens (requested 200, diff -8.0%) (osl_mismatch_metrics.py:193)
+16:28:56.436 INFO     Phase warmup progress | returned=1,707 | sent=2,011 | in_flight=304 | errors=0 | elapsed=32.0s (runner.py:1212)
+1]Warmup:  30% |[33m███       [0m| [00:17<00:41]Warmup:  33% |[33m███▎      [0m| [00:19<00:39]Warmup:  33% |[33m███▎      [0m| [00:19<00:39]Warmup:  37% |[33m███▋      [0m| [00:21<00:37]Warmup:  37% |[33m███▋      [0m| [00:21<00:37]Warmup:  40% |[33m████      [0m| [00:23<00:35]Warmup:  40% |[33m████      [0m| [00:23<00:35]Warmup:  43% |[33m████▎     [0m| [00:25<00:33]Warmup:  43% |[33m████▎     [0m| [00:25<00:33]Warmup:  47% |[33m████▋     [0m| [00:27<00:31]Warmup:  47% |[33m████▋     [0m| [00:27<00:31]Warmup:  50% |[33m█████     [0m| [00:29<00:29]Warmup:  50% |[33m█████     [0m| [00:29<00:29]Warmup:  53% |[33m█████▎    [0m| [00:31<00:27]Warmup:  53% |[33m█████▎    [0m| [00:31<00:27]Warmup:  57% |[33m█████▋    [0m| [00:33<00:25]Warmup:  57% |[33m█████▋    [0m| [00:33<00:25]Warmup:  60% |[33m██████    [0m| [00:35<00:23]Warmup:  60% |[33m██████    [0m| [00:35<00:23]Warmup:  63% |[33m██████▎   [0m| [00:37<00:21]Warmup:  63% |[33m██████▎   [0m| [00:37<00:21]Warmup:  67% |[33m██████▋   [0m| [00:39<00:19]Warmup:  67% |[33m██████▋   [0m| [00:39<00:19]Warmup:  70% |[33m███████   [0m| [00:41<00:17]Warmup:  70% |[33m███████   [0m| [00:41<00:17]Warmup:  73% |[33m███████▎  [0m| [00:43<00:15]Warmup:  73% |[33m███████▎  [0m| [00:43<00:15]Warmup:  77% |[33m███████▋  [0m| [00:45<00:13]Warmup:  77% |[33m███████▋  [0m| [00:45<00:13]Warmup:  80% |[33m████████  [0m| [00:47<00:11]Warmup:  80% |[33m████████  [0m| [00:47<00:11]Warmup:  83% |[33m████████▎ [0m| [00:49<00:09]Warmup:  83% |[33m████████▎ [0m| [00:49<00:09]Warmup:  87% |[33m██�16:29:24.436 INFO     Timeout of 59.9995474s elapsed for event 'warmup phase sending' (runner.py:1166)
+16:29:24.437 NOTICE   Phase warmup (warmup) sending complete | sent=3,709, completed=3,405, in_flight=304 | sessions: sent=3,709, completed=3,405 | timeout_triggered=True (runner.py:997)
+16:29:24.437 INFO     Waiting for event 'warmup phase credits returned' with timeout of infs (runner.py:1178)
+16:29:26.438 INFO     Phase warmup progress | returned=3,533/3,709 | sent=3,709 | in_flight=176 | errors=0 | elapsed=62.0s (runner.py:1212)
+��█████▋ [0m| [00:51<00:07]Warmup:  87% |[33m████████▋ [0m| [00:51<00:07]Warmup:  90% |[33m█████████ [0m| [00:53<00:05]Warmup:  90% |[33m█████████ [0m| [00:53<00:05]Warmup:  93% |[33m█████████▎[0m| [00:55<00:03]Warmup:  93% |[33m█████████▎[0m| [00:55<00:03]Warmup:  97% |[33m█████████▋[0m| [00:57<00:01]Warmup:  97% |[33m█████████▋[0m| [00:57<00:01]Warmup Grace Period: 0/3,709 |[36m          [0m|   0% [00:00<?]Warmup Grace Period: 0/3,709 |[36m          [0m|   0% [00:00<?]                                                        Warmup Grace Period: 3,405/3,709 |[36m█████████▏[0m|  92% [00:00<00:00]Warmup Grace Period: 3,533/3,709 |[36m█████████▌[0m|  95% [00:01<00:00]Warmup Grace Period: 3,533/3,709 |[36m█████████▌[0m|  95% [00:01<00:00]Warmup Grace Period: 3,689/3,709 |16:29:28.708 NOTICE   Phase warmup (warmup) complete | completed=3,709, cancelled=0, errors=0 | sessions: completed=3,709, cancelled=0 | elapsed=64.27s (runner.py:1120)
+16:29:28.721 INFO     Creating interval generator: pattern=concurrency_burst, rate=None, smoothness=None (request_rate.py:114)
+16:29:28.721 NOTICE   Phase profiling (profiling) started | phase_index=1 | profiling_index=0 | target: 120.0s duration (runner.py:559)
+16:29:28.722 INFO     Waiting for event 'profiling phase sending' with timeout of 119.9995834s (runner.py:1178)
+16:29:28.722 INFO     Credit phase start: profiling (records_manager.py:943)
+[36m█████████▉[0m|  99% [00:03<00:00]Processing Records: 0/3,709 |[34m          [0m|   0% [00:00<?]Profiling:   0% |[32m          [0m| [00:00<?]Profiling:   2% |[32m▏         [0m| [00:01<01:57]Profiling:   2% |[32m▏         [0m| [00:01<01:57]Profiling:   3% |[32m▎         [0m| [00:03<01:55]Profiling:   3% |[32m▎         [0m| [00:03<01:55]Profiling:   5% |[32m▌         [0m| [00:05<01:53]Profiling:   5% |[32m▌         [0m| [00:05<01:53]Profiling:   7% |[32m▋         [0m| [00:07<01:51]Profiling:   7% |[32m▋         [0m| [00:07<01:51]Profiling:   8% |[32m▊         [0m| [00:09<01:49]Profiling:   8% |[32m▊         [0m| [00:09<01:49]Profiling:  10% |[32m█         [0m| [00:11<01:47]Profiling:  10% |[32m█         [0m| [00:11<01:47]Profiling:  12% |[32m█▏        [0m| [00:13<01:45]Profiling:  12% |[32m█▏        [0m| [00:13<01:45]Profiling:  13% |[32m█▎        [0m| [00:15<01:43]Profiling:  13% |[32m█▎        [0m| [00:15<01:43]Profiling:  15% |[32m█▌        [0m| [00:17<01:41]Profiling:  15% |[32m█▌        [0m| [00:17<01:41]Profiling:  17% |[32m█▋        [0m| [00:19<01:39]Profiling:  17% |[32m█▋        [0m| [00:19<01:39]Profiling:  18% |[32m█▊        [0m| [00:21<01:37]Profiling:  18% |[32m█▊        [0m| [00:21<01:37]Profiling:  20% |[32m██        [0m| [00:23<01:35]Profiling:  20% |[32m██        [0m| [00:23<01:35]Profiling:  22% |[32m██▏       [0m| [00:26<01:33]Profiling:  22% |[32m██▏       [0m| [00:26<01:33]Profiling:  23% |[32m██▎       [0m| [00:27<01:31]Profiling:  23% |[32m██▎       [0m| [00:27<01:31]Profiling:  25% |[32m██▌       [0m| [00:29<01:29]Profiling:  25% |[32m██▌       [0m| [00:29<01:29]Profiling:  27% |[32m██▋       [0m| [00:31<01:27]Profiling:  27% |[32m██▋       [0m| [00:31<01:27]Profiling:  28% |[32m██▊       [0m| [00:33<01:25]Profiling:  28% |[32m██▊  16:30:18.012 WARNING  OSL mismatch: got 182 tokens (requested 200, diff -9.0%) (osl_mismatch_metrics.py:193)
+     [0m| [00:33<01:25]Profiling:  30% |[32m███       [0m| [00:35<01:23]Profiling:  30% |[32m███       [0m| [00:35<01:23]Profiling:  32% |[32m███▏      [0m| [00:37<01:21]Profiling:  32% |[32m███▏      [0m| [00:37<01:21]Profiling:  33% |[32m███▎      [0m| [00:39<01:19]Profiling:  33% |[32m███▎      [0m| [00:39<01:19]Profiling:  35% |[32m███▌      [0m| [00:41<01:17]Profiling:  35% |[32m███▌      [0m| [00:41<01:17]Profiling:  37% |[32m███▋      [0m| [00:43<01:15]Profiling:  37% |[32m███▋      [0m| [00:43<01:15]Profiling:  38% |[32m███▊      [0m| [00:45<01:13]Profiling:  38% |[32m███▊      [0m| [00:45<01:13]Profiling:  40% |[32m████      [0m| [00:47<01:11]Profiling:  40% |[32m████      [0m| [00:47<01:11]Profiling:  42% |[32m████▏     [0m| [00:49<01:09]Profiling:  42% |[32m████▏     [0m| [00:49<01:09]Profiling:  43% |[32m████▎     [0m| [00:51<01:07]Profiling:  43% |[32m████▎     [0m| [00:51<01:07]Profiling:  45% |[32m████▌     [0m| [00:53<01:05]Profiling:  45% |[32m████▌     [0m| [00:53<01:05]Profiling:  47% |[32m████▋     [0m| [00:55<01:03]Profiling:  47% |[32m████▋     [0m| [00:55<01:03]Profiling:  48% |[32m████▊     [0m| [00:57<01:01]Profiling:  48% |[32m████▊     [0m| [00:57<01:01]Profiling:  50% |[32m█████     [0m| [00:59<00:59]Profiling:  50% |[32m█████     [0m| [00:59<00:59]Profiling:  52% |[32m█████▏    [0m| [01:01<00:57]Profiling:  52% |[32m█████▏    [0m| [01:01<00:57]Profiling:  53% |[32m█████▎    [0m| [01:03<00:55]Profiling:  53% |[32m█████▎    [0m| [01:03<00:55]Profiling:  55% |[32m█████▌    [0m| [01:05<00:53]Profiling:  55% |[32m█████▌    [0m| [01:05<00:53]Profiling:  57% |[32m█████▋    [0m| [01:07<00:51]Profiling:  57% |[32m█████▋    [0m| [01:07<00:51]Profiling:  58% |[32m█████▊    [0m| [01:09<00:49]Profiling:  58% |[32m█████▊    [0m| [01:09<00:49]Profiling:  60% |[32m██████    [0m| [01:11<00:47]Profiling:  60% |[32m██████    [0m| [01:11<00:47]Profiling:  62% |[32m██████▏   [0m| [01:14<00:45]Profiling:  62% |[32m██████▏   [0m| [01:14<00:45]Profiling:  63% |[32m██████▎   [0m| [01:15<00:43]Profiling:  63% |[32m██████▎   [0m| [01:15<00:43]Profiling:  65% |[32m██████▌   [0m| [01:17<00:41]Profiling:  65% |[32m██████▌   [0m| [01:17<00:41]Profiling:  67% |[32m██████▋   [0m| [01:19<00:39]Profiling:  67% |[32m██████▋   [0m| [01:19<00:39]Profiling:  68% |[32m██████▊   [0m| [01:21<00:37]Profiling:  68% |[32m██████▊   [0m| [01:21<00:37]Profiling:  70% |[32m███████   [0m| [01:23<00:35]Profiling:  70% |[32m███████   [0m| [01:23<00:35]Profiling:  72% |[32m███████▏  [0m| [01:25<00:33]Profiling:  72% |[32m███████▏  [0m| [01:25<00:33]Profiling:  73% |[32m███████▎  [0m| [01:27<00:31]Profiling:  73% |[32m███████▎  [0m| [01:27<00:31]Profiling:  75% |[32m███████▌  [0m| [01:29<00:29]Profiling:  75% |[32m███████▌  [0m| [01:29<00:29]Profiling:  77% |[32m███████▋  [0m| [01:31<00:27]Profiling:  77% |[32m███████▋  [0m| [01:31<00:27]Profiling:  78% |[32m███████▊  [0m| [01:33<00:25]Profiling:  78% |[32m███████▊  [0m| [01:33<00:25]Profiling:  80% |[32m████████  [0m| [01:35<00:23]Profiling:  80% |[32m████████  [0m| [01:35<00:23]Profiling:  82% |[32m████████▏ [0m| [01:37<00:21]Profiling:  82% |[32m████████▏ [0m| [01:37<00:21]Profiling:  83% |[32m████████▎ [0m| [01:39<00:19]Profiling:  83% |[32m████████▎ [0m| [01:39<00:19]Profiling:  85% |[32m████████▌ [0m| [01:41<00:17]Profiling:  85% |[32m████████▌ [0m| [01:41<00:17]Profiling:  87% |[32m████████▋ [0m| [01:43<00:15]Profiling:  87% |[32m████████▋ [0m| [01:43<00:15]Profiling:  88% |[32m████████▊ [0m| [01:45<00:13]Profiling:  88% |[32m████████▊ [0m| [01:45<00:13]Profiling:  90% |[32m█████████ [0m| [01:47<00:11]Profiling:  90% |[32m█████████ [0m| [01:47<00:11]Profiling:  92% |[32m█████████▏[0m| [01:49<00:09]Profiling:  92% |[32m█████████▏[0m| [01:49<00:09]Profiling:  93% |[32m█████████▎[0m| [01:51<00:07]Profiling:  93% |[32m█████████▎[0m| [01:51<00:07]Profiling: 16:31:28.722 INFO     Timeout of 119.9995834s elapsed for event 'profiling phase sending' (runner.py:1166)
+16:31:28.723 NOTICE   Phase profiling (profiling) sending complete | sent=7,449, completed=7,145, in_flight=304 | sessions: sent=7,449, completed=7,145 | timeout_triggered=True (runner.py:997)
+16:31:28.723 INFO     Waiting for event 'profiling phase credits returned' with timeout of 29.997879557000005s (runner.py:1178)
+16:31:28.724 INFO     Sent 7,449 requests. Waiting for all to complete... (records_manager.py:959)
+16:31:33.039 NOTICE   Phase profiling (profiling) complete | completed=7,449, cancelled=0, errors=0 | sessions: completed=7,449, cancelled=0 | elapsed=124.32s (runner.py:1120)
+16:31:33.039 NOTICE   All credits completed (phase_orchestrator.py:245)
+16:31:33.039 INFO     Received CREDIT_PHASE_COMPLETE message, Phase complete: PhaseRecordsStats(phase=CreditPhase.PROFILING, phase_index=1, profiling_index=0, phase_name='profiling', phase_kind='profiling', start_ns=1792830568721824496, sent_end_ns=1792830688723462601, requests_end_ns=1792830693038884303, baseline_start_ns=1792830568721812045, baseline_end_ns=1792830693038898266, total_expected_requests=None, expected_duration_sec=None, expected_num_sessions=None, expected_grace_period_sec=None, final_requests_sent=None, final_requests_completed=7449, final_requests_cancelled=0, final_request_errors=0, final_sent_sessions=None, final_completed_sessions=None, final_cancelled_sessions=None, timeout_triggered=True, grace_period_timeout_triggered=False, was_cancelled=False, records_end_ns=None, success_records=7448, error_records=0) (records_manager.py:985)
+16:31:33.040 NOTICE   All requests have completed, please wait for the results to be processed (currently 7,448 of 7,449 records processed)... (records_manager.py:996)
+16:31:33.040 INFO     All credits complete, please wait for the results to be processed... (records_manager.py:1022)
+16:31:33.041 INFO     Received credits complete from 'timing_manager' (system_controller.py:446)
+16:31:33.049 INFO     Processed 7449 valid requests and 0 errors (7449 total). (records_manager.py:858)
+16:31:33.049 INFO     Received all records, processing now... (records_manager.py:864)
+16:31:33.056 INFO     Waiting 2.0s for server metrics flush period... (records_manager.py:918)
+ 95% |[32m█████████▌[0m| [01:53<00:05]Profiling:  95% |[32m█████████▌[0m| [01:53<00:05]Profiling:  97% |[32m█████████▋[0m| [01:55<00:03]Profiling:  97% |[32m█████████▋[0m| [01:55<00:03]Profiling:  98% |[32m█████████▊[0m| [01:57<00:01]Profiling:  98% |[32m█████████▊[0m| [01:57<00:01]Profiling Grace Period: 0/7,449 |[35m          [0m|   0% [00:00<?]Profiling Grace Period: 7,145/7,449 |[35m█████████▌[0m|  96% [00:00<00:00]Profiling Grace Period: 7,269/7,449 |[35m█████████▊[0m|  98% [00:02<00:00]Profiling Grace Period: 7,269/7,449 |[35m█████████▊[0m|  98% [00:02<00:00]Profiling Grace Period: 7,424/7,449 |[35m█████████▉[0m| 100% [00:04<00:00]Processing Records: 0/7,449 |[34m          [0m|   0% [00:00<?]Processing Records: 7,449/7,449 |[34m██████████[0m| 100% [016:31:35.039 INFO     Processing records results... (records_manager.py:1908)
+16:31:39.168 INFO     _finalize_and_process_results completed (records_manager.py:925)
+16:31:39.170 INFO     All results received, initiating shutdown (system_controller.py:819)
+16:31:39.677 WARNING  Service dataset_manager process (pid: 1842987) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.678 WARNING  Service timing_manager process (pid: 1842988) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.680 WARNING  Service records_manager process (pid: 1842990) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.683 WARNING  Service worker process (pid: 1843001) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.685 WARNING  Service worker process (pid: 1843011) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.687 WARNING  Service worker process (pid: 1843020) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.703 WARNING  Service worker process (pid: 1843032) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.705 WARNING  Service worker process (pid: 1843059) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.707 WARNING  Service worker process (pid: 1843069) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.708 WARNING  Service worker process (pid: 1843070) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.711 WARNING  Service worker process (pid: 1843079) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.713 WARNING  Service worker process (pid: 1843080) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.715 WARNING  Service worker process (pid: 1843100) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.716 WARNING  Service worker process (pid: 1843166) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.718 WARNING  Service worker process (pid: 1843173) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.719 WARNING  Service worker process (pid: 1843183) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.721 WARNING  Service worker process (pid: 1843218) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.722 WARNING  Service worker process (pid: 1843244) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.724 WARNING  Service worker process (pid: 1843252) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.725 WARNING  Service worker process (pid: 1843284) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.726 WARNING  Service worker process (pid: 1843293) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.727 WARNING  Service worker process (pid: 1843304) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.729 WARNING  Service worker process (pid: 1843306) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.730 WARNING  Service worker process (pid: 1843334) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.730 WARNING  Service worker process (pid: 1843364) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.731 WARNING  Service worker process (pid: 1843374) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.732 WARNING  Service worker process (pid: 1843386) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.733 WARNING  Service worker process (pid: 1843415) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.734 WARNING  Service worker process (pid: 1843430) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.735 WARNING  Service worker process (pid: 1843470) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.735 WARNING  Service worker process (pid: 1843486) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.736 WARNING  Service worker process (pid: 1843500) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.736 WARNING  Service worker process (pid: 1843528) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.737 WARNING  Service worker process (pid: 1843613) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.737 WARNING  Service worker process (pid: 1843622) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.738 WARNING  Service worker process (pid: 1843712) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.739 WARNING  Service record_processor process (pid: 1843839) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.739 WARNING  Service record_processor process (pid: 1843840) still alive after bus shutdown grace; killing (SIGKILL / TerminateProcess — children ignore SIGTERM) (multiprocess_service_manager.py:277)
+16:31:39.906 INFO     Exporting all records (exporter_manager.py:69)
+16:31:39.983 INFO     Exporting console data (exporter_manager.py:326)
+
+
+                                                   NVIDIA AIPerf | LLM Metrics: Effective                                                   
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃                                Metric ┃          avg ┃      min ┃          max ┃          p99 ┃          p90 ┃          p50 ┃        std ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│      Effective Concurrency (requests) │       299.13 │     0.00 │       304.00 │       304.00 │       304.00 │       304.00 │      29.92 │
+│           Effective Decode Throughput │    11,923.69 │     0.00 │    66,521.88 │    14,388.40 │    12,741.02 │    12,252.26 │   2,052.13 │
+│                          (tokens/sec) │              │          │              │              │              │              │            │
+│          Effective Prefill Throughput │   238,838.87 │     0.00 │   468,318.97 │   345,056.40 │   255,848.88 │   244,302.83 │  45,760.56 │
+│                          (tokens/sec) │              │          │              │              │              │              │            │
+│          Effective Decode Concurrency │       188.19 │     0.00 │       200.00 │       198.00 │       197.00 │       195.00 │      28.31 │
+│                            (requests) │              │          │              │              │              │              │            │
+│         Effective Prefill Concurrency │       110.94 │     0.00 │       304.00 │       268.00 │       115.00 │       109.00 │      30.17 │
+│                            (requests) │              │          │              │              │              │              │            │
+│            Effective Total Throughput │   250,762.56 │     0.00 │   468,318.97 │   347,900.64 │   267,978.39 │   256,589.50 │  45,702.84 │
+│                          (tokens/sec) │              │          │              │              │              │              │            │
+│  Effective Decode Throughput Per User │        63.98 │     0.00 │       339.40 │       107.92 │        66.91 │        63.29 │      10.51 │
+│                     (tokens/sec/user) │              │          │              │              │              │              │            │
+│ Effective Prefill Throughput Per User │     2,145.09 │     0.00 │     7,795.98 │     2,389.90 │     2,307.01 │     2,234.45 │     383.05 │
+│                     (tokens/sec/user) │              │          │              │              │              │              │            │
+│             Tokens In Flight (tokens) │ 1,211,074.99 │     0.00 │ 1,233,892.18 │ 1,232,964.80 │ 1,231,918.11 │ 1,230,936.90 │ 120,140.15 │
+│     Effective Latency (CO-aware) (ms) │     4,993.03 │ 2,285.34 │    10,236.06 │     7,764.57 │     5,358.13 │     4,926.78 │     558.10 │
+└───────────────────────────────────────┴──────────────┴──────────┴──────────────┴──────────────┴──────────────┴──────────────┴────────────┘
+                                               NVIDIA AIPerf | LLM Metrics: Active                                                
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━┓
+┃                                 Metric ┃        avg ┃      min ┃        max ┃        p99 ┃        p90 ┃        p50 ┃       std ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━┩
+│  Active Decode Throughput (tokens/sec) │  11,973.18 │     0.00 │  66,521.88 │  14,403.85 │  12,741.21 │  12,254.34 │  1,906.88 │
+│ Active Prefill Throughput (tokens/sec) │ 243,779.59 │ 2,205.31 │ 468,318.97 │ 377,358.38 │ 256,016.41 │ 244,500.25 │ 30,543.41 │
+│      Active Decode Throughput Per User │      64.25 │     0.00 │     339.40 │     107.92 │      66.92 │      63.30 │      9.69 │
+│                      (tokens/sec/user) │            │          │            │            │            │            │           │
+│     Active Prefill Throughput Per User │   2,189.46 │   920.56 │   7,795.98 │   2,394.84 │   2,307.66 │   2,236.30 │    229.36 │
+│                      (tokens/sec/user) │            │          │            │            │            │            │           │
+│   Active Total Throughput (tokens/sec) │ 250,767.67 │    73.62 │ 468,318.97 │ 347,900.64 │ 267,978.39 │ 256,590.62 │ 45,689.29 │
+└────────────────────────────────────────┴────────────┴──────────┴────────────┴────────────┴────────────┴────────────┴───────────┘
+                                                  NVIDIA AIPerf | LLM Metrics                                                  
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━┓
+┃                                        Metric ┃        avg ┃      min ┃       max ┃      p99 ┃      p90 ┃      p50 ┃    std ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━┩
+│                      Time to First Token (ms) │   1,851.48 │   511.29 │  7,080.43 │ 4,744.41 │ 2,091.57 │ 1,763.87 │ 507.03 │
+│                     Time to Second Token (ms) │      31.68 │     0.00 │     97.40 │    69.24 │    35.52 │    30.49 │   8.14 │
+│               Time to First Output Token (ms) │   1,851.48 │   511.29 │  7,080.43 │ 4,744.41 │ 2,091.57 │ 1,763.87 │ 507.03 │
+│                          Request Latency (ms) │   4,992.14 │ 2,284.43 │ 10,235.28 │ 7,763.71 │ 5,357.24 │ 4,925.91 │ 558.11 │
+│                          Decode Duration (ms) │   3,140.66 │ 1,594.27 │  5,068.36 │ 3,721.69 │ 3,442.24 │ 3,141.76 │ 247.33 │
+│                      Inter Token Latency (ms) │      15.78 │     8.01 │     25.47 │    18.70 │    17.30 │    15.79 │   1.24 │
+│              Output Token Throughput Per User │      63.76 │    39.26 │    124.82 │    78.11 │    69.85 │    63.34 │   5.18 │
+│                             (tokens/sec/user) │            │          │           │          │          │          │        │
+│ E2E Output Token Throughput (tokens/sec/user) │      40.44 │    19.54 │     87.55 │    47.49 │    43.78 │    40.60 │   3.61 │
+│               Output Sequence Length (tokens) │     200.00 │   182.00 │    201.00 │   200.00 │   200.00 │   200.00 │   0.21 │
+│                Input Sequence Length (tokens) │   3,986.00 │ 3,986.00 │  3,987.00 │ 3,986.00 │ 3,986.00 │ 3,986.00 │   0.07 │
+│          Output Token Throughput (tokens/sec) │  11,983.61 │      N/A │       N/A │      N/A │      N/A │      N/A │    N/A │
+│           Input Token Throughput (tokens/sec) │ 238,838.87 │      N/A │       N/A │      N/A │      N/A │      N/A │    N/A │
+│             Request Throughput (requests/sec) │      59.92 │      N/A │       N/A │      N/A │      N/A │      N/A │    N/A │
+│                        Goodput (requests/sec) │      58.39 │      N/A │       N/A │      N/A │      N/A │      N/A │    N/A │
+│                      Request Count (requests) │   7,449.00 │      N/A │       N/A │      N/A │      N/A │      N/A │    N/A │
+└───────────────────────────────────────────────┴────────────┴──────────┴───────────┴──────────┴──────────┴──────────┴────────┘
+
+
+╭──────────────────────────────────────────── GPU Telemetry Platform ─────────────────────────────────────────────╮
+│  Platform: unknown                                                                                              │
+│  Metric semantics are platform-specific; cross-platform comparisons require workload and collector validation.  │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+
+No GPU telemetry data collected during the benchmarking run.
+
+╭────────────────────────────── Output Sequence Length Mismatch Warning ───────────────────────────────╮
+│  1 of 7,449 requests (0.0%) have output length differing from requested by more than the threshold.  │
+│  Threshold (tokens): min(requested x 5%, 50)                                                         │
+│  Average mismatch: -0.0%                                                                             │
+│                                                                                                      │
+│  Why: Server hit EOS token before reaching requested output length.                                  │
+│                                                                                                      │
+│  Fix Options:                                                                                        │
+│    - --extra-inputs ignore_eos:true - Generate until max_tokens (vLLM, TensorRT-LLM)                 │
+│    - --extra-inputs min_tokens:<N> - Set minimum output length (vLLM, TensorRT-LLM, SGLang)          │
+│    - --use-server-token-count - Use server-reported token counts if tokenizer mismatch suspected     │
+│                                                                                                      │
+│  Diagnostics:                                                                                        │
+│    - Review profile_export.jsonl -> osl_mismatch_diff_pct for per-request values                     │
+│    - Adjust: AIPERF_METRICS_OSL_MISMATCH_PCT_THRESHOLD=5                                             │
+│    - Adjust: AIPERF_METRICS_OSL_MISMATCH_MAX_TOKEN_THRESHOLD=50                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+CLI Command: aiperf profile --url 'http://<node>:30560' --endpoint-type 'chat' --endpoint 
+'/v1/chat/completions' --model 'qwen3-235b' --tokenizer 'Qwen/Qwen3-235B-A22B-Instruct-2507' 
+--streaming -H 'Accept: text/event-stream' --concurrency 304 --workers-max 304 --api-key 
+'<redacted>' --warmup-duration 60 --benchmark-duration 120 --benchmark-grace-period 30 
+--synthetic-input-tokens-mean 4000 --synthetic-input-tokens-stddev 0 --output-tokens-mean 200 
+--output-tokens-stddev 0 --extra-inputs 'min_tokens:200' --extra-inputs 'max_tokens:200' 
+--extra-inputs 'ignore_eos:true' --extra-inputs 'temperature:0.0' --extra-inputs 
+'repetition_penalty:1.0' --num-dataset-entries 12800 --random-seed 2026 --cache-bust 
+'first_turn_prefix' --goodput 'time_to_first_token:3000 inter_token_latency:20' --ui 'simple'
+Benchmark Duration: 124.31 sec
+CSV Export: 
+<path>
+ency304/profile_export_aiperf.csv
+JSON Export: 
+<path>
+ency304/profile_export_aiperf.json
+Log File: 
+<path>
+ency304/logs/aiperf.log
+
+0:01<00:00]Processing Records: 7,449/7,449 |[34m██████████[0m| 100% [00:01<00:00]

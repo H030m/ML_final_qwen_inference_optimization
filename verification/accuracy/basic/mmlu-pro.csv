@@ -1,0 +1,5 @@
+task,correct,total,unparsed,accuracy
+OVERALL,2723,3060,196,0.8899
+computer science,356,410,16,0.8683
+math,1228,1351,86,0.9090
+physics,1139,1299,94,0.8768

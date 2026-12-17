@@ -1,0 +1,4 @@
+drafter,gamma,draft_ms,verify_ms,verify_attention_ms,verify_moe_ms,verify_allreduce_ms,verify_other_ms
+EAGLE3,2,0.556,29.057,5.316,14.702,2.986,6.053
+DFlash2,4,1.265,34.550,5.655,16.235,5.004,7.656
+DFlash2,8,1.86,,6.232,18.873,9.796,11.338
