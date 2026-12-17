@@ -17,7 +17,7 @@
 
 最終版約為 baseline 的 6.37 倍、Basic 的 1.60 倍。準確度相對未修改的 SGLang：MATH-500 100.42%、MMLU-Pro 100.11%。
 
-本組由競賽第一名和第三名兩支隊伍的成員組成，競賽中獲得 1st Place、3rd Place、Best HPC Performance Award 與 Best AI Performance Award。
+本組成員來自清大的 Fable 6.7 和 TODO 兩支隊伍。Fable 6.7 獲得 1st Place 與 Best HPC Performance Award，TODO 獲得 3rd Place 與 Best AI Performance Award。
 
 四項優化：PD disaggregation（最終 13P:3D）、pipelined prefill（最多 +15.1%）、kernel 微調（每項 +1.0 到 1.3%）、
 speculative decoding（自訓 DFlash2 drafter 取代 EAGLE3，每個 token 19.9 ms 降到 13.6 ms）。
