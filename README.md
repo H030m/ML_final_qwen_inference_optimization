@@ -24,11 +24,13 @@ speculative decoding（自訓 DFlash2 drafter 取代 EAGLE3，每個 token 19.9 
 
 ## 目錄
 
+- `report/`：書面報告的 PDF 與 LaTeX 原始檔。
 - `run-example/`：能完整跑起來的 PD 部署腳本（2 個 prefill worker、2 個 decode worker、router 加 aiperf），附一次完整執行的 log。
+- `runs/`：最終版與 Basic 兩次正式量測的 aiperf 輸出、輸出比對結果，以及 Basic 的 server log 和 GPU 取樣。
 - `benchmark/`：官方 benchmark 的 aiperf 指令，以及 PD 啟動流程的骨架腳本（含佔位符）。
-- `verification/`：accuracy gate、bit-exact 比對流程、paired bootstrap 腳本、SLO 判定方式。
+- `verification/`：accuracy gate 與各科結果、28 個 prompt 的輸出比對腳本、bit-exact 比對流程、paired bootstrap 腳本、SLO 判定方式。
 - `kernels/`：kernel 微調的簡單例子（說明加短片段）。
-- `drafter/`：DFlash2 訓練流程示意。
+- `drafter/`：DFlash2 訓練流程示意，以及只改 gamma 的離線實驗（腳本、數據、圖）。
 - `data/key_results.csv`：報告裡用到的幾個主要數字（和書面報告一致）。
 - `figures/`：簡報的圖，對應 PD disaggregation（p.8 到 p.10）與 speculative decoding（p.14、p.15）。
 
