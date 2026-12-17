@@ -1,0 +1,150 @@
+% ML final project 書面報告（第 1 組）。用 XeLaTeX 編譯，見同目錄的 README.md。
+\documentclass[11pt,a4paper]{article}
+\usepackage[top=2.5cm,bottom=2.5cm,left=2.5cm,right=2.5cm]{geometry}
+\usepackage{xeCJK}
+% 中文字型：Overleaf 與一般 TeX Live 都有 Noto Serif CJK TC；找不到時換成系統裡有的中文字型，例如 {Noto Sans CJK TC}、{Source Han Serif TC}、{PingFang TC}、{Microsoft JhengHei}
+\setCJKmainfont{Noto Serif CJK TC}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\linespread{1.25}
+\emergencystretch=3em
+\setlength{\parindent}{2em}
+\renewcommand{\figurename}{圖}
+\renewcommand{\tablename}{表}
+\renewcommand{\refname}{參考文獻}
+\renewcommand{\abstractname}{摘要}
+\title{在 16 張 H200 上優化 Qwen3-235B 推論：HPC-AI 2026 競賽整理}
+\author{機器學習概論 第 1 組}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+本報告整理我們在 HPC-AI 2026 競賽中針對 Qwen3-235B 所做的推論優化，目標是在 2 x 8 張 H200 上透過 SGLang 引擎最大化 good-token throughput。我們先用 PD disaggregation 把 prefill 和 decode 拆開到不同 GPU 上執行，最終採用 13P:3D 的配置，接著加入 pipelined prefill (最多 +15.1\%) 和多項 kernel 微調 (每項 +1.0 到 1.3\%)。在 speculative decoding 中，我們以自訓的 DFlash2 drafter 取代 EAGLE3，讓每個 token 的時間從 19.9 ms 降到 13.6 ms。最終我們的 good-token throughput 從主辦方共同 baseline 的 1,832 提升到 11,678 good tok/s (約 6.37 倍)。同時，相對未修改的 SGLang，我們的系統維持了 MATH-500 100.42\% 和 MMLU-Pro 100.11\% 的準確度。本組成員來自清大的 Fable 6.7 和 TODO 兩支隊伍，兩隊分別拿到第一名和第三名，另外也獲得 Best HPC Performance Award 與 Best AI Performance Award。
+\end{abstract}
+
+\section{簡介}
+HPC-AI 2026\footnote{\url{https://github.com/hpcac/2026-APAC-HPC-AI}} 是每年舉辦的國際學生 HPC 競賽，目標是讓真實 workload 在真實超級電腦上跑得越快越好。我們這次報告著重於 Qwen3-235B~\cite{qwen3} 的 serving 優化，在 2 x 8 張 H200 上運行推論服務，追求最高的 good-token throughput。計分時用官方 benchmark 測量每秒產出的有效 token 數，並要求單筆請求同時滿足 TTFT $\le$ 3000 ms 和平均 ITL $\le$ 20 ms 兩項 SLO。慢於上述標準的請求不會計入 good-token throughput，而且整體至少 90\% 的請求必須達到 SLO，否則該次測試不予計分。在正確性方面，系統必須維持原有的模型品質和準確度，並規定使用 FP8 權重的 checkpoint 且不得重新量化。評測採用 closed-loop 方式，由測試端維持固定數量的請求在途，輸入和輸出長度固定為 4000 tokens 和 200 tokens。賽制也規定必須使用 PD disaggregation，並用滿全部 16 張 GPU。
+
+我們這組的成員來自清大的 Fable 6.7 和 TODO 兩支隊伍。Fable 6.7 獲得 1st Place 與 Best HPC Performance Award，TODO 獲得 3rd Place 與 Best AI Performance Award。我們把 Qwen3-235B 的 good-token throughput 從 1,832 提升到 11,678 good tok/s (約 6.37 倍)。這份報告整理我們在 Qwen3-235B 題目上做的推論優化。報告內容包含我們採用的方法、實驗結果，以及和其他隊伍交流後的討論與心得。
+
+\section{背景}
+
+\subsection{Prefill 與 decode}
+LLM 推論分為 prefill 和 decode 兩個階段，其中 prefill 會一次處理整個 prompt 的 S 個 token，讓所有 token 平行經過各層進行 GEMM 運算，並產生對應的 KV cache 和第一個 token，對應的延遲指標是 TTFT。由於一次處理大量 token，prefill 是 compute-bound。相對地，decode 每一步只處理 1 個 token，利用上一個 token 和累積到目前為止的 KV cache 進行 GEMV 運算來產生下一個 token，對應的延遲指標是 ITL。因為 decode 每一步都必須讀取整份模型權重和 KV cache，卻只為單一 token 做很少的算術運算，所以會被記憶體頻寬卡住，是 memory-bound。兩個階段的瓶頸不同，把它們分開就能各自調整。
+
+\subsection{PD disaggregation}
+PD disaggregation 是將 prefill 和 decode 拆到兩組獨立的 GPU pool 執行，請求會先進入 prefill pool，再把產生的 KV cache 經由 NVLink 或 RDMA 傳到 decode pool 輸出 token。相較於讓 prefill 和 decode 共用同一批 GPU 並在同一個 batch 裡混跑的 aggregation，PD disaggregation 不會因為一個較長的 prefill 讓同批 decode 等待而造成 ITL 尖峰。因此 decode 端的 ITL 較平穩，兩個 pool 也能各自調整設定。不過 aggregation 因為 KV cache 留在本地不需傳輸而較簡單，PD disaggregation 則必須把 KV cache 從 prefill 傳到 decode，也需要加入 router 並選擇 P:D 比例。因此 aggregation 較適合小規模部署，而如 DistServe~\cite{distserve}、Splitwise~\cite{splitwise} 與 Mooncake~\cite{mooncake} 等研究採用的 PD disaggregation 架構，則適合大規模且有嚴格延遲要求的場景。（圖~\ref{fig:pd}）
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.85\linewidth]{figures/pd_disaggregation.pdf}
+\caption{Aggregation 與 PD disaggregation 的比較}\label{fig:pd}
+\end{figure}
+
+\subsection{Speculative decoding}
+一般 decode 每次讓大模型執行一次 pass 只會產生 1 個 token，speculative decoding~\cite{leviathan} 則先由較小的 draft model 猜出 4 個 token，再讓大模型用一次 pass 同時檢查全部猜測，收下猜對的部分並修正第一個錯的 token。因為每個 token 都經過大模型驗證，所以輸出和原本一樣。由於 ITL 約等於單步時間除以每步接受的 token 數，speculative decoding 就是用每步稍微變慢來換取單步產出更多 token。在兩種 drafter 中，EAGLE3~\cite{eagle,eagle3} 一次猜 1 個 token，要猜好幾次，而 DFlash~\cite{dflash} 一次猜出一整個 block。EAGLE3 已有對應的公開權重，但 DFlash 沒有 Qwen3-235B 的公開 checkpoint，所以我們自己訓練了 DFlash2。
+
+\section{方法}
+
+\subsection{P:D 比例}
+由於賽制規定必須使用 PD disaggregation 並用滿 16 張 GPU，P:D 比例的調整是零和的，因此我們需要不斷判斷哪一個階段是目前系統的瓶頸。一開始我們先將資源平分為 prefill 和 decode 各 8 張的 8P:8D。在加入 speculative decoding 提高 decode 每步接受的 token 數後，decode 即使減少 GPU 也能維持 ITL 不超過 20 ms，我們便逐步將 GPU 移給 prefill，經過 12P:4D 最終走到 13P:3D。從 12P:4D 換成 13P:3D 後，good-token throughput 提升了 13.1\%，這是因為 prefill 的 GPU 在各種配置下都跑在接近 700 W 功耗上限的 96 到 97\%，多給 prefill 一張卡就直接增加一份算力。在最終的 13P:3D 配置中，prefill 的 13 張 GPU 分成五組 2 段 pipeline 加一組 3 段 pipeline，沒有閒置的卡。decode 的 3 張 GPU 則一起執行 MoE，每張卡負責每個 expert 的三分之一，負載天生平衡。
+
+\subsection{Pipelined prefill}
+我們在 prefill 階段採用 pipeline parallel，將模型切成兩段，段與段之間只傳送中間結果，藉此省掉原本每層都要做的 GPU 間同步。然而直接開啟兩段 pipeline parallel 時，good-token throughput 反而下降了 15.3\%，原因是兩段之間必須先互相講好要收哪些請求，導致第二段一直在空等第一段的控制訊息，等待時間從 1 ms 增加到 623 ms。因此我們改成只由第一段決定要收哪些請求，將新請求送給剩餘容量較多的 prefill worker，並在每個 batch 把負載較重的層放到比較空的那段執行。這些修正只調整排程而不更動計算內容，所以模型輸出和原本完全相同。加入這些調整後，pipelined prefill 最終帶來最多 +15.1\% 的提升。
+
+\subsection{Kernel 微調}
+因為 decode 是 memory-bound 且 prefill 受功耗上限限制，我們在 kernel 微調中做了三項改動來減少重複搬資料和降低功耗，每項帶來 +1.0 到 1.3\% 的提升。在 FlashAttention-3~\cite{fa3} 中，我們把 prefill attention 一次處理的 KV 寬度改成 128，因為 128 是能整除 KV cache page 大小 256 的最大 tile，可以用上 Hopper 的 TMA。這項改動只調整浮點加總順序而在數學上等價，單 GPU 量測讓 attention kernel 時間減少 9.14\%，改成 64 反而比 128 慢 13.9\%。另外，原本 FlashAttention-3 每次讀取同一塊 V 都要轉置一次，我們改成在寫入 KV cache 時就先轉置好存起來，利用 V 只寫一次卻會被讀很多次的特性減少重複處理，且輸出在 4,880 個測試案例中和原本完全一樣。decode 的 MoE 矩陣乘法則是把補齊用的空白列改寫為 0，減少資料切換造成的功耗，讓 GPU 在 700 W 功耗上限下維持較高時脈，使單層時間從 83.5 us 降到 81.4 us，且輸出在 450 個測試案例中完全一樣。
+
+\subsection{DFlash2 drafter}
+EAGLE3 每次只猜 1 個 token，要猜好幾次，而且前面猜錯會讓後面越猜越偏，因此最後停在寬度 2。相對地，DFlash2 在一次 forward 中直接猜出整個 block，接受長度隨寬度增加下降得較慢，所以能用到寬度 4。訓練 DFlash2 時，我們先讓 Qwen3-235B 自己對一批 prompt 生成回答，再讓 drafter 學著預測這些回答。每訓練好一版，我們就測量一次每步接受的 token 數，確認表現較好才換上去。換成 DFlash2 後，雖然 step time 從 EAGLE3 的 30.2 ms 增加到 34.7 ms (慢 15\%)，但每步接受的 token 從 1.50 提升到 2.56 (1.7 倍)，讓每個 token 的時間從 19.9 ms 降到 13.6 ms (少 32\%)。
+
+\section{實驗設定}
+
+\subsection{環境}
+本實驗在 2 x 8 張 H200 上執行，由於開發平台和計分平台的持續時脈不同，我們只在同一個平台內做前後比較，最後再到計分平台確認結果。模型使用權重未改動的 Qwen3-235B FP8 checkpoint。軟體方面，我們的最終系統採用修改過的 SGLang~\cite{sglang} 0.5.19，對照組 Basic 則使用未修改的官方 SGLang 0.5.23 發布版並搭配我們訓練的 DFlash2 drafter。效能數據皆使用主辦方的 AIPerf\footnote{\url{https://github.com/ai-dynamo/aiperf}} benchmark 工具進行量測。
+
+\subsection{怎麼驗證}
+為了確保優化沒有改變模型輸出品質，我們對修改前後的輸出進行 bit-exact 比對，確認計算內容沒有被更動。由於部分只改變浮點累加順序的調整不會逐位元相同，我們另外設定 accuracy gate，要求優化後的系統在 MMLU-Pro 與 MATH-500 上相對未修改的 SGLang 維持 99\% 以上的準確度，避免誤差累積成品質退步。在完整的 13P:3D 配置下，我們的系統在 MMLU-Pro 與 MATH-500 分別達到 100.11\% 與 100.42\%，兩項都高於 99\% 門檻。量測效能時，我們採用 paired A/B，在相同平台和同一組節點上每次只調整單一變數並交錯量測。此外，我們也將未修改的 SGLang 從空目錄重建並重新執行，測得的 good-token throughput 和原本的 7,311.4 good tok/s 相差 0.1\%。
+
+\section{結果}
+
+\subsection{整體}
+我們最終將 Qwen3-235B 的 good-token throughput 從主辦方共同 baseline 的 1,832 提升到 11,678 good tok/s (約 6.37 倍)，請求達標率為 97.45\%。相較於未修改官方 SGLang 且已含 DFlash2 drafter 的 Basic (7,311.4 good tok/s)，最終系統為其 1.60 倍，而這個 1.60 倍尚未計入 drafter 的貢獻。在四項優化中，speculative decoding 是最大的單一貢獻項目，用自訓的 DFlash2 drafter 取代 EAGLE3 後，每個 token 的時間從 19.9 ms 降到 13.6 ms。其餘三項優化包含將 PD disaggregation 調整為最終的 13P:3D 配置、加入帶來最多 +15.1\% 的 pipelined prefill，以及每項帶來 +1.0 到 1.3\% 的 kernel 微調。在最終配置下，decode 的 ITL p99 維持在 14.6 到 14.7 ms，低於 20 ms 的 SLO 門檻。各項的做法與效果整理在表~\ref{tab:opt}。
+
+\begin{table}[htbp]\centering
+\caption{四項優化與效果}\label{tab:opt}
+\small\begin{tabular}{@{}p{3.3cm}p{5.6cm}p{5.2cm}@{}}
+\toprule
+優化 & 做法 & 效果 \\
+\midrule
+PD disaggregation 比例 & 8P:8D 逐步調整到 13P:3D & 12P:4D 到 13P:3D 為 +13.1\% \\
+Pipelined prefill & prefill 切成兩段 pipeline，加上排程修正 & 最多 +15.1\% \\
+Kernel 微調 & FlashAttention-3 tile、V 轉置、MoE 補零 & 每項 +1.0 到 1.3\% \\
+Speculative decoding & 自訓 DFlash2 取代 EAGLE3 & 每個 token 19.9 ms 到 13.6 ms \\
+\midrule
+整體 & & 1,832 到 11,678 good tok/s（6.37 倍） \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{EAGLE3 與 DFlash2}
+在 12P:4D 配置的量測中，我們將 drafter 從 EAGLE3 換成 DFlash2 後，step time 從 30.2 ms 增加到 34.7 ms (慢 15\%)。但每步接受的 token 數從 1.50 提升到 2.56 (1.7 倍)，使每個 token 的時間從 19.9 ms 降到 13.6 ms (少 32\%)。雖然 DFlash2 的 step 較慢，但兩個 drafter 本身的 draft 成本都不到 step 的 4\%，差異主要來自 verify 階段。因為 DFlash2 一次驗證 4 個候選 token，EAGLE3 只驗證 2 個，驗證的候選越多，verify 內的 all-reduce 時間就從 2.99 ms 增為 5.00 ms，拉長了單步時間。不過每個 token 的時間約等於 step time 除以每步接受的 token 數，因此 1.7 倍的接受長度足以抵銷慢 15\% 的 step time，讓整體 ITL 降到 20 ms 的 SLO 門檻以下。這也讓 decode 在較少 GPU 下就能維持延遲要求，進而把更多 GPU 分配給 prefill。數字整理在表~\ref{tab:spec}。
+
+\begin{table}[htbp]\centering
+\caption{EAGLE3 與 DFlash2 的比較（12P:4D，4 張 decode GPU）}\label{tab:spec}
+\begin{tabular}{lrrr}
+\toprule
+ & EAGLE3 & DFlash2 & 變化 \\
+\midrule
+Step time (ms) & 30.2 & 34.7 & 慢 15\% \\
+每步接受的 token & 1.50 & 2.56 & 1.7 倍 \\
+每個 token 的時間 (ms) & 19.9 & 13.6 & 少 32\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{討論}
+
+\subsection{瓶頸怎麼移動}
+從實驗結果來看，系統瓶頸會隨配置改變，其中 prefill 決定整體輸出上限且持續貼近 700 W 功耗上限，而 decode 是 memory-bound 且受限於 ITL $\le$ 20 ms 的 SLO。當 speculative decoding 提高 decode 每步接受的 token 數後，我們才能把 decode GPU 從 8 張減為 3 張並將算力讓給 prefill。在同一個 EAGLE3 drafter 下直接把比例從 8P:8D 改成 12P:4D，平均 ITL 會從 12.51 ms 升到 21.09 ms 而超過 SLO。隨著 GPU 數量縮減，decode 每張卡變得更忙，功耗從 535 W 升到 691 W，而 prefill 則維持在 670 到 678 W。
+
+\subsection{從結果推出的假設}
+我們採用 13P:3D 的依據是每個請求的能耗比，prefill 使用 147 J、decode 使用 34 J，比例剛好落在 13:3.0。因為 10P:6D 與 14P:2D 在整除與 KV cache 記憶體估算上不可行而未實跑，在目前的 drafter 下實際量測比較的只有 12P:4D 與 13P:3D。最終配置下 prefill 的算術強度是 756 FLOP/B，高於 H200 FP8 規格轉折點的 412 FLOP/B，且功耗維持在 670 到 678 W。decode 是 106.5 FLOP/B，低於轉折點，但在卡數減少後功耗也升到 691 W，且最終配置下每張卡實際記憶體頻寬為 2.87 TB/s，低於不受功耗限制時單純讀 HBM 的 4.26 TB/s。我們推測 700 W 的功耗上限不只限制 prefill，也可能同時限制 decode，因此若功耗上限改變，最佳的 P:D 比例也可能跟著變動。由於每個配置都只在 700 W 下量測過，這項推測目前還沒驗證，後續需要在人為調低的功耗上限下重跑 12P:4D 與 13P:3D 來確認排名是否不變。我們也還沒量化系統離 roofline 上限還差多少。
+
+在固定 drafter 的離線實驗中，我們調整每一步送去 verify 的 draft token 數 gamma，發現每步接受的 token 數從 gamma = 5 開始停在 2.7 到 2.8，但 step time 幾乎隨 gamma 線性增加，使每個 token 的時間在最終採用的 gamma = 4 最低。用 profiler 拆開一步的時間，EAGLE3 的 draft 只占單步的 1.9\%，DFlash2 在 gamma = 4 與 gamma = 8 也只占 3.5\% 與 3.8\%，時間主要花在大模型的 verify。當 gamma 從 4 加到 8 時，verify 內的 all-reduce 從 5.00 ms 增加到 9.80 ms (多 96\%)，MoE 從 16.2 ms 增加到 18.9 ms，attention 則只多 10\%。我們也試過把 MoE 權重無損壓縮來省頻寬，雖然可以少讀 13 到 18\% 的 bytes，但 decode 讀 MoE 權重時已經用到 HBM 頻寬的 98\%，沒有空間藏一個 GPU 解壓縮器，因此排除了這個方向。由於 draft 不到每步的 4\%，而較寬的 gamma 多出來的時間主要落在 verify，我們推測再把 draft 做得更寬或更快對每個 token 的時間幫助有限，decode 下一步應該從降低 verify 的成本著手，例如減少 all-reduce 的通訊量。
+
+\subsection{和其他隊伍的交流}
+我們和 Party Master、Tokyo Rapids、Fable 6.7、BRACU Parallel、Team NTU 與 Supernovice 六支隊伍交流。在 good-token throughput 的分數上，我們達到 11,678 good tok/s，清大大二學生組成的 Party Master 為 11,073 good tok/s，而來自東京理科大學、東京農工大學與芝浦工業大學且與 RIKEN 合作的 Tokyo Rapids 獲得 Second Place，分數為 10,055 good tok/s。Party Master 整場報告用一條瓶頸公式貫穿，故事線清楚且證據充分，並把整套設定移植到 H100。Tokyo Rapids 則要求每個 kernel 必須通過四道自動檢查才會採用，並自己寫了融合的 MegaMoE kernel，同時以嚴格交錯的 A/B 量測來確認結果。
+
+Fable 6.7 專注在基本設定和調參，實際排除環境和瓶頸的問題，也把除錯經驗分享給其他隊伍。BRAC University 的 BRACU Parallel 找出 TTFT 不平衡的問題，並獨立證明 round-robin routing 比較好，測試時每次只改一個變數。獲得 Merit Award 的台大 Team NTU 專注在底層 kernel 優化與穩定地調整既有設定，並積極和其他隊伍交流想法。同樣獲得 Merit Award 的新加坡南洋理工大學 Supernovice 則進行深入的 kernel 效能調校和扎實的 baseline 優化，也很樂於分享經驗。
+
+和這些隊伍相比，我們的切入點是將自訓的 DFlash2 drafter 與系統配置一起設計。在驗證方法上，我們和 Tokyo Rapids 與 BRACU Parallel 一樣採用對照測試，除了 bit-exact 比對與獨立重現之外，也以 paired A/B 每次只調整單一變數來量測。從這些交流中我們發現每支隊伍找到不同的角度，分別從瓶頸公式、底層 kernel 開發、routing 驗證與基本設定切入。
+
+\section{心得}
+這是我們第一次在 HPC 叢集上把 LLM inference 架起來，原本沒想過光是讓服務跑起來就會卡這麼久，實際動手才發現比想像中難很多。為了讓 Qwen3-235B 的雙節點服務順利啟動，我們前前後後失敗了好幾次，遇到沒有編譯器、缺 CUDA 執行庫、C++ 標準庫版本不對，還有 FP8 kernel 即時編譯失敗，每一關都是失敗一次、補一個檢查再重投。好不容易把權重載完也配好 KV cache 了，服務卻在暖機時卡在 66\% 不動，查了很久才知道是跨節點通訊需要的記憶體超過叢集給單一行程的鎖定上限，使用者自己也調不高，偏偏這個錯誤要等權重載完才會出現，後來就改成載模型前先檢查通訊。後面在試 4 個 prefill 同時啟動時也是，等了很久都完全沒有進度，最後直接被排程器砍掉，當時我們一度以為這個配置是死路。結果後來去看才發現共享記憶體其實根本沒用滿，只是大家同時啟動互相搶資源而已，沒想到改成錯開啟動，4 分鐘就全部起來了，那次還拿到當時最好的分數。
+
+這也是我們第一次這麼認真用 profiler，主要就是 nsys 和 ncu。我們原本以為 decode 的瓶頸在 attention，也已經準備往這個方向做了，沒想到第一份自己量的 nsys 結果出來，decode 的 attention 只佔 5.5\% 到 12.0\%，MoE 卻佔了 41.3\%，看到結果這個方向就直接放掉了。後來用 nsys 看整段時間花在哪些 kernel，再用 ncu 進去看單一 kernel 裡面，才發現一個比較慢的 MoE kernel 其實是在等記憶體，頻寬並沒有用滿。還有一個實驗也是靠 ncu 量了才意外發現，第一版根本沒有做到它想做的事，修好之後效果也很小，最後也就沒有用。
+
+這場比賽也逼著我們讀了很多推論以外的 AI 資料，像 MoE serving 和 PD disaggregation 的論文。為了找出適合的 speculative decoding 做法，我們還看了外部小模型、EAGLE 系列、不用神經網路的 n-gram，以及用 block diffusion 一次猜出好幾個 token 的 DFlash。讀論文時會看到很高的加速倍數，但實際測過才發現這不等於部署上去的結果，最適合的 drafter 還是要看工作負載和硬體。像我們測 n-gram 時，接受率從 30\% 提升到 42\%，ITL 卻幾乎沒有變，當時真的很意外，後來才知道原來驗證本身就有固定成本。為了消化這麼多資料並把想法趕快寫成程式來試，我們在比賽中也用了助教課介紹的 coding agent 幫忙讀論文和實作，但要往哪個方向走還是由我們自己決定。比賽結束後回到 ML 課，講到 Transformer、generative model 和 HW4 在做的 diffusion 時，才發現很多東西我們在比賽裡就已經實際碰過了。像是訓練 drafter 就是讓小模型去學大模型自己生成的回答，上課有些沒完全聽懂的地方，也因為先碰過而變得比較好理解。
+
+這次的結果裡，光是未修改的 SGLang 加上設定和 drafter 的 Basic，就已經把分數從 1,832 拉到 7,311.4 good tok/s，後面的 DFlash2 和 kernel 微調其實都是在這個基礎上再往上推。每次要動哪一塊，都得先搞清楚瓶頸到底在哪，像 prefill 一直貼著功耗上限，decode 則是卡在 memory-bound，我們才一路把 GPU 從 decode 移給 prefill。同時還得守住準確度門檻，靠著 bit-exact 比對跟 paired A/B 去確認每一次加速真的算數。跟其他隊伍交流完更覺得每隊找到的角度都不一樣，以後如果再遇到這類系統優化的題目，我們大概還是會先把現有框架和瓶頸摸清楚，再決定要把力氣花在哪裡。
+
+\section*{程式碼}
+執行腳本、驗證方法與實驗數據放在 \url{https://github.com/H030m/ML_final_qwen_inference_optimization}。
+
+\begin{thebibliography}{99}
+\bibitem{qwen3} A. Yang et al. Qwen3 Technical Report. arXiv:2505.09388, 2025.
+\bibitem{sglang} L. Zheng et al. SGLang: Efficient Execution of Structured Language Model Programs. arXiv:2312.07104, 2023.
+\bibitem{distserve} Y. Zhong et al. DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving. OSDI 2024. arXiv:2401.09670.
+\bibitem{splitwise} P. Patel et al. Splitwise: Efficient Generative LLM Inference Using Phase Splitting. arXiv:2311.18677, 2023.
+\bibitem{mooncake} R. Qin et al. Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving. arXiv:2407.00079, 2024.
+\bibitem{leviathan} Y. Leviathan, M. Kalman, Y. Matias. Fast Inference from Transformers via Speculative Decoding. ICML 2023. arXiv:2211.17192.
+\bibitem{eagle} Y. Li et al. EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty. arXiv:2401.15077, 2024.
+\bibitem{eagle3} Y. Li et al. EAGLE-3: Scaling up Inference Acceleration of Large Language Models via Training-Time Test. arXiv:2503.01840, 2025.
+\bibitem{dflash} J. Chen, Y. Liang, Z. Liu. DFlash: Block Diffusion for Flash Speculative Decoding. ICML 2026. arXiv:2602.06036.
+\bibitem{fa3} J. Shah et al. FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision. arXiv:2407.08608, 2024.
+\end{thebibliography}
+
+\end{document}
