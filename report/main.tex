@@ -116,11 +116,11 @@ Step time (ms) & 30.2 & 34.7 & 慢 15\% \\
 在固定 drafter 的離線實驗中，我們調整每一步送去 verify 的 draft token 數 gamma，發現每步接受的 token 數從 gamma = 5 開始停在 2.7 到 2.8，但 step time 幾乎隨 gamma 線性增加，使每個 token 的時間在最終採用的 gamma = 4 最低。用 profiler 拆開一步的時間，EAGLE3 的 draft 只占單步的 1.9\%，DFlash2 在 gamma = 4 與 gamma = 8 也只占 3.5\% 與 3.8\%，時間主要花在大模型的 verify。當 gamma 從 4 加到 8 時，verify 內的 all-reduce 從 5.00 ms 增加到 9.80 ms (多 96\%)，MoE 從 16.2 ms 增加到 18.9 ms，attention 則只多 10\%。我們也試過把 MoE 權重無損壓縮來省頻寬，雖然可以少讀 13 到 18\% 的 bytes，但 decode 讀 MoE 權重時已經用到 HBM 頻寬的 98\%，沒有空間藏一個 GPU 解壓縮器，因此排除了這個方向。由於 draft 不到每步的 4\%，而較寬的 gamma 多出來的時間主要落在 verify，我們推測再把 draft 做得更寬或更快對每個 token 的時間幫助有限，decode 下一步應該從降低 verify 的成本著手，例如減少 all-reduce 的通訊量。
 
 \subsection{和其他隊伍的交流}
-我們和 Party Master、Tokyo Rapids、Fable 6.7、BRACU Parallel、Team NTU 與 Supernovice 六支隊伍交流。在 good-token throughput 的分數上，我們達到 11,678 good tok/s，清大大二學生組成的 Party Master 為 11,073 good tok/s，而來自東京理科大學、東京農工大學與芝浦工業大學且與 RIKEN 合作的 Tokyo Rapids 獲得 Second Place，分數為 10,055 good tok/s。Party Master 整場報告用一條瓶頸公式貫穿，故事線清楚且證據充分，並把整套設定移植到 H100。Tokyo Rapids 則要求每個 kernel 必須通過四道自動檢查才會採用，並自己寫了融合的 MegaMoE kernel，同時以嚴格交錯的 A/B 量測來確認結果。
+我們和 Party Master、Tokyo Rapids、BRACU Parallel、Team NTU 與 Supernovice 五支隊伍交流。在 good-token throughput 的分數上，我們達到 11,678 good tok/s，清大大二學生組成的 Party Master 為 11,073 good tok/s，而來自東京理科大學、東京農工大學與芝浦工業大學且與 RIKEN 合作的 Tokyo Rapids 獲得 Second Place，分數為 10,055 good tok/s。Party Master 整場報告用一條瓶頸公式貫穿，故事線清楚且證據充分，並把整套設定移植到 H100。Tokyo Rapids 則要求每個 kernel 必須通過四道自動檢查才會採用，並自己寫了融合的 MegaMoE kernel，同時以嚴格交錯的 A/B 量測來確認結果。
 
-Fable 6.7 專注在基本設定和調參，實際排除環境和瓶頸的問題，也把除錯經驗分享給其他隊伍。BRAC University 的 BRACU Parallel 找出 TTFT 不平衡的問題，並獨立證明 round-robin routing 比較好，測試時每次只改一個變數。獲得 Merit Award 的台大 Team NTU 專注在底層 kernel 優化與穩定地調整既有設定，並積極和其他隊伍交流想法。同樣獲得 Merit Award 的新加坡南洋理工大學 Supernovice 則進行深入的 kernel 效能調校和扎實的 baseline 優化，也很樂於分享經驗。
+BRAC University 的 BRACU Parallel 找出 TTFT 不平衡的問題，並獨立證明 round-robin routing 比較好，測試時每次只改一個變數。獲得 Merit Award 的台大 Team NTU 專注在底層 kernel 優化與穩定地調整既有設定，並積極和其他隊伍交流想法。同樣獲得 Merit Award 的新加坡南洋理工大學 Supernovice 則進行深入的 kernel 效能調校和扎實的 baseline 優化，也很樂於分享經驗。
 
-和這些隊伍相比，我們的切入點是將自訓的 DFlash2 drafter 與系統配置一起設計。在驗證方法上，我們和 Tokyo Rapids 與 BRACU Parallel 一樣採用對照測試，除了 bit-exact 比對與獨立重現之外，也以 paired A/B 每次只調整單一變數來量測。從這些交流中我們發現每支隊伍找到不同的角度，分別從瓶頸公式、底層 kernel 開發、routing 驗證與基本設定切入。
+和這些隊伍相比，我們的切入點是將自訓的 DFlash2 drafter 與系統配置一起設計。在驗證方法上，我們和 Tokyo Rapids 與 BRACU Parallel 一樣採用對照測試，除了 bit-exact 比對與獨立重現之外，也以 paired A/B 每次只調整單一變數來量測。從這些交流中我們發現每支隊伍找到不同的角度，分別從瓶頸公式、底層 kernel 開發與 routing 驗證切入。
 
 \section{心得}
 這是我們第一次在 HPC 叢集上把 LLM inference 架起來，原本沒想過光是讓服務跑起來就會卡這麼久，實際動手才發現比想像中難很多。為了讓 Qwen3-235B 的雙節點服務順利啟動，我們前前後後失敗了好幾次，遇到沒有編譯器、缺 CUDA 執行庫、C++ 標準庫版本不對，還有 FP8 kernel 即時編譯失敗，每一關都是失敗一次、補一個檢查再重投。好不容易把權重載完也配好 KV cache 了，服務卻在暖機時卡在 66\% 不動，查了很久才知道是跨節點通訊需要的記憶體超過叢集給單一行程的鎖定上限，使用者自己也調不高，偏偏這個錯誤要等權重載完才會出現，後來就改成載模型前先檢查通訊。後面在試 4 個 prefill 同時啟動時也是，等了很久都完全沒有進度，最後直接被排程器砍掉，當時我們一度以為這個配置是死路。結果後來去看才發現共享記憶體其實根本沒用滿，只是大家同時啟動互相搶資源而已，沒想到改成錯開啟動，4 分鐘就全部起來了，那次還拿到當時最好的分數。
