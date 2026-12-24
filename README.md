@@ -44,6 +44,32 @@ python3 verification/bitdiff.py --self-test                # 逐位元比對工�
 python3 kernels/moe-align-single-cta/reference_check.py    # MoE 分組的版面檢查
 ```
 
+## 執行方式
+
+`run-example/` 是一套可以跑起來的部署腳本，步驟如下。需要 2 個節點，每個節點 8 張 H200，中間接 InfiniBand，並且有 Slurm 加 enroot/pyxis。
+
+1. 下載 FP8 checkpoint:
+
+   ```
+   hf download Qwen/Qwen3-235B-A22B-Instruct-2507-FP8 --local-dir <模型目錄>
+   ```
+
+2. 準備兩個 container image，一個裝 [SGLang](https://docs.sglang.io/get_started/install.html) (要包含 sglang_router 和 NIXL)，一個裝 [aiperf](https://github.com/ai-dynamo/aiperf) (`pip install aiperf`)。
+3. 把 `run-example/firmus-09-official.sbatch` 開頭的 partition、`SGLANG`、`AIPERF`、`MODEL` 改成自己的設定。
+4. 送出 job:
+
+   ```
+   cd run-example
+   mkdir -p runs
+   sbatch --export=ALL,N=48 firmus-09-official.sbatch
+   ```
+
+5. 結果在 `runs/<job id>/` 底下的 `profile_export_console.txt`。goodput (req/s) 乘上 200 就是 good-token throughput。
+
+測資不用下載。aiperf 會用固定的 seed (2026) 產生 12,800 筆 4000 token 的輸入，參數都寫在 `run-example/official-aiperf.sh`。
+
+想試 speculative decoding，可以用公開的 EAGLE3 drafter [lmsys/SGLang-EAGLE3-Qwen3-235B-A22B-Instruct-2507-SpecForge-Meituan](https://huggingface.co/lmsys/SGLang-EAGLE3-Qwen3-235B-A22B-Instruct-2507-SpecForge-Meituan)，model card 裡有 SGLang 的啟動指令。那組指令和報告表 4 的量測條件不同，數字不能直接比較。
+
 ## 目錄
 
 - `docs/`: PD disaggregation、pipelined prefill、speculative decoding 的原理說明，以及試過但沒有採用的方向。
@@ -71,7 +97,7 @@ python3 kernels/moe-align-single-cta/reference_check.py    # MoE 分組的版面
 | 4.2 怎麼驗證 | `verification/` |
 | 5.1 整體 | `runs/`、`verification/check_results.py` |
 | 6.2 gamma 實驗 | `drafter/experiments/` |
-| 7 心得裡的啟動問題 | `tools/` |
+| 8 心得裡的啟動問題 | `tools/` |
 
 ## 沒有公開的部分
 
