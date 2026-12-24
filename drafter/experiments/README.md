@@ -9,7 +9,11 @@ drafter 權重固定，只改 gamma，也就是每一步送去 verify 的 draft 
 
 - `gamma_sweep.csv`: 每個設定的 accept length、step time 和每個 token 時間 (`itl_ms = step_ms / accept_len`)。DFlash2 在 gamma = 4 時每個 token 最快，12.9 ms。gamma 再加大，accept length 停在 2.7 到 2.8，step time 卻繼續變長，因此最後用 gamma = 4。
 - `step_breakdown.csv`: 用 torch profiler 的 GPU trace 把一步拆成 draft 和 verify。draft 只占一步的 2% 到 4%，時間幾乎都花在 target 的 verify。gamma 從 4 加到 8，verify 裡的 all-reduce 從 5.0 ms 變成 9.8 ms，attention 只多 10%。trace 量到的時間比 log 的 step time 高一些，這張表只用來看比例。
-- `figures/`: 上面兩個表的圖。
+- `figures/`: 上面兩個表的圖，由 `plot.py` 產生。
+
+![gamma sweep](figures/gamma-sweep.svg)
+
+![step breakdown](figures/step-breakdown.svg)
 
 ## 腳本
 

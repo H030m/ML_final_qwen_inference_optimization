@@ -1,6 +1,6 @@
 # drafter
 
-speculative decoding 用的 drafter 是自己訓練的 DFlash2。EAGLE3 一次畫一個 token，DFlash2 一次畫一整個 block。
+speculative decoding 用的 drafter 是自己訓練的 DFlash2。EAGLE3 一次猜一個 token，DFlash2 一次猜一整個 block。
 下面是訓練流程的示意 (虛擬碼，不是實際使用的程式):
 
 ```

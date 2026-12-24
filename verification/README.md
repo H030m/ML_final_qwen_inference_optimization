@@ -2,6 +2,14 @@
 
 優化後的系統要證明兩件事，輸出品質沒有變差，SLO 也有達標。
 
+## 重算主要成績
+
+`check_results.py` 從 `runs/`、`run-example/` 和 `accuracy/` 的原始輸出重算 good-token throughput、倍數、達標比例、ITL 和準確度，並和報告的數字比對:
+
+```
+python3 verification/check_results.py
+```
+
 ## accuracy gate
 
 評估 MATH-500 與 MMLU-Pro，要求優化後的系統相對未修改的 SGLang 維持 99% 以上的正確題數。兩邊用同一個 FP8 checkpoint、temperature 0。完整 13P:3D 配置的結果如下:
@@ -15,11 +23,11 @@
 
 ## bit-exact 比對流程
 
-沒有另外放程式，只說明流程。對一個只應該改變執行方式、不應該改變計算結果的優化:
+對一個只應該改變執行方式、不應該改變計算結果的優化:
 
 1. A 端是未修改的 SGLang，B 端是加上該優化的版本，兩邊用同一組輸入與權重。
 2. 分別在 eager 模式與 CUDA graph 模式下執行，各自先看同一版本重跑的輸出是否相同 (確定性對照)，否則比對沒有意義。
-3. 逐位元比較 A 與 B 的輸出張量或生成的 token。全部相同記為 bit-exact。
+3. 逐位元比較 A 與 B 的輸出張量或生成的 token。全部相同記為 bit-exact。張量可以用 `bitdiff.py` 比較，它會列出不同的元素數和最大 ULP 差距。
 4. 不是逐位元相同的優化，改用 accuracy gate 判定是否可接受。
 5. 效能用 paired A/B，同一平台、同一組節點，每次只改一個變數，A 與 B 交錯量測。
 
@@ -49,7 +57,7 @@ python3 paired_bootstrap.py responses_a.jsonl responses_b.jsonl <id_prefix> [exc
 
 ## 28 個 prompt 的輸出比對
 
-`pd-correctness/pd_correctness_probe.py` 對 router 送固定的 prompt，temperature 0，存下每個輸出和它的 sha256。`pd-correctness/pd_correctness_diff.py` 逐筆比對兩次的輸出。每次正式量測的前後各跑一次，看 benchmark 跑完後輸出有沒有改變。結果放在 `runs/*/correctness/`。
+`pd-correctness/pd_correctness_probe.py` 對 router 送固定的 prompt，temperature 0，存下每個輸出和它的 sha256。`pd-correctness/pd_correctness_diff.py` 逐筆比對兩次的輸出。在 benchmark 前後各跑一次，就能看出同一套系統跑完 benchmark 後輸出有沒有改變。`runs/basic/` 有前後兩次的結果，`runs/final/` 只有一次。結果放在 `runs/*/correctness/`。
 
 ```
 python3 pd_correctness_probe.py --url http://<router> --eval-jsonl <prompts.jsonl> --out <dir> --n 28

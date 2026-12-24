@@ -1,0 +1,4 @@
+worker 6
+role DECODE
+node node0
+gpus 4,5,6,7

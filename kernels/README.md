@@ -23,12 +23,13 @@ attention 的 P x V 需要 V 以特定排列讀取。做法一是每次 attentio
 
 ## 3. MoE padding 補零
 
-MoE 每個 expert 分到的 token 數不固定，grouped GEMM 的 tile 對齊要求使得某些 token 數會走比較慢的路徑。概念是把 token 數補零到對齊的大小，讓 kernel 保持在快的路徑上。補的是零，不影響其他 token 的結果。這裡只講概念，沒有附程式。
+MoE 每個 expert 分到的 token 數不固定，grouped GEMM 為了對齊 tile 會補上空白列。概念是把這些空白列的內容改寫為 0，減少資料切換造成的功耗，讓 GPU 在功耗上限下維持較高的時脈。改的只有空白列，不影響其他 token 的結果。這裡只講概念，沒有附程式。
 
 ## 附程式碼的例子
 
 - [`exp2-emulation/`](exp2-emulation/): 在 FlashAttention-3 的 softmax 用多項式計算一部分 exp2 (CUDA)。
 - [`store-kv-fp8/`](store-kv-fp8/): 寫入 KV cache 時在同一支 kernel 內把 bf16 轉成 fp8 (Triton)。
+- [`moe-align-single-cta/`](moe-align-single-cta/): 在一個 CTA 裡完成 MoE token 的計數、補齊和排序 (CUDA)，附 CPU 參考實作。
 
 ## 移植到 SGLang 0.5.19 時的相容性修復
 

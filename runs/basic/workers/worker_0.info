@@ -1,0 +1,4 @@
+worker 0
+role PREFILL
+node node0
+gpus 0,1
