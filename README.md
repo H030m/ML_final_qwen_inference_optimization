@@ -46,7 +46,6 @@ python3 kernels/moe-align-single-cta/reference_check.py    # MoE 分組的版面
 
 ## 目錄
 
-- `report/`: 書面報告的 PDF 與 LaTeX 原始檔。
 - `docs/`: PD disaggregation、pipelined prefill、speculative decoding 的原理說明，以及試過但沒有採用的方向。
 - `media/`: baseline 與 Basic 的輸出速度對照影片。
 - `demo/`: 用小模型和假設參數做的示範程式。

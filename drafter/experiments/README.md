@@ -3,7 +3,7 @@
 在 4 張 H200 (TP=4) 上用未修改的 SGLang 0.5.19 跑 offline decode，batch 64，每筆輸入 4000 token、輸出 200 token，greedy。
 drafter 權重固定，只改 gamma，也就是每一步送去 verify 的 draft token 數。每個設定跑兩輪，兩輪的 step time 差不到 0.2%，accept length 差不超過 0.01。
 
-這組實驗只量 decode，和書面報告表 2 的 serving 量測條件不同，因此 step time 和每個 token 時間的數值不一樣。accept length 兩邊很接近，EAGLE3 是 1.52 對 1.50，DFlash2 是 2.54 對 2.56。
+這組實驗只量 decode，和書面報告表 4 的 serving 量測條件不同，因此 step time 和每個 token 時間的數值不一樣。accept length 兩邊很接近，EAGLE3 是 1.52 對 1.50，DFlash2 是 2.54 對 2.56。
 
 ## 結果
 
